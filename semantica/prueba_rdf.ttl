@@ -1,0 +1,49 @@
+
+@prefix schema: <https://schema.org/> .
+@prefix apd: <https://example.org/apd/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Municipio de prueba
+
+<https://example.org/apd/municipio/03014>
+    a schema:AdministrativeArea ;
+    schema:identifier "03014" ;
+    schema:name "Alicante/Alacant" .
+
+# Operador ficticio de prueba
+
+<https://example.org/apd/operador/1>
+    a schema:Organization ;
+    schema:identifier "1" ;
+    schema:name "Operador de prueba" .
+
+# Estación ficticia de recarga
+
+<https://example.org/apd/estacion/1>
+    a schema:CivicStructure ;
+    schema:identifier "1" ;
+    schema:name "Estacion de recarga de prueba" ;
+    schema:containedInPlace
+        <https://example.org/apd/municipio/03014> ;
+    schema:geo [
+        a schema:GeoCoordinates ;
+        schema:latitude "38.3452"^^xsd:decimal ;
+        schema:longitude "-0.4810"^^xsd:decimal
+    ] ;
+    schema:additionalProperty [
+        a schema:PropertyValue ;
+        schema:name "Potencia" ;
+        schema:value "50.0"^^xsd:decimal ;
+        schema:unitText "kW"
+    ] ;
+    schema:additionalProperty [
+        a schema:PropertyValue ;
+        schema:name "Tipo de conector" ;
+        schema:value "CCS"
+    ] .
+
+# Relacion entre operador y estacion
+
+<https://example.org/apd/operador/1>
+    schema:location
+        <https://example.org/apd/estacion/1> .

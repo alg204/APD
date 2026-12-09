@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<job>
+  <name>j00_carga_almacen</name>
+  <description>Persona 3 · Job principal del ETL del almacén apd_recarga</description>
+  <extended_description/>
+  <job_version>1.0</job_version>
+  <job_status>0</job_status>
+  <directory>/</directory>
+  <created_user>-</created_user><created_date>2026/11/27 00:30:00.000</created_date>
+  <modified_user>-</modified_user><modified_date>2026/11/27 00:30:00.000</modified_date>
+  <parameters>
+    <parameter><name>APD_DIR</name><default_value>C:/APD</default_value><description>Carpeta raíz del proyecto</description></parameter>
+    <parameter><name>CARGAR_BD</name><default_value>N</default_value><description>S = cargar también en PostgreSQL (t01-t06, t07b)</description></parameter>
+    <parameter><name>UMBRAL_VARIACION</name><default_value>25</default_value><description>Umbral de aviso de t08 (%)</description></parameter>
+  </parameters>
+  <connection>
+    <name>apd_recarga</name><server>${PG_HOST}</server><type>POSTGRESQL</type><access>Native</access>
+    <database>${PG_DB}</database><port>${PG_PORT}</port><username>${PG_USER}</username><password>${PG_PASS}</password>
+    <servername/><data_tablespace/><index_tablespace/>
+    <attributes>
+      <attribute><code>PORT_NUMBER</code><attribute>${PG_PORT}</attribute></attribute>
+      <attribute><code>SUPPORTS_BOOLEAN_DATA_TYPE</code><attribute>Y</attribute></attribute>
+      <attribute><code>SUPPORTS_TIMESTAMP_DATA_TYPE</code><attribute>Y</attribute></attribute>
+      <attribute><code>PRESERVE_RESERVED_WORD_CASE</code><attribute>Y</attribute></attribute>
+      <attribute><code>USE_POOLING</code><attribute>N</attribute></attribute>
+    </attributes>
+  </connection>
+  <slaveservers/>
+  <pass_batchid>N</pass_batchid>
+  <shared_objects_file/>
+  <entries>
+    <entry>
+      <name>START</name><description/><type>SPECIAL</type><attributes/>
+      <start>Y</start><dummy>N</dummy><repeat>N</repeat><schedulerType>0</schedulerType>
+      <intervalSeconds>0</intervalSeconds><intervalMinutes>60</intervalMinutes><hour>12</hour><minutes>0</minutes>
+      <weekDay>1</weekDay><DayOfMonth>1</DayOfMonth>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>40</xloc><yloc>120</yloc>
+    </entry>
+    <entry>
+      <name>t07 · Parque de vehículos (ficheros)</name><description>Persona 3. No necesita base de datos</description><type>TRANS</type><attributes/>
+      <specification_method>filename</specification_method>
+      <trans_object_id/>
+      <filename>${APD_DIR}/ETL/transformaciones/t07_parque_vehiculos.ktr</filename>
+      <transname/>
+      <arg_from_previous>N</arg_from_previous><params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row><clear_rows>N</clear_rows><clear_files>N</clear_files>
+      <set_logfile>N</set_logfile><logfile/><logext/><add_date>N</add_date><add_time>N</add_time>
+      <loglevel>Basic</loglevel><cluster>N</cluster><slave_server_name/><set_append_logfile>N</set_append_logfile>
+      <wait_until_finished>Y</wait_until_finished><follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder><logging_remote_work>N</logging_remote_work>
+      <run_configuration>Pentaho local</run_configuration>
+      <parameters><pass_all_parameters>Y</pass_all_parameters></parameters>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>220</xloc><yloc>120</yloc>
+    </entry>
+    <entry>
+      <name>t08 · Validación de calidad</name><description>Persona 3. Métricas M1-M7 e incidencias en datos/calidad</description><type>TRANS</type><attributes/>
+      <specification_method>filename</specification_method>
+      <trans_object_id/>
+      <filename>${APD_DIR}/ETL/transformaciones/t08_validacion.ktr</filename>
+      <transname/>
+      <arg_from_previous>N</arg_from_previous><params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row><clear_rows>N</clear_rows><clear_files>N</clear_files>
+      <set_logfile>N</set_logfile><logfile/><logext/><add_date>N</add_date><add_time>N</add_time>
+      <loglevel>Basic</loglevel><cluster>N</cluster><slave_server_name/><set_append_logfile>N</set_append_logfile>
+      <wait_until_finished>Y</wait_until_finished><follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder><logging_remote_work>N</logging_remote_work>
+      <run_configuration>Pentaho local</run_configuration>
+      <parameters><pass_all_parameters>Y</pass_all_parameters></parameters>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>420</xloc><yloc>120</yloc>
+    </entry>
+    <entry>
+      <name>¿Cargar en la base de datos?</name><description/><type>SIMPLE_EVAL</type><attributes/>
+      <valuetype>variable</valuetype><fieldname/><variablename>${CARGAR_BD}</variablename>
+      <fieldtype>string</fieldtype><mask/><comparevalue>S</comparevalue><minvalue/><maxvalue/>
+      <successcondition>equal</successcondition><successnumbercondition>equal</successnumbercondition>
+      <successbooleancondition>false</successbooleancondition><successwhenvarset>N</successwhenvarset>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>620</xloc><yloc>120</yloc>
+    </entry>
+    <entry>
+      <name>t01 · dim_municipio</name><description>Persona 1</description><type>TRANS</type><attributes/>
+      <specification_method>filename</specification_method>
+      <trans_object_id/>
+      <filename>${APD_DIR}/ETL/transformaciones/t01_dim_municipio.ktr</filename>
+      <transname/>
+      <arg_from_previous>N</arg_from_previous><params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row><clear_rows>N</clear_rows><clear_files>N</clear_files>
+      <set_logfile>N</set_logfile><logfile/><logext/><add_date>N</add_date><add_time>N</add_time>
+      <loglevel>Basic</loglevel><cluster>N</cluster><slave_server_name/><set_append_logfile>N</set_append_logfile>
+      <wait_until_finished>Y</wait_until_finished><follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder><logging_remote_work>N</logging_remote_work>
+      <run_configuration>Pentaho local</run_configuration>
+      <parameters><pass_all_parameters>Y</pass_all_parameters></parameters>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>620</xloc><yloc>260</yloc>
+    </entry>
+    <entry>
+      <name>t02 · dim_tiempo</name><description>Persona 1</description><type>TRANS</type><attributes/>
+      <specification_method>filename</specification_method>
+      <trans_object_id/>
+      <filename>${APD_DIR}/ETL/transformaciones/t02_dim_tiempo.ktr</filename>
+      <transname/>
+      <arg_from_previous>N</arg_from_previous><params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row><clear_rows>N</clear_rows><clear_files>N</clear_files>
+      <set_logfile>N</set_logfile><logfile/><logext/><add_date>N</add_date><add_time>N</add_time>
+      <loglevel>Basic</loglevel><cluster>N</cluster><slave_server_name/><set_append_logfile>N</set_append_logfile>
+      <wait_until_finished>Y</wait_until_finished><follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder><logging_remote_work>N</logging_remote_work>
+      <run_configuration>Pentaho local</run_configuration>
+      <parameters><pass_all_parameters>Y</pass_all_parameters></parameters>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>820</xloc><yloc>260</yloc>
+    </entry>
+    <entry>
+      <name>t03 · Puntos OCM</name><description>Persona 2</description><type>TRANS</type><attributes/>
+      <specification_method>filename</specification_method>
+      <trans_object_id/>
+      <filename>${APD_DIR}/ETL/transformaciones/t03_puntos_ocm.ktr</filename>
+      <transname/>
+      <arg_from_previous>N</arg_from_previous><params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row><clear_rows>N</clear_rows><clear_files>N</clear_files>
+      <set_logfile>N</set_logfile><logfile/><logext/><add_date>N</add_date><add_time>N</add_time>
+      <loglevel>Basic</loglevel><cluster>N</cluster><slave_server_name/><set_append_logfile>N</set_append_logfile>
+      <wait_until_finished>Y</wait_until_finished><follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder><logging_remote_work>N</logging_remote_work>
+      <run_configuration>Pentaho local</run_configuration>
+      <parameters><pass_all_parameters>Y</pass_all_parameters></parameters>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>1020</xloc><yloc>260</yloc>
+    </entry>
+    <entry>
+      <name>t04 · Puntos DGT</name><description>Persona 2</description><type>TRANS</type><attributes/>
+      <specification_method>filename</specification_method>
+      <trans_object_id/>
+      <filename>${APD_DIR}/ETL/transformaciones/t04_puntos_dgt.ktr</filename>
+      <transname/>
+      <arg_from_previous>N</arg_from_previous><params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row><clear_rows>N</clear_rows><clear_files>N</clear_files>
+      <set_logfile>N</set_logfile><logfile/><logext/><add_date>N</add_date><add_time>N</add_time>
+      <loglevel>Basic</loglevel><cluster>N</cluster><slave_server_name/><set_append_logfile>N</set_append_logfile>
+      <wait_until_finished>Y</wait_until_finished><follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder><logging_remote_work>N</logging_remote_work>
+      <run_configuration>Pentaho local</run_configuration>
+      <parameters><pass_all_parameters>Y</pass_all_parameters></parameters>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>1220</xloc><yloc>260</yloc>
+    </entry>
+    <entry>
+      <name>t05 · Puntos OSM</name><description>Persona 2</description><type>TRANS</type><attributes/>
+      <specification_method>filename</specification_method>
+      <trans_object_id/>
+      <filename>${APD_DIR}/ETL/transformaciones/t05_puntos_osm.ktr</filename>
+      <transname/>
+      <arg_from_previous>N</arg_from_previous><params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row><clear_rows>N</clear_rows><clear_files>N</clear_files>
+      <set_logfile>N</set_logfile><logfile/><logext/><add_date>N</add_date><add_time>N</add_time>
+      <loglevel>Basic</loglevel><cluster>N</cluster><slave_server_name/><set_append_logfile>N</set_append_logfile>
+      <wait_until_finished>Y</wait_until_finished><follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder><logging_remote_work>N</logging_remote_work>
+      <run_configuration>Pentaho local</run_configuration>
+      <parameters><pass_all_parameters>Y</pass_all_parameters></parameters>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>1220</xloc><yloc>400</yloc>
+    </entry>
+    <entry>
+      <name>t06 · Deduplicar fuentes</name><description>Persona 1</description><type>TRANS</type><attributes/>
+      <specification_method>filename</specification_method>
+      <trans_object_id/>
+      <filename>${APD_DIR}/ETL/transformaciones/t06_dedup_fuentes.ktr</filename>
+      <transname/>
+      <arg_from_previous>N</arg_from_previous><params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row><clear_rows>N</clear_rows><clear_files>N</clear_files>
+      <set_logfile>N</set_logfile><logfile/><logext/><add_date>N</add_date><add_time>N</add_time>
+      <loglevel>Basic</loglevel><cluster>N</cluster><slave_server_name/><set_append_logfile>N</set_append_logfile>
+      <wait_until_finished>Y</wait_until_finished><follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder><logging_remote_work>N</logging_remote_work>
+      <run_configuration>Pentaho local</run_configuration>
+      <parameters><pass_all_parameters>Y</pass_all_parameters></parameters>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>1020</xloc><yloc>400</yloc>
+    </entry>
+    <entry>
+      <name>t07b · Cargar fact_parque_municipio</name><description>Persona 3. Necesita dim_municipio (t01)</description><type>TRANS</type><attributes/>
+      <specification_method>filename</specification_method>
+      <trans_object_id/>
+      <filename>${APD_DIR}/ETL/transformaciones/t07b_carga_parque_bd.ktr</filename>
+      <transname/>
+      <arg_from_previous>N</arg_from_previous><params_from_previous>N</params_from_previous>
+      <exec_per_row>N</exec_per_row><clear_rows>N</clear_rows><clear_files>N</clear_files>
+      <set_logfile>N</set_logfile><logfile/><logext/><add_date>N</add_date><add_time>N</add_time>
+      <loglevel>Basic</loglevel><cluster>N</cluster><slave_server_name/><set_append_logfile>N</set_append_logfile>
+      <wait_until_finished>Y</wait_until_finished><follow_abort_remote>N</follow_abort_remote>
+      <create_parent_folder>N</create_parent_folder><logging_remote_work>N</logging_remote_work>
+      <run_configuration>Pentaho local</run_configuration>
+      <parameters><pass_all_parameters>Y</pass_all_parameters></parameters>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>820</xloc><yloc>400</yloc>
+    </entry>
+    <entry>
+      <name>Refrescar indicadores (vista materializada)</name><description/><type>SQL</type><attributes/>
+      <sql>REFRESH MATERIALIZED VIEW dw.mv_indicadores_municipio_anio;</sql>
+      <useVariableSubstitution>F</useVariableSubstitution><sqlfromfile>F</sqlfromfile><sqlfilename/>
+      <sendOneStatement>F</sendOneStatement>
+      <connection>apd_recarga</connection>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>620</xloc><yloc>400</yloc>
+    </entry>
+    <entry>
+      <name>Carga terminada</name><description/><type>SUCCESS</type><attributes/>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>420</xloc><yloc>400</yloc>
+    </entry>
+    <entry>
+      <name>Abortar: ha fallado un paso</name><description/><type>ABORT</type><attributes/><message>La carga se ha detenido: revisa el log del paso que ha fallado</message>
+      <parallel>N</parallel><draw>Y</draw><nr>0</nr><xloc>220</xloc><yloc>560</yloc>
+    </entry>
+  </entries>
+  <hops>
+    <hop><from>START</from><to>t07 · Parque de vehículos (ficheros)</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>Y</unconditional></hop>
+    <hop><from>t07 · Parque de vehículos (ficheros)</from><to>t08 · Validación de calidad</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t08 · Validación de calidad</from><to>¿Cargar en la base de datos?</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>¿Cargar en la base de datos?</from><to>Carga terminada</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>¿Cargar en la base de datos?</from><to>t01 · dim_municipio</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t01 · dim_municipio</from><to>t02 · dim_tiempo</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t02 · dim_tiempo</from><to>t03 · Puntos OCM</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t03 · Puntos OCM</from><to>t04 · Puntos DGT</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t04 · Puntos DGT</from><to>t05 · Puntos OSM</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t05 · Puntos OSM</from><to>t06 · Deduplicar fuentes</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t06 · Deduplicar fuentes</from><to>t07b · Cargar fact_parque_municipio</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t07b · Cargar fact_parque_municipio</from><to>Refrescar indicadores (vista materializada)</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>Refrescar indicadores (vista materializada)</from><to>Carga terminada</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>Y</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t07 · Parque de vehículos (ficheros)</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t08 · Validación de calidad</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t01 · dim_municipio</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t02 · dim_tiempo</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t03 · Puntos OCM</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t04 · Puntos DGT</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t05 · Puntos OSM</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t06 · Deduplicar fuentes</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>t07b · Cargar fact_parque_municipio</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+    <hop><from>Refrescar indicadores (vista materializada)</from><to>Abortar: ha fallado un paso</to><from_nr>0</from_nr><to_nr>0</to_nr><enabled>Y</enabled><evaluation>N</evaluation><unconditional>N</unconditional></hop>
+  </hops>
+  <notepads>
+    <notepad><note>j00 · Job principal. Orden: primero lo que no necesita base de datos (t07, t08); después, si CARGAR_BD = S,
+las dimensiones (t01, t02), los puntos (t03-t05), la deduplicación (t06), el hecho del parque (t07b) y el refresco de indicadores.
+Con CARGAR_BD = N (por defecto) se puede ejecutar en cualquier ordenador sin PostgreSQL. Si un paso falla, el job se detiene.</note><xloc>40</xloc><yloc>10</yloc><width>900</width><heigth>60</heigth>
+      <fontname>Segoe UI</fontname><fontsize>9</fontsize><fontbold>N</fontbold><fontitalic>N</fontitalic>
+      <fontcolorred>0</fontcolorred><fontcolorgreen>0</fontcolorgreen><fontcolorblue>0</fontcolorblue>
+      <backgroundcolorred>255</backgroundcolorred><backgroundcolorgreen>205</backgroundcolorgreen><backgroundcolorblue>112</backgroundcolorblue>
+      <bordercolorred>100</bordercolorred><bordercolorgreen>100</bordercolorgreen><bordercolorblue>100</bordercolorblue><drawshadow>Y</drawshadow>
+    </notepad>
+  </notepads>
+</job>

@@ -1,0 +1,69 @@
+============================================================
+PROYECTO APD - CONSULTAS SPARQL
+============================================================
+Fecha: 2026-12-09 10:32:48
+Archivos: prueba_rdf_incorrecta.ttl
+Tripletas cargadas: 21
+
+------------------------------------------------------------
+CONSULTA 1 - Numero total de tripletas
+------------------------------------------------------------
+totalTripletas
+21
+Filas obtenidas: 1
+
+------------------------------------------------------------
+CONSULTA 2 - Recuento de entidades
+------------------------------------------------------------
+tipo | total
+https://schema.org/AdministrativeArea | 1
+https://schema.org/CivicStructure | 2
+Filas obtenidas: 2
+
+------------------------------------------------------------
+CONSULTA 3 - Estaciones por municipio
+------------------------------------------------------------
+municipio | nombre | total
+https://example.org/apd/municipio/999 | Municipio ficticio | 1
+Filas obtenidas: 1
+
+------------------------------------------------------------
+CONSULTA 4 - Estaciones sin municipio valido
+------------------------------------------------------------
+estacion
+https://example.org/apd/estacion/1
+Filas obtenidas: 1
+
+------------------------------------------------------------
+CONSULTA 5 - Coordenadas incorrectas
+------------------------------------------------------------
+estacion | latitud | longitud
+https://example.org/apd/estacion/1 | 120.0 | -0.4810
+Filas obtenidas: 1
+
+------------------------------------------------------------
+CONSULTA 6 - Identificadores duplicados
+------------------------------------------------------------
+tipo | identificador | total
+https://schema.org/CivicStructure | 1 | 2
+Filas obtenidas: 1
+
+------------------------------------------------------------
+CONSULTA 7 - Enlaces con Wikidata
+------------------------------------------------------------
+entidad | wikidata
+Filas obtenidas: 0
+Sin resultados.
+
+------------------------------------------------------------
+CONSULTA 8 - Municipios sin enlace Wikidata
+------------------------------------------------------------
+municipio | nombre
+https://example.org/apd/municipio/999 | Municipio ficticio
+Filas obtenidas: 1
+
+============================================================
+RESUMEN FINAL
+Consultas ejecutadas correctamente: 8
+Consultas con errores: 0
+============================================================

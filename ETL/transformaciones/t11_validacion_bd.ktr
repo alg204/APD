@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transformation>
+  <info>
+    <name>t11_validacion_bd</name>
+    <description>Persona 3 · Controles de recuentos, nulos, duplicados, claves, geografía y coherencia del almacén</description>
+    <extended_description/>
+    <trans_version>1.0</trans_version>
+    <trans_type>Normal</trans_type>
+    <trans_status>0</trans_status>
+    <directory>/</directory>
+    <parameters>
+      <parameter><name>APD_DIR</name><default_value>C:/APD</default_value><description>Carpeta raíz del proyecto</description></parameter>
+    </parameters>
+    <size_rowset>10000</size_rowset>
+    <sleep_time_empty>50</sleep_time_empty>
+    <sleep_time_full>50</sleep_time_full>
+    <unique_connections>N</unique_connections>
+    <feedback_shown>Y</feedback_shown>
+    <feedback_size>50000</feedback_size>
+    <using_thread_priorities>Y</using_thread_priorities>
+    <shared_objects_file/>
+    <capture_step_performance>N</capture_step_performance>
+    <step_performance_capturing_delay>1000</step_performance_capturing_delay>
+    <step_performance_capturing_size_limit>100</step_performance_capturing_size_limit>
+    <dependencies/>
+    <partitionschemas/>
+    <slaveservers/>
+    <clusterschemas/>
+    <created_user>-</created_user>
+    <created_date>2026/11/25 18:00:00.000</created_date>
+    <modified_user>-</modified_user>
+    <modified_date>2026/11/25 18:00:00.000</modified_date>
+  </info>
+  <notepads>
+    <notepad>
+      <note>t11 · Controles técnicos del almacén (persona 3). Ejecuta la parte 1 de almacen/sql/11_validacion_almacen.sql.
+Solo lectura: no modifica ninguna tabla. Ejecutar al final de j00, después de refrescar los indicadores.
+Salidas en datos/calidad: t11_validacion_bd.csv (todos los controles) y t11_errores_bd.csv (solo los ERROR).</note>
+      <xloc>40</xloc><yloc>10</yloc><width>820</width><heigth>50</heigth>
+      <fontname>Segoe UI</fontname><fontsize>9</fontsize><fontbold>N</fontbold><fontitalic>N</fontitalic>
+      <fontcolorred>0</fontcolorred><fontcolorgreen>0</fontcolorgreen><fontcolorblue>0</fontcolorblue>
+      <backgroundcolorred>255</backgroundcolorred><backgroundcolorgreen>205</backgroundcolorgreen><backgroundcolorblue>112</backgroundcolorblue>
+      <bordercolorred>100</bordercolorred><bordercolorgreen>100</bordercolorgreen><bordercolorblue>100</bordercolorblue>
+      <drawshadow>Y</drawshadow>
+    </notepad>
+  </notepads>
+  <connection>
+    <name>apd_recarga</name>
+    <server>${PG_HOST}</server>
+    <type>POSTGRESQL</type>
+    <access>Native</access>
+    <database>${PG_DB}</database>
+    <port>${PG_PORT}</port>
+    <username>${PG_USER}</username>
+    <password>${PG_PASS}</password>
+    <servername/>
+    <data_tablespace/>
+    <index_tablespace/>
+    <attributes>
+      <attribute><code>FORCE_IDENTIFIERS_TO_LOWERCASE</code><attribute>N</attribute></attribute>
+      <attribute><code>FORCE_IDENTIFIERS_TO_UPPERCASE</code><attribute>N</attribute></attribute>
+      <attribute><code>IS_CLUSTERED</code><attribute>N</attribute></attribute>
+      <attribute><code>PORT_NUMBER</code><attribute>${PG_PORT}</attribute></attribute>
+      <attribute><code>PRESERVE_RESERVED_WORD_CASE</code><attribute>Y</attribute></attribute>
+      <attribute><code>QUOTE_ALL_FIELDS</code><attribute>N</attribute></attribute>
+      <attribute><code>SUPPORTS_BOOLEAN_DATA_TYPE</code><attribute>Y</attribute></attribute>
+      <attribute><code>SUPPORTS_TIMESTAMP_DATA_TYPE</code><attribute>Y</attribute></attribute>
+      <attribute><code>USE_POOLING</code><attribute>N</attribute></attribute>
+    </attributes>
+  </connection>
+  <order>
+    <hop><from>Controles de calidad del almacén (SQL)</from><to>Escribir t11_validacion_bd.csv</to><enabled>Y</enabled></hop>
+    <hop><from>Controles de calidad del almacén (SQL)</from><to>¿Estado ERROR?</to><enabled>Y</enabled></hop>
+    <hop><from>¿Estado ERROR?</from><to>Escribir t11_errores_bd.csv</to><enabled>Y</enabled></hop>
+  </order>
+  <step>
+    <name>Controles de calidad del almacén (SQL)</name>
+    <type>TableInput</type>
+    <description/>
+    <distribute>N</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning><method>none</method><schema_name/></partitioning>
+    <connection>apd_recarga</connection>
+    <sql>WITH
+-- Estaciones de staging dentro de la provincia (código INE 03xxx de 5 cifras)
+est_ali AS (
+    SELECT * FROM stg.ocm_estaciones
+    WHERE cod_ine ~ '^03[0-9]{3}$'
+),
+con_ali AS (
+    SELECT c.* FROM stg.ocm_conectores c JOIN est_ali e USING (id_estacion)
+),
+f_ocm AS (
+    SELECT f.* FROM dw.fact_punto_recarga f
+    JOIN dw.dim_fuente s ON s.fuente_id = f.fuente_id AND s.nombre = 'OCM'
+),
+controles (orden, bloque, control, esperado, obtenido, tipo_fallo, detalle) AS (
+
+    -- ---------------------------------------------------------------- A · RECUENTOS
+    SELECT 1, 'A Recuentos', 'Municipios en dw.dim_municipio (141 + 03000)',
+           142::bigint, (SELECT count(*) FROM dw.dim_municipio), 'ERROR',
+           'Si faltan, sus hechos van a 03000 o se rechazan (ver detalle A1)'
+    UNION ALL
+    SELECT 2, 'A Recuentos', 'Miembro 03000 "sin especificar" presente',
+           1, (SELECT count(*) FROM dw.dim_municipio WHERE cod_ine = '03000' AND es_sin_especificar), 'ERROR', NULL
+    UNION ALL
+    SELECT 3, 'A Recuentos', 'Días en dw.dim_tiempo (2015-01-01 a 2026-12-31)',
+           4383, (SELECT count(*) FROM dw.dim_tiempo), 'ERROR', NULL
+    UNION ALL
+    SELECT 4, 'A Recuentos', 'Filas en dw.dim_fuente', 3, (SELECT count(*) FROM dw.dim_fuente), 'ERROR', 'DGT, OCM, OSM'
+    UNION ALL
+    SELECT 5, 'A Recuentos', 'Filas en dw.dim_acceso', 8, (SELECT count(*) FROM dw.dim_acceso), 'ERROR', NULL
+    UNION ALL
+    SELECT 6, 'A Recuentos', 'Filas en dw.dim_conector', 9, (SELECT count(*) FROM dw.dim_conector), 'ERROR', NULL
+    UNION ALL
+    SELECT 7, 'A Recuentos', 'Filas en dw.dim_rango_potencia', 4, (SELECT count(*) FROM dw.dim_rango_potencia), 'ERROR', NULL
+    UNION ALL
+    SELECT 8, 'A Recuentos', 'Operadores OCM en dw.dim_operador',
+           (SELECT count(DISTINCT operador_id_ocm) FROM stg.ocm_estaciones),
+           (SELECT count(*) FROM dw.dim_operador WHERE id_ocm IS NOT NULL), 'ERROR',
+           'Esperado = operadores distintos en staging (46)'
+    UNION ALL
+    SELECT 9, 'A Recuentos', 'Miembro "Desconocido" de dw.dim_operador',
+           1, (SELECT count(*) FROM dw.dim_operador WHERE nombre_normalizado = 'Desconocido' AND id_ocm IS NULL), 'ERROR', NULL
+    UNION ALL
+    SELECT 10, 'A Recuentos', 'Estaciones en stg.ocm_estaciones', 917, (SELECT count(*) FROM stg.ocm_estaciones), 'ERROR', NULL
+    UNION ALL
+    SELECT 11, 'A Recuentos', 'Conectores en stg.ocm_conectores', 1330, (SELECT count(*) FROM stg.ocm_conectores), 'ERROR', NULL
+    UNION ALL
+    SELECT 12, 'A Recuentos', 'Hechos OCM = conectores de staging en Alicante',
+           (SELECT count(*) FROM con_ali), (SELECT count(*) FROM f_ocm), 'ERROR',
+           'Si falta alguno, la carga lo ha perdido en un JOIN (ver detalle A12)'
+    UNION ALL
+    SELECT 13, 'A Recuentos', 'Estaciones distintas en el hecho OCM',
+           (SELECT count(*) FROM est_ali e WHERE EXISTS (SELECT 1 FROM stg.ocm_conectores c WHERE c.id_estacion = e.id_estacion)),
+           (SELECT count(DISTINCT id_origen) FROM f_ocm), 'ERROR', NULL
+    UNION ALL
+    SELECT 14, 'A Recuentos', 'Filas en dw.fact_parque_municipio (142 x 6 años)',
+           852, (SELECT count(*) FROM dw.fact_parque_municipio), 'ERROR',
+           'Las que faltan están en datos/calidad/rechazos_carga_parque.csv'
+    UNION ALL
+    SELECT 15, 'A Recuentos', 'Filas en dw.mv_indicadores_municipio_anio (141 x 6 años)',
+           846, (SELECT count(*) FROM dw.mv_indicadores_municipio_anio), 'ERROR',
+           'Excluye 03000. Si sale 0, falta REFRESH MATERIALIZED VIEW'
+
+    -- ---------------------------------------------------------------- B · NULOS
+    UNION ALL
+    SELECT 20, 'B Nulos', 'Estaciones de staging sin coordenadas',
+           0, (SELECT count(*) FROM stg.ocm_estaciones WHERE lat IS NULL OR lon IS NULL), 'ERROR', NULL
+    UNION ALL
+    SELECT 21, 'B Nulos', 'Estaciones de staging sin operador, uso o fecha',
+           0, (SELECT count(*) FROM stg.ocm_estaciones
+               WHERE operador_id_ocm IS NULL OR uso IS NULL OR fecha_ultima_verificacion IS NULL), 'ERROR', NULL
+    UNION ALL
+    SELECT 22, 'B Nulos', 'Conectores de staging sin tipo, potencia o cantidad',
+           0, (SELECT count(*) FROM stg.ocm_conectores
+               WHERE id_tipo_conector IS NULL OR potencia_kw IS NULL OR cantidad IS NULL), 'ERROR', NULL
+    UNION ALL
+    SELECT 23, 'B Nulos', 'Hechos OCM sin geometría o con geometría vacía',
+           0, (SELECT count(*) FROM f_ocm WHERE geom IS NULL OR ST_IsEmpty(geom)), 'ERROR', NULL
+    UNION ALL
+    SELECT 24, 'B Nulos', 'Parque sin población (salvo 03000)',
+           0, (SELECT count(*) FROM dw.fact_parque_municipio p JOIN dw.dim_municipio m USING (municipio_id)
+               WHERE p.poblacion IS NULL AND NOT m.es_sin_especificar), 'ERROR', NULL
+    UNION ALL
+    SELECT 25, 'B Nulos', 'Municipios reales sin geometría o con geometría no válida',
+           0, (SELECT count(*) FROM dw.dim_municipio
+               WHERE NOT es_sin_especificar AND (geom IS NULL OR ST_IsEmpty(geom) OR NOT ST_IsValid(geom))), 'AVISO',
+           'Municipio sin polígono: no se le pueden asignar puntos por geometría'
+
+    -- ---------------------------------------------------------------- C · DUPLICADOS
+    UNION ALL
+    SELECT 30, 'C Duplicados', 'Estaciones repetidas en staging',
+           0, (SELECT count(*) - count(DISTINCT id_estacion) FROM stg.ocm_estaciones), 'ERROR', NULL
+    UNION ALL
+    SELECT 31, 'C Duplicados', 'Conectores repetidos en staging (estación, conector)',
+           0, (SELECT count(*) - count(DISTINCT (id_estacion, id_conector)) FROM stg.ocm_conectores), 'ERROR', NULL
+    UNION ALL
+    SELECT 32, 'C Duplicados', 'Conector cargado más de una vez en el hecho (con cualquier fecha)',
+           0, (SELECT count(*) - count(DISTINCT (fuente_id, id_origen, id_conector_origen)) FROM dw.fact_punto_recarga), 'ERROR',
+           'La clave única incluye fecha_id: si OCM cambia la fecha, se duplicaría'
+    UNION ALL
+    SELECT 33, 'C Duplicados', 'Nombres de operador repetidos',
+           0, (SELECT count(*) - count(DISTINCT lower(nombre_normalizado)) FROM dw.dim_operador), 'ERROR', NULL
+    UNION ALL
+    SELECT 34, 'C Duplicados', 'Parque: (fecha, municipio) repetidos',
+           0, (SELECT count(*) - count(DISTINCT (fecha_id, municipio_id)) FROM dw.fact_parque_municipio), 'ERROR', NULL
+
+    -- ---------------------------------------------------------------- D · RELACIONES Y CLAVES
+    UNION ALL
+    SELECT 40, 'D Relaciones', 'Conectores de staging sin estación',
+           0, (SELECT count(*) FROM stg.ocm_conectores c
+               WHERE NOT EXISTS (SELECT 1 FROM stg.ocm_estaciones e WHERE e.id_estacion = c.id_estacion)), 'ERROR', NULL
+    UNION ALL
+    SELECT 41, 'D Relaciones', 'Estaciones de staging sin conectores',
+           0, (SELECT count(*) FROM stg.ocm_estaciones e
+               WHERE NOT EXISTS (SELECT 1 FROM stg.ocm_conectores c WHERE c.id_estacion = e.id_estacion)), 'AVISO', NULL
+    UNION ALL
+    SELECT 42, 'D Relaciones', 'Operadores de staging sin fila en dw.dim_operador',
+           0, (SELECT count(DISTINCT e.operador_id_ocm) FROM stg.ocm_estaciones e
+               WHERE NOT EXISTS (SELECT 1 FROM dw.dim_operador o WHERE o.id_ocm = e.operador_id_ocm)), 'ERROR',
+           'La carga 08 haría desaparecer sus conectores sin avisar'
+    UNION ALL
+    SELECT 43, 'D Relaciones', 'Hechos con operador "Desconocido"',
+           0, (SELECT count(*) FROM f_ocm f JOIN dw.dim_operador o USING (operador_id) WHERE o.id_ocm IS NULL), 'AVISO', NULL
+    UNION ALL
+    SELECT 44, 'D Relaciones', 'Hechos con estación que no está en staging',
+           0, (SELECT count(*) FROM f_ocm f
+               WHERE NOT EXISTS (SELECT 1 FROM stg.ocm_estaciones e WHERE e.id_estacion::varchar = f.id_origen)), 'ERROR', NULL
+    UNION ALL
+    SELECT 45, 'D Relaciones', 'Hechos cuyo operador no coincide con el de staging',
+           0, (SELECT count(*) FROM f_ocm f JOIN dw.dim_operador o USING (operador_id)
+               JOIN stg.ocm_estaciones e ON e.id_estacion::varchar = f.id_origen
+               WHERE o.id_ocm IS DISTINCT FROM e.operador_id_ocm), 'ERROR', NULL
+    UNION ALL
+    SELECT 46, 'D Relaciones', 'Hechos cuyo tipo de conector no coincide con staging',
+           0, (SELECT count(*) FROM f_ocm f JOIN dw.dim_conector d USING (conector_id)
+               JOIN stg.ocm_conectores c ON c.id_estacion::varchar = f.id_origen AND c.id_conector::varchar = f.id_conector_origen
+               WHERE d.id_ocm IS NOT NULL AND d.id_ocm &lt;&gt; c.id_tipo_conector), 'ERROR', NULL
+    UNION ALL
+    SELECT 47, 'D Relaciones', 'Conectores clasificados como "Otro"',
+           (SELECT count(*) FROM con_ali c WHERE NOT EXISTS (SELECT 1 FROM dw.dim_conector d WHERE d.id_ocm = c.id_tipo_conector)),
+           (SELECT count(*) FROM f_ocm f JOIN dw.dim_conector d USING (conector_id) WHERE d.tipo = 'Otro'), 'ERROR',
+           'Tipos de OCM que no están en el catálogo (13, 16, 17, 18)'
+    UNION ALL
+    SELECT 48, 'D Relaciones', 'Hechos con acceso distinto al uso de staging',
+           0, (SELECT count(*) FROM f_ocm f JOIN dw.dim_acceso a USING (acceso_id)
+               JOIN stg.ocm_estaciones e ON e.id_estacion::varchar = f.id_origen
+               WHERE a.tipo &lt;&gt; CASE WHEN e.uso = 'Privado - clientes/personal/visitas'
+                                    THEN 'Privado - clientes/personal' ELSE e.uso END), 'ERROR', NULL
+
+    -- ---------------------------------------------------------------- E · GEOGRAFÍA
+    UNION ALL
+    SELECT 50, 'E Geografía', 'Estaciones de staging fuera de la provincia (excluidas de la carga)',
+           2, (SELECT count(*) FROM stg.ocm_estaciones WHERE cod_ine IS NULL OR cod_ine !~ '^03[0-9]{3}$'), 'AVISO',
+           'Torrent (Valencia) y Santomera (Murcia): se anuncian "Dir. Alicante" en OCM'
+    UNION ALL
+    SELECT 51, 'E Geografía', 'Estaciones cuyo código INE no existe en dw.dim_municipio',
+           0, (SELECT count(*) FROM est_ali e WHERE NOT EXISTS (SELECT 1 FROM dw.dim_municipio m WHERE m.cod_ine = e.cod_ine)), 'ERROR',
+           'La carga las manda a 03000 en lugar de a su municipio'
+    UNION ALL
+    SELECT 52, 'E Geografía', 'Hechos OCM asignados al municipio técnico 03000',
+           0, (SELECT count(*) FROM f_ocm f JOIN dw.dim_municipio m USING (municipio_id) WHERE m.cod_ine = '03000'), 'ERROR',
+           'OCM siempre trae coordenadas: ninguna estación debería quedar sin municipio'
+    UNION ALL
+    SELECT 53, 'E Geografía', 'Hechos con municipio distinto al código INE de staging',
+           0, (SELECT count(*) FROM f_ocm f JOIN dw.dim_municipio m USING (municipio_id)
+               JOIN stg.ocm_estaciones e ON e.id_estacion::varchar = f.id_origen
+               WHERE m.cod_ine &lt;&gt; e.cod_ine AND m.cod_ine &lt;&gt; '03000'), 'ERROR', NULL
+    UNION ALL
+    SELECT 54, 'E Geografía', 'Estaciones fuera del polígono de su municipio (a menos de 2 km)',
+           18, (SELECT count(DISTINCT f.id_origen) FROM f_ocm f JOIN dw.dim_municipio m USING (municipio_id)
+                WHERE m.geom IS NOT NULL AND NOT ST_Intersects(m.geom, f.geom)
+                  AND ST_DWithin(m.geom::geography, f.geom::geography, 2000)), 'AVISO',
+           'Asignadas por cercanía en la limpieza (costa y límites municipales)'
+    UNION ALL
+    SELECT 55, 'E Geografía', 'Estaciones a más de 2 km de su municipio',
+           0, (SELECT count(DISTINCT f.id_origen) FROM f_ocm f JOIN dw.dim_municipio m USING (municipio_id)
+               WHERE m.geom IS NOT NULL AND NOT ST_DWithin(m.geom::geography, f.geom::geography, 2000)), 'ERROR', NULL
+    UNION ALL
+    SELECT 56, 'E Geografía', 'Geometrías de hechos con SRID distinto de 4326',
+           0, (SELECT count(*) FROM dw.fact_punto_recarga WHERE ST_SRID(geom) &lt;&gt; 4326), 'ERROR', NULL
+
+    -- ---------------------------------------------------------------- F · COHERENCIA
+    UNION ALL
+    SELECT 60, 'F Coherencia', 'Potencia fuera de su rango de potencia',
+           0, (SELECT count(*) FROM dw.fact_punto_recarga f JOIN dw.dim_rango_potencia r USING (rango_id)
+               WHERE f.potencia_kw &lt; r.kw_min OR (r.kw_max IS NOT NULL AND f.potencia_kw &gt;= r.kw_max)), 'ERROR', NULL
+    UNION ALL
+    SELECT 61, 'F Coherencia', 'es_rapido no coincide con el rango (Rápida / Ultrarrápida)',
+           0, (SELECT count(*) FROM dw.fact_punto_recarga f JOIN dw.dim_rango_potencia r USING (rango_id)
+               WHERE f.es_rapido &lt;&gt; (r.kw_min &gt;= 50)), 'ERROR', NULL
+    UNION ALL
+    SELECT 62, 'F Coherencia', 'Potencia o tomas distintas de staging',
+           0, (SELECT count(*) FROM f_ocm f
+               JOIN stg.ocm_conectores c ON c.id_estacion::varchar = f.id_origen AND c.id_conector::varchar = f.id_conector_origen
+               WHERE f.potencia_kw &lt;&gt; round(c.potencia_kw, 1) OR f.num_tomas &lt;&gt; c.cantidad), 'ERROR', NULL
+    UNION ALL
+    SELECT 63, 'F Coherencia', 'Hecho con fecha posterior a hoy',
+           0, (SELECT count(*) FROM dw.fact_punto_recarga f JOIN dw.dim_tiempo t USING (fecha_id) WHERE t.fecha &gt; current_date), 'ERROR', NULL
+    UNION ALL
+    SELECT 64, 'F Coherencia', 'Años 2020-2025 sin ningún punto público en toda la provincia',
+           0, (SELECT count(*) FROM (SELECT anio FROM dw.mv_indicadores_municipio_anio
+                                     GROUP BY anio HAVING sum(n_puntos_publicos) = 0) s), 'ERROR',
+           'v_red_anual acumula altas: fecha_id debería ser la fecha de alta, no la de verificación'
+    UNION ALL
+    SELECT 65, 'F Coherencia', 'Parque: BEV + PHEV distinto de la etiqueta CERO',
+           0, (SELECT count(*) FROM dw.fact_parque_municipio WHERE bev_estimado + phev_estimado &lt;&gt; n_distintivo_cero), 'ERROR', NULL
+    UNION ALL
+    SELECT 66, 'F Coherencia', 'Parque: turismos mayor que el parque total',
+           0, (SELECT count(*) FROM dw.fact_parque_municipio WHERE parque_turismos &gt; parque_total), 'ERROR', NULL
+    UNION ALL
+    SELECT 67, 'F Coherencia', 'Conector "Otro" con marcas de tipo (one-hot) activadas',
+           0, (SELECT count(*) FROM dw.dim_conector WHERE tipo = 'Otro' AND (es_tipo2 OR es_ccs OR es_chademo OR es_schuko OR es_tesla)), 'ERROR', NULL
+    UNION ALL
+    SELECT 68, 'F Coherencia', 'Conectores conocidos sin tipo de corriente o sin marca one-hot',
+           0, (SELECT count(*) FROM dw.dim_conector WHERE tipo &lt;&gt; 'Otro' AND tipo &lt;&gt; 'Tipo 1 (J1772)'
+               AND (corriente IS NULL OR NOT (es_tipo2 OR es_ccs OR es_chademo OR es_schuko OR es_tesla))), 'ERROR', NULL
+)
+SELECT bloque,
+       control,
+       esperado,
+       obtenido,
+       CASE WHEN obtenido = esperado THEN 'OK' ELSE tipo_fallo END AS estado,
+       CASE WHEN obtenido = esperado THEN NULL ELSE detalle END    AS detalle
+FROM controles
+ORDER BY orden</sql>
+    <limit>0</limit>
+    <lookup/>
+    <execute_each_row>N</execute_each_row>
+    <variables_active>N</variables_active>
+    <lazy_conversion_active>N</lazy_conversion_active>
+    <cached_row_meta>N</cached_row_meta>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps><input></input><output></output></remotesteps>
+    <GUI><xloc>80</xloc><yloc>120</yloc><draw>Y</draw></GUI>
+  </step>
+  <step>
+    <name>Escribir t11_validacion_bd.csv</name>
+    <type>TextFileOutput</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning><method>none</method><schema_name/></partitioning>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_forced>N</enclosure_forced>
+    <enclosure_fix_disabled>N</enclosure_fix_disabled>
+    <header>Y</header>
+    <footer>N</footer>
+    <format>DOS</format>
+    <compression>None</compression>
+    <encoding>UTF-8</encoding>
+    <endedLine/>
+    <fileNameInField>N</fileNameInField>
+    <fileNameField/>
+    <create_parent_folder>Y</create_parent_folder>
+    <file>
+      <name>${APD_DIR}/datos/calidad/t11_validacion_bd</name>
+      <servlet_output>N</servlet_output>
+      <do_not_open_new_file_init>N</do_not_open_new_file_init>
+      <extention>csv</extention>
+      <append>N</append>
+      <split>N</split>
+      <haspartno>N</haspartno>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <SpecifyFormat>N</SpecifyFormat>
+      <date_time_format/>
+      <add_to_result_filenames>Y</add_to_result_filenames>
+      <pad>N</pad>
+      <fast_dump>N</fast_dump>
+      <splitevery>0</splitevery>
+    </file>
+    <fields><field><name>bloque</name><type>String</type><format/><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>control</name><type>String</type><format/><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>esperado</name><type>Integer</type><format>0</format><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>obtenido</name><type>Integer</type><format>0</format><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>estado</name><type>String</type><format/><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>detalle</name><type>String</type><format/><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field></fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps><input></input><output></output></remotesteps>
+    <GUI><xloc>320</xloc><yloc>60</yloc><draw>Y</draw></GUI>
+  </step>
+  <step>
+    <name>¿Estado ERROR?</name>
+    <type>FilterRows</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning><method>none</method><schema_name/></partitioning>
+    <send_true_to>Escribir t11_errores_bd.csv</send_true_to>
+    <send_false_to/>
+    <compare>
+      <condition><negated>N</negated><leftvalue>estado</leftvalue><function>=</function><rightvalue/><value><name>constant</name><type>String</type><text>ERROR</text><length>-1</length><precision>-1</precision><isnull>N</isnull><mask/></value></condition>
+    </compare>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps><input></input><output></output></remotesteps>
+    <GUI><xloc>320</xloc><yloc>200</yloc><draw>Y</draw></GUI>
+  </step>
+  <step>
+    <name>Escribir t11_errores_bd.csv</name>
+    <type>TextFileOutput</type>
+    <description/>
+    <distribute>Y</distribute>
+    <custom_distribution/>
+    <copies>1</copies>
+    <partitioning><method>none</method><schema_name/></partitioning>
+    <separator>;</separator>
+    <enclosure>"</enclosure>
+    <enclosure_forced>N</enclosure_forced>
+    <enclosure_fix_disabled>N</enclosure_fix_disabled>
+    <header>Y</header>
+    <footer>N</footer>
+    <format>DOS</format>
+    <compression>None</compression>
+    <encoding>UTF-8</encoding>
+    <endedLine/>
+    <fileNameInField>N</fileNameInField>
+    <fileNameField/>
+    <create_parent_folder>Y</create_parent_folder>
+    <file>
+      <name>${APD_DIR}/datos/calidad/t11_errores_bd</name>
+      <servlet_output>N</servlet_output>
+      <do_not_open_new_file_init>N</do_not_open_new_file_init>
+      <extention>csv</extention>
+      <append>N</append>
+      <split>N</split>
+      <haspartno>N</haspartno>
+      <add_date>N</add_date>
+      <add_time>N</add_time>
+      <SpecifyFormat>N</SpecifyFormat>
+      <date_time_format/>
+      <add_to_result_filenames>Y</add_to_result_filenames>
+      <pad>N</pad>
+      <fast_dump>N</fast_dump>
+      <splitevery>0</splitevery>
+    </file>
+    <fields><field><name>bloque</name><type>String</type><format/><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>control</name><type>String</type><format/><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>esperado</name><type>Integer</type><format>0</format><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>obtenido</name><type>Integer</type><format>0</format><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>estado</name><type>String</type><format/><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field><field><name>detalle</name><type>String</type><format/><currency/><decimal/><group/><nullif/><trim_type>none</trim_type><length>-1</length><precision>-1</precision></field></fields>
+    <attributes/>
+    <cluster_schema/>
+    <remotesteps><input></input><output></output></remotesteps>
+    <GUI><xloc>560</xloc><yloc>200</yloc><draw>Y</draw></GUI>
+  </step>
+  <step_error_handling/>
+  <slave-step-copy-partition-distribution/>
+  <slave_transformation>N</slave_transformation>
+</transformation>

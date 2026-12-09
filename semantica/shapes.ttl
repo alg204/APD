@@ -1,0 +1,162 @@
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix apd: <https://example.org/apd/> .
+
+# ==========================================
+# 1. VALIDACION DE ESTACIONES DE RECARGA
+# ==========================================
+
+apd:EstacionShape
+    a sh:NodeShape ;
+    sh:targetClass schema:CivicStructure ;
+    sh:nodeKind sh:IRI ;
+
+    sh:property [
+        sh:path schema:identifier ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:minLength 1 ;
+        sh:message "La estacion debe tener un identificador."
+    ] ;
+
+    sh:property [
+        sh:path schema:name ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:minLength 1 ;
+        sh:message "La estacion debe tener un nombre."
+    ] ;
+
+    sh:property [
+        sh:path schema:containedInPlace ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class schema:AdministrativeArea ;
+        sh:nodeKind sh:IRI ;
+        sh:message "La estacion debe pertenecer a un municipio."
+    ] ;
+
+    sh:property [
+        sh:path schema:geo ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class schema:GeoCoordinates ;
+        sh:message "La estacion debe tener coordenadas."
+    ] ;
+
+    sh:property [
+        sh:path schema:additionalProperty ;
+        sh:class schema:PropertyValue ;
+        sh:message "Las caracteristicas deben ser PropertyValue."
+    ] .
+
+# ==========================================
+# 2. VALIDACION DE MUNICIPIOS
+# ==========================================
+
+apd:MunicipioShape
+    a sh:NodeShape ;
+    sh:targetClass schema:AdministrativeArea ;
+    sh:nodeKind sh:IRI ;
+
+    sh:property [
+        sh:path schema:identifier ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:pattern "^[0-9]{5}$" ;
+        sh:message "El codigo INE debe tener cinco digitos."
+    ] ;
+
+    sh:property [
+        sh:path schema:name ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:minLength 1 ;
+        sh:message "El municipio debe tener un nombre."
+    ] .
+
+# ==========================================
+# 3. VALIDACION DE OPERADORES
+# ==========================================
+
+apd:OperadorShape
+    a sh:NodeShape ;
+    sh:targetClass schema:Organization ;
+    sh:nodeKind sh:IRI ;
+
+    sh:property [
+        sh:path schema:identifier ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:minLength 1 ;
+        sh:message "El operador debe tener un identificador."
+    ] ;
+
+    sh:property [
+        sh:path schema:name ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:minLength 1 ;
+        sh:message "El operador debe tener un nombre."
+    ] ;
+
+    sh:property [
+        sh:path schema:location ;
+        sh:class schema:CivicStructure ;
+        sh:message "La ubicacion debe corresponder a una estacion."
+    ] .
+
+# ==========================================
+# 4. VALIDACION DE COORDENADAS
+# ==========================================
+
+apd:CoordenadasShape
+    a sh:NodeShape ;
+    sh:targetClass schema:GeoCoordinates ;
+
+    sh:property [
+        sh:path schema:latitude ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive -90 ;
+        sh:maxInclusive 90 ;
+        sh:message "La latitud debe estar entre -90 y 90."
+    ] ;
+
+    sh:property [
+        sh:path schema:longitude ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive -180 ;
+        sh:maxInclusive 180 ;
+        sh:message "La longitud debe estar entre -180 y 180."
+    ] .
+
+# ==========================================
+# 5. VALIDACION DE CARACTERISTICAS TECNICAS
+# ==========================================
+
+apd:CaracteristicaShape
+    a sh:NodeShape ;
+    sh:targetClass schema:PropertyValue ;
+
+    sh:property [
+        sh:path schema:name ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:minLength 1 ;
+        sh:message "La caracteristica debe tener un nombre."
+    ] ;
+
+    sh:property [
+        sh:path schema:value ;
+        sh:minCount 1 ;
+        sh:message "La caracteristica debe tener un valor."
+    ] .

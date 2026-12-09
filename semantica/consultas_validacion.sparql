@@ -1,0 +1,141 @@
+
+# ==========================================
+# CONSULTA 1 - Numero total de tripletas
+# ==========================================
+
+SELECT (COUNT(*) AS ?totalTripletas)
+WHERE {
+    ?s ?p ?o .
+}
+
+# ==========================================
+# CONSULTA 2 - Recuento de entidades
+# ==========================================
+
+PREFIX schema: <https://schema.org/>
+
+SELECT ?tipo (COUNT(DISTINCT ?entidad) AS ?total)
+WHERE {
+    ?entidad a ?tipo .
+    VALUES ?tipo {
+        schema:CivicStructure
+        schema:AdministrativeArea
+        schema:Organization
+    }
+}
+GROUP BY ?tipo
+ORDER BY ?tipo
+
+# ==========================================
+# CONSULTA 3 - Estaciones por municipio
+# ==========================================
+
+PREFIX schema: <https://schema.org/>
+
+SELECT ?municipio ?nombre
+       (COUNT(DISTINCT ?estacion) AS ?total)
+WHERE {
+    ?municipio a schema:AdministrativeArea ;
+               schema:name ?nombre .
+    OPTIONAL {
+        ?estacion a schema:CivicStructure ;
+                  schema:containedInPlace ?municipio .
+    }
+}
+GROUP BY ?municipio ?nombre
+ORDER BY DESC(?total)
+
+# ==========================================
+# CONSULTA 4 - Estaciones sin municipio valido
+# ==========================================
+
+PREFIX schema: <https://schema.org/>
+
+SELECT DISTINCT ?estacion
+WHERE {
+    ?estacion a schema:CivicStructure .
+    FILTER NOT EXISTS {
+        ?estacion schema:containedInPlace ?municipio .
+        ?municipio a schema:AdministrativeArea .
+    }
+}
+
+# ==========================================
+# CONSULTA 5 - Coordenadas incorrectas
+# ==========================================
+
+PREFIX schema: <https://schema.org/>
+
+SELECT ?estacion ?latitud ?longitud
+WHERE {
+    ?estacion a schema:CivicStructure ;
+              schema:geo ?geo .
+    ?geo schema:latitude ?latitud ;
+         schema:longitude ?longitud .
+    FILTER (
+        ?latitud < -90 ||
+        ?latitud > 90 ||
+        ?longitud < -180 ||
+        ?longitud > 180
+    )
+}
+
+# ==========================================
+# CONSULTA 6 - Identificadores duplicados
+# ==========================================
+
+PREFIX schema: <https://schema.org/>
+
+SELECT ?tipo ?identificador
+       (COUNT(DISTINCT ?entidad) AS ?total)
+WHERE {
+    ?entidad a ?tipo ;
+             schema:identifier ?identificador .
+    VALUES ?tipo {
+        schema:CivicStructure
+        schema:AdministrativeArea
+        schema:Organization
+    }
+}
+GROUP BY ?tipo ?identificador
+HAVING (COUNT(DISTINCT ?entidad) > 1)
+
+# ==========================================
+# CONSULTA 7 - Enlaces con Wikidata
+# ==========================================
+
+PREFIX schema: <https://schema.org/>
+
+SELECT DISTINCT ?entidad ?wikidata
+WHERE {
+    ?entidad schema:sameAs ?wikidata .
+    FILTER (
+        isIRI(?wikidata) &&
+        REGEX(
+            STR(?wikidata),
+            "^https?://www[.]wikidata[.]org/entity/Q[1-9][0-9]*$"
+        )
+    )
+}
+
+# ==========================================
+# CONSULTA 8 - Municipios sin enlace Wikidata
+# ==========================================
+
+PREFIX schema: <https://schema.org/>
+
+SELECT ?municipio ?nombre
+WHERE {
+    ?municipio a schema:AdministrativeArea ;
+               schema:name ?nombre .
+    FILTER NOT EXISTS {
+        ?municipio schema:sameAs ?wikidata .
+        FILTER (
+            isIRI(?wikidata) &&
+            REGEX(
+                STR(?wikidata),
+                "^https?://www[.]wikidata[.]org/entity/Q[1-9][0-9]*$"
+            )
+        )
+    }
+}

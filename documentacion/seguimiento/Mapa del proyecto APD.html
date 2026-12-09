@@ -1,0 +1,422 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Mapa del proyecto APD</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap">
+<style>
+/* Layout: cabecera con el problema, mapa en 4 columnas (fuentes → objetivos → casos de uso → preguntas) unidas por cables, y debajo pasos y métricas */
+:root {
+  --bg: #F3F4F8;
+  --surface: #FFFFFF;
+  --ink: #161A2C;
+  --muted: #586079;
+  --rule: #D6D9E4;
+  --accent: #2543C4;
+  --accent-soft: #E3E8FB;
+  --wire: #B3B9CF;
+  --ok: #1D7A4B;
+  --ready: #2543C4;
+  --run: #A36200;
+  --todo: #7D8399;
+  --font-display: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F111A; --surface: #181B27; --ink: #E6E8F2; --muted: #9AA1BA; --rule: #2B3043;
+    --accent: #8299FF; --accent-soft: #232A4A; --wire: #3D4462;
+    --ok: #52C48D; --ready: #8299FF; --run: #E2A23B; --todo: #7E849C; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0F111A; --surface: #181B27; --ink: #E6E8F2; --muted: #9AA1BA; --rule: #2B3043;
+  --accent: #8299FF; --accent-soft: #232A4A; --wire: #3D4462;
+  --ok: #52C48D; --ready: #8299FF; --run: #E2A23B; --todo: #7E849C; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.45;
+  padding-block: 32px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+h1, h2 { font-family: var(--font-display); font-stretch: 112%; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(28px, 4.2vw, 44px); font-weight: 800; line-height: 1.05; letter-spacing: -0.01em; }
+h2 { font-size: 21px; font-weight: 700; }
+p { margin: 0; }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.mono { font-family: var(--font-mono); }
+
+/* Cabecera */
+header { display: flex; flex-direction: column; gap: 12px; }
+.question { font-family: var(--font-display); font-stretch: 105%; font-weight: 600; font-size: clamp(19px, 2.3vw, 24px); line-height: 1.25; max-width: 60ch; color: var(--accent); text-wrap: balance; }
+.problem { color: var(--muted); max-width: 75ch; }
+.wwww { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.wwww > div { background: var(--surface); padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.wwww b { font-family: var(--font-mono); font-weight: 500; font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); }
+.wwww span { font-size: 14px; }
+@media (max-width: 760px) { .wwww { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .wwww { grid-template-columns: 1fr; } }
+
+/* Barra de detalle y leyenda */
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: flex-start; justify-content: space-between; }
+.detail { flex: 1 1 520px; min-width: 0; min-height: 92px; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.detail .d-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.detail .d-id { font-family: var(--font-mono); color: var(--accent); font-size: 13px; }
+.detail .d-title { font-weight: 600; font-size: 16px; }
+.detail .d-body { color: var(--muted); max-width: 90ch; }
+.detail .d-links { font-size: 13px; color: var(--muted); }
+.detail .d-links b { color: var(--ink); font-weight: 500; }
+.clear { align-self: flex-start; font: inherit; font-size: 13px; color: var(--accent); background: none; border: 1px solid var(--rule); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+.clear:hover { border-color: var(--accent); }
+.legend { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--muted); }
+.legend .row { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+
+/* Estado */
+.st { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 500; white-space: nowrap; }
+.st::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.st.ok { color: var(--ok); }
+.st.ready { color: var(--ready); }
+.st.run { color: var(--run); }
+.st.todo { color: var(--todo); }
+.st.todo::before { background: transparent; border: 1.5px solid currentColor; }
+.ext-tag { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); border: 1px dashed var(--muted); border-radius: 3px; padding: 0 5px; }
+
+/* Mapa */
+.map-scroll { overflow-x: auto; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.map { position: relative; width: 1200px; padding: 18px 0 24px; display: grid; grid-template-columns: repeat(4, 252px); column-gap: calc((1200px - 4 * 252px) / 3); }
+.map svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.col { display: flex; flex-direction: column; gap: 10px; position: relative; z-index: 1; }
+.col-head { display: flex; flex-direction: column; gap: 2px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); margin-bottom: 4px; }
+.col-head .stage { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
+.col-head h2 { font-size: 18px; }
+.node {
+  text-align: left; font: inherit; color: inherit; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 5px;
+  padding: 9px 11px 10px; display: flex; flex-direction: column; gap: 4px;
+  transition: opacity .15s, border-color .15s, box-shadow .15s;
+}
+.node:hover { border-color: var(--accent); }
+.node:focus-visible, .chip:focus-visible, .clear:focus-visible, .mrow:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.node.ext { border-style: dashed; border-color: var(--muted); }
+.node .n-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.node .n-id { font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
+.node .n-title { font-weight: 600; font-size: 14.5px; line-height: 1.25; }
+.node .n-sub { font-size: 13px; color: var(--muted); line-height: 1.35; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.chip { font-family: var(--font-mono); font-size: 11px; padding: 1px 6px; border-radius: 3px; border: 1px solid var(--rule); background: var(--bg); color: var(--muted); cursor: pointer; }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.chip.on { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.map.has-sel .node { opacity: .28; }
+.map.has-sel .node.on { opacity: 1; border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.map.has-sel .node.sel { background: var(--accent-soft); }
+.hub { grid-column: 2 / span 1; }
+.key { font-size: 13px; color: var(--muted); border: 1px solid var(--rule); border-radius: 5px; padding: 8px 11px; background: var(--bg); }
+.key b { color: var(--ink); font-weight: 600; }
+.edge { fill: none; stroke: var(--wire); stroke-width: 1.2; transition: stroke .15s, opacity .15s; }
+.edge.ext { stroke-dasharray: 4 4; }
+.map.has-sel .edge { opacity: .15; }
+.map.has-sel .edge.on { opacity: 1; stroke: var(--accent); stroke-width: 2; }
+.scroll-hint { font-size: 13px; color: var(--muted); display: none; }
+@media (max-width: 1240px) { .scroll-hint { display: block; } }
+
+/* Pasos */
+.lower { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px; align-items: start; }
+@media (max-width: 900px) { .lower { grid-template-columns: minmax(0, 1fr); } }
+section { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.note { font-size: 13px; color: var(--muted); }
+ol.steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0; counter-reset: s; }
+ol.steps li { counter-increment: s; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 4px 10px; padding: 11px 0; border-top: 1px solid var(--rule); }
+ol.steps li::before { content: counter(s); font-family: var(--font-display); font-weight: 800; font-stretch: 112%; font-size: 22px; line-height: 1; color: var(--accent); grid-row: span 2; }
+ol.steps .s-t { font-weight: 600; }
+ol.steps .s-d { font-size: 13.5px; color: var(--muted); }
+ol.steps .s-d .mono { font-size: 12px; color: var(--ink); }
+
+/* Métricas */
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 560px; }
+th { text-align: left; font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); padding: 6px 8px; border-bottom: 2px solid var(--ink); }
+td { padding: 7px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td.mid { font-family: var(--font-mono); font-size: 12px; color: var(--accent); white-space: nowrap; }
+td.thr { white-space: nowrap; font-variant-numeric: tabular-nums; }
+tr.group td { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); background: var(--bg); border-bottom: 1px solid var(--rule); padding-top: 12px; }
+tr.mrow { cursor: pointer; }
+tr.mrow:hover td { background: var(--accent-soft); }
+tr.mrow.on td { background: var(--accent-soft); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">APD · Universidad de Alicante · Curso 2026-2027</div>
+    <h1>Vehículo eléctrico y recarga en la provincia de Alicante</h1>
+    <p class="question">¿Crece la infraestructura pública de recarga al mismo ritmo que el parque de vehículos eléctricos en la provincia de Alicante, y dónde hay déficit?</p>
+    <p class="problem">No existe una medida pública, local y actualizada del equilibrio entre coches eléctricos y potencia de recarga. Los datos existen, pero están dispersos en formatos distintos (XML, longitud fija, JSON, CSV, Parquet, shapefile), a escalas distintas y, en el caso de la red oficial, solo como foto del día.</p>
+    <div class="wwww">
+      <div><b>Who</b><span>Ministerio y DGT, GVA y Diputación, ayuntamientos, conductores, operadores de recarga, flotas, investigadores.</span></div>
+      <div><b>What</b><span>Falta una medida local de vehículos eléctricos frente a potencia pública; fuentes dispersas y sin histórico oficial.</span></div>
+      <div><b>Where</b><span>Provincia de Alicante, por municipio y por punto. Desde 2017–2020 hasta hoy, con el AFIR en vigor desde abril de 2024.</span></div>
+      <div><b>Why</b><span>Inversiones y ayudas basadas en datos, menos incertidumbre para el usuario y un dataset abierto que hoy no existe.</span></div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="detail" id="detail" aria-live="polite"></div>
+    <div class="legend">
+      <div class="row"><span class="st ok">Hecho</span><span class="st ready">Script listo</span><span class="st run">En curso</span><span class="st todo">Pendiente</span></div>
+      <div class="row"><span class="ext-tag">Ampliación</span><span>Aire: propuesta nueva, no estaba en la Fase 1</span></div>
+      <div class="row">Estado a 16 de octubre de 2026</div>
+    </div>
+  </div>
+
+  <div>
+    <p class="scroll-hint">Desliza el mapa en horizontal para ver las cuatro columnas.</p>
+    <div class="map-scroll">
+      <div class="map" id="map">
+        <svg id="wires" aria-hidden="true"></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="lower">
+    <section>
+      <h2>Qué hacer ahora, en orden</h2>
+      <ol class="steps">
+        <li><span class="s-t">Programar la captura diaria del XML de la DGT</span><span class="s-d">Es lo único que no se puede recuperar después: cada día sin descargar es histórico perdido. Programador de tareas de Windows o cron, guardando cada fichero con la fecha. <span class="mono">OE2 · M4</span></span></li>
+        <li><span class="s-t">Parsear el XML a una tabla de puntos</span><span class="s-d">Elegir el identificador estable de cada punto y sacar ubicación, potencia, conectores, operador y acceso. <span class="mono">OE1 · M1 M2 M3</span></span></li>
+        <li><span class="s-t">Ejecutar el script de calidad del aire</span><span class="s-d"><span class="mono">descargar_aire_eea.py</span> ya está listo y se cruza solo con Open Charge Map. <span class="mono">OE7 · M16 M17</span></span></li>
+        <li><span class="s-t">Descargar matriculaciones y parque</span><span class="s-d">Filtrar pronto por provincia 03 y por BEV/PHEV, leyendo por bloques. <span class="mono">OE3 · M6</span></span></li>
+        <li><span class="s-t">Serie de OpenStreetMap y conciliación de fuentes</span><span class="s-d">ohsome por municipio y mes; emparejar DGT, OSM y OCM a menos de 50 m y quitar duplicados. Validar totales con ANFAC. <span class="mono">OE4 · M5 M7</span></span></li>
+        <li><span class="s-t">Integrar por código INE y calcular indicadores</span><span class="s-d">Unir puntos, vehículos, padrón y aire por municipio y año. <span class="mono">OE5 · M8–M13</span></span></li>
+        <li><span class="s-t">Mapa y panel</span><span class="s-d">Comprobar que el producto resuelve todos los casos de uso. <span class="mono">OE6 · M14 M15</span></span></li>
+      </ol>
+    </section>
+    <section>
+      <h2>Métricas</h2>
+      <p class="note">Pulsa una métrica para ver dónde se usa en el mapa.</p>
+      <div class="table-scroll"><table id="mtable"><thead><tr><th>ID</th><th>Métrica</th><th>Definición</th><th>Umbral</th></tr></thead><tbody></tbody></table></div>
+    </section>
+  </div>
+</div>
+
+<script>
+const COLS = [
+  { key: "F", stage: "Adquisición", title: "Fuentes de datos" },
+  { key: "OE", stage: "Preparación e integración", title: "Objetivos (el trabajo)" },
+  { key: "CU", stage: "Producto", title: "Casos de uso" },
+  { key: "PI", stage: "Respuestas", title: "Preguntas" },
+];
+
+const NODES = [
+  // Fuentes
+  { id: "F1", col: "F", title: "DGT · Puntos de recarga", sub: "XML DATEX2, foto diaria de la red oficial. Sin histórico.", st: "run",
+    body: "Fichero de ~48 MB actualizado cada 24 h con ubicación, potencia, conectores, operador y acceso de cada punto. Solo muestra el estado del día, así que el histórico hay que construirlo descargándolo a diario y comparando fotos (altas y bajas).", to: ["OE1", "OE2"] },
+  { id: "F2", col: "F", title: "Open Charge Map", sub: "917 estaciones con fecha de alta desde 2017. Limpio y asignado a municipio.", st: "ok",
+    body: "CSV ya procesado con limpiar_ocm.py: 916 estaciones dentro de la provincia, 708 públicas y operativas en 100 de 141 municipios. Da altas (DateCreated) pero no bajas.", to: ["OE2", "OE4"] },
+  { id: "F3", col: "F", title: "OpenStreetMap · ohsome", sub: "Puntos mapeados por municipio y mes.", st: "todo",
+    body: "API de historial de OSM. Permite reconstruir la serie mensual por municipio antes de empezar las capturas propias. Mide lo mapeado, no la red real.", to: ["OE2", "OE4"] },
+  { id: "F4", col: "F", title: "DGT · Matriculaciones", sub: "Microdatos MATRABA, campos de longitud fija.", st: "todo",
+    body: "Vehículos matriculados con tipo de propulsión y municipio del titular. Ficheros grandes: filtrar pronto por provincia y BEV/PHEV. Sesgo de renting matriculado en la sede.", to: ["OE3"] },
+  { id: "F5", col: "F", title: "DGT · Parque de vehículos", sub: "Stock anual en circulación.", st: "todo",
+    body: "Microdatos anuales del parque. Complementa las matriculaciones y reduce el sesgo de domicilio.", to: ["OE3"] },
+  { id: "F6", col: "F", title: "INE · Padrón municipal", sub: "Población por municipio y año.", st: "todo",
+    body: "Necesario para la densidad de recarga (M10) y la población sin recarga (M12).", to: ["OE5"] },
+  { id: "F7", col: "F", title: "IGN · Límites municipales", sub: "141 municipios con código INE (GeoJSON).", st: "ok",
+    body: "Ya preparado (municipios_alicante.geojson). Sirve para asignar cada punto a su municipio por cruce espacial.", to: ["OE1", "OE5"] },
+  { id: "F8", col: "F", title: "EEA · Calidad del aire", sub: "NO₂, PM10 y PM2.5 horarios en Parquet.", st: "ready", ext: true,
+    body: "Air Quality Download Service de la Agencia Europea de Medio Ambiente: 22 ficheros validados y 12 recientes de estaciones de la provincia. El script descargar_aire_eea.py está listo pero sin ejecutar con datos reales.", to: ["OE7"] },
+  { id: "F9", col: "F", title: "ANFAC · Barómetro", sub: "Total trimestral de puntos, para validar.", st: "todo",
+    body: "Serie agregada en PDF. No da puntos sueltos; sirve para comprobar que los totales propios tienen sentido.", to: ["OE4"] },
+
+  // Objetivos
+  { id: "OE1", col: "OE", title: "Parsear el XML de puntos", sub: "Tabla con ubicación, potencia, conectores, operador y acceso.", st: "run", m: ["M1", "M2", "M3"],
+    body: "Desarrollar el proceso de adquisición y parseo del XML DATEX2. Pendiente: identificar el campo de ID estable de cada punto.", to: ["CU1"] },
+  { id: "OE2", col: "OE", title: "Construir el histórico", sub: "Captura periódica + historial OSM y OCM.", st: "todo", m: ["M4", "M13", "M15"],
+    body: "Automatizar la descarga diaria del XML y guardar cada foto versionada. Antes del proyecto, el histórico sale de ohsome y Open Charge Map.", to: ["CU4"] },
+  { id: "OE3", col: "OE", title: "Vehículos eléctricos por municipio", sub: "BEV y PHEV de matriculaciones y parque.", st: "todo", m: ["M6", "M13"],
+    body: "Adquirir y filtrar los microdatos de la provincia para contar BEV y PHEV por municipio y su evolución.", to: ["CU2", "CU4"] },
+  { id: "OE4", col: "OE", title: "Contrastar y deduplicar fuentes", sub: "DGT frente a OSM y OCM, a menos de 50 m.", st: "todo", m: ["M2", "M5", "M7"],
+    body: "Emparejar puntos por proximidad, eliminar duplicados y medir la concordancia entre la fuente oficial y las colaborativas. Validar totales con ANFAC.", to: ["CU5"] },
+  { id: "OE5", col: "OE", title: "Integrar y calcular indicadores", sub: "Clave común: código INE + año.", st: "todo", m: ["M6", "M8", "M9", "M10", "M11", "M12", "M15"],
+    body: "Unir todas las fuentes por código de municipio INE y calcular ratio AFIR, vehículos por punto, densidad, peso de la recarga rápida y población sin recarga.", to: ["CU2", "CU3"] },
+  { id: "OE6", col: "OE", title: "Mapa y panel interactivos", sub: "El producto final que usan los actores.", st: "todo", m: ["M14"],
+    body: "Visualizar los resultados en un mapa y un panel que resuelvan todos los casos de uso.", to: ["CU1", "CU2", "CU3", "CU4", "CU5", "CU6"] },
+  { id: "OE7", col: "OE", title: "Integrar la calidad del aire", sub: "Medias por municipio y año junto a la red.", st: "ready", ext: true, m: ["M16", "M17"],
+    body: "Agregar NO₂, PM10 y PM2.5 por municipio y año y cruzarlos con los kW de recarga acumulados. Es contexto (correlación), no prueba de causalidad.", to: ["CU6"] },
+
+  // Casos de uso
+  { id: "CU1", col: "CU", title: "Localizar puntos de recarga", sub: "Conductor", m: ["M1", "M2", "M3"],
+    body: "Consultar los puntos públicos de un municipio filtrando por potencia y conector, con operador y tipo de acceso.", to: ["PI2"] },
+  { id: "CU2", col: "CU", title: "Evaluar la suficiencia municipal", sub: "Técnico municipal", m: ["M8", "M9", "M10", "M12"],
+    body: "Comprobar si la potencia pública del municipio alcanza el criterio del AFIR (1,3 kW por BEV y 0,8 kW por PHEV) y compararse con municipios similares.", to: ["PI1", "PI3"] },
+  { id: "CU3", col: "CU", title: "Detectar déficit de recarga rápida", sub: "Operador de recarga", m: ["M9", "M11"],
+    body: "Ranking de municipios con muchos eléctricos y poca potencia en puntos de 50 kW o más.", to: ["PI1", "PI2"] },
+  { id: "CU4", col: "CU", title: "Analizar la evolución de la red", sub: "Investigador", m: ["M4", "M13"],
+    body: "Comparar altas y bajas de puntos entre fechas con las matriculaciones del mismo periodo.", to: ["PI5"] },
+  { id: "CU5", col: "CU", title: "Auditar la calidad de las fuentes", sub: "Técnico de datos", m: ["M2", "M3", "M5", "M7"],
+    body: "Medir la concordancia entre la fuente oficial y OpenStreetMap y localizar errores (coordenadas fuera de la provincia, atributos vacíos).", to: ["PI4"] },
+  { id: "CU6", col: "CU", title: "Contextualizar el cambio ambiental", sub: "Investigador o periodista", ext: true, m: ["M16", "M17"],
+    body: "Ver la evolución del NO₂ y las partículas en las estaciones de la provincia frente al crecimiento de la red y del parque eléctrico.", to: ["PI6"] },
+
+  // Preguntas
+  { id: "PI1", col: "PI", title: "¿Qué municipios cumplirían el criterio AFIR a escala municipal?", body: "El AFIR fija su objetivo para el Estado; aplicarlo por municipio es un indicador propio para comparar territorios, no una obligación legal." },
+  { id: "PI2", col: "PI", title: "¿Cómo se reparten los puntos por potencia y conector?", body: "Lenta, semirrápida y rápida; Tipo 2, CCS, CHAdeMO, Schuko." },
+  { id: "PI3", col: "PI", title: "¿Qué población vive en municipios sin recarga pública?", body: "Según Open Charge Map, 41 de los 141 municipios no tienen ninguna estación pública operativa." },
+  { id: "PI4", col: "PI", title: "¿Coinciden la fuente oficial y OpenStreetMap?", body: "Grado de concordancia entre DGT, OSM y Open Charge Map." },
+  { id: "PI5", col: "PI", title: "¿Crece la red al ritmo de las matriculaciones?", body: "Variación de la potencia instalada frente a la variación del parque eléctrico en el mismo periodo." },
+  { id: "PI6", col: "PI", title: "¿Cómo evoluciona la calidad del aire mientras se despliega la red?", ext: true, body: "Pregunta de contexto. El NO₂ depende del tráfico total, la meteorología y efectos como el COVID, así que se analiza como correlación." },
+];
+
+const METRICS = [
+  ["Calidad de datos"],
+  ["M1", "Tasa de parseo del XML", "Registros parseados sin error / registros del fichero", "100 %"],
+  ["M2", "Validez geográfica", "% de puntos con coordenadas válidas dentro de la provincia", "> 98 %"],
+  ["M3", "Completitud de atributos", "% de puntos con potencia, conector, operador y acceso", "> 95 %"],
+  ["M4", "Cobertura del histórico", "Capturas hechas / capturas programadas", "> 95 %"],
+  ["M5", "Tasa de duplicados", "Duplicados eliminados / puntos integrados", "Documentar"],
+  ["M6", "Asignación municipal", "% de vehículos y puntos con código INE válido", "> 98 %"],
+  ["M7", "Concordancia entre fuentes", "% de puntos oficiales con pareja en OSM a menos de 50 m", "Documentar"],
+  ["Dominio"],
+  ["M8", "Ratio AFIR municipal", "kW públicos / (1,3 × BEV + 0,8 × PHEV)", "≥ 1"],
+  ["M9", "Vehículos eléctricos por punto", "(BEV + PHEV) / puntos públicos", "Comparar"],
+  ["M10", "Densidad de recarga", "Puntos públicos por 10.000 habitantes", "Comparar"],
+  ["M11", "Peso de la recarga rápida", "% de potencia en puntos de 50 kW o más", "Por municipio"],
+  ["M12", "Población sin recarga", "Municipios sin punto público y % de población en ellos", "Provincia"],
+  ["M13", "Ritmo de crecimiento relativo", "Variación % de kW / variación % del parque eléctrico", "> 1"],
+  ["Uso"],
+  ["M14", "Casos de uso resueltos", "Casos de uso que el producto permite completar", "Todos"],
+  ["M15", "Tiempo de actualización", "De la descarga al dataset integrado", "< 10 min"],
+  ["Ampliación: aire"],
+  ["M16", "Cobertura de datos de aire", "% de horas válidas por estación y año", "≥ 75 % (≥ 90 % completo)"],
+  ["M17", "Variación del NO₂", "Variación % de la media anual de NO₂ por municipio desde 2017", "Descriptiva"],
+];
+const MDEF = Object.fromEntries(METRICS.filter(r => r.length > 1).map(r => [r[0], r]));
+const ST = { ok: "Hecho", ready: "Script listo", run: "En curso", todo: "Pendiente" };
+
+const map = document.getElementById("map");
+const svg = document.getElementById("wires");
+const detail = document.getElementById("detail");
+const byId = Object.fromEntries(NODES.map(n => [n.id, n]));
+const colIndex = Object.fromEntries(COLS.map((c, i) => [c.key, i]));
+const EDGES = [];
+NODES.forEach(n => (n.to || []).forEach(t => EDGES.push({ a: n.id, b: t, ext: !!(n.ext || byId[t].ext) })));
+const right = {}, left = {};
+EDGES.forEach(e => { (right[e.a] ||= []).push(e.b); (left[e.b] ||= []).push(e.a); });
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+COLS.forEach(c => {
+  const col = document.createElement("div");
+  col.className = "col";
+  col.innerHTML = `<div class="col-head"><span class="stage">${c.stage}</span><h2>${c.title}</h2></div>`;
+  NODES.filter(n => n.col === c.key).forEach(n => {
+    const el = document.createElement("div");
+    el.className = "node" + (n.ext ? " ext" : "");
+    el.id = "n-" + n.id;
+    el.tabIndex = 0;
+    el.setAttribute("role", "button");
+    const top = `<div class="n-top"><span class="n-id">${n.id}</span>${n.ext ? '<span class="ext-tag">Ampliación</span>' : ""}${n.st ? `<span class="st ${n.st}">${ST[n.st]}</span>` : ""}</div>`;
+    const chips = n.m ? `<div class="chips">${n.m.map(m => `<button type="button" class="chip" data-m="${m}">${m}</button>`).join("")}</div>` : "";
+    el.innerHTML = top + `<div class="n-title">${esc(n.title)}</div>` + (n.sub ? `<div class="n-sub">${esc(n.sub)}</div>` : "") + chips;
+    el.addEventListener("click", ev => { if (!ev.target.closest(".chip")) selectNode(n.id); });
+    el.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); selectNode(n.id); } });
+    col.appendChild(el);
+  });
+  if (c.key === "OE") {
+    const k = document.createElement("div");
+    k.className = "key";
+    k.innerHTML = "<b>Clave de integración:</b> código de municipio INE (03xxx) y fecha. Los puntos se asignan por coordenadas y los vehículos por el municipio del titular.";
+    col.appendChild(k);
+  }
+  map.appendChild(col);
+});
+
+map.addEventListener("click", ev => { const c = ev.target.closest(".chip"); if (c) { ev.stopPropagation(); selectMetric(c.dataset.m); } });
+
+function drawWires() {
+  const box = map.getBoundingClientRect();
+  svg.setAttribute("viewBox", `0 0 ${box.width} ${box.height}`);
+  svg.innerHTML = EDGES.map(e => {
+    const A = document.getElementById("n-" + e.a).getBoundingClientRect();
+    const B = document.getElementById("n-" + e.b).getBoundingClientRect();
+    const x1 = A.right - box.left, y1 = A.top + A.height / 2 - box.top;
+    const x2 = B.left - box.left, y2 = B.top + B.height / 2 - box.top;
+    const dx = (x2 - x1) * 0.5;
+    return `<path class="edge${e.ext ? " ext" : ""}" data-a="${e.a}" data-b="${e.b}" d="M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}"/>`;
+  }).join("");
+  applyHighlight();
+}
+
+let sel = null;
+function chain(id) {
+  const on = new Set([id]);
+  const walk = (start, dir) => { const st = [start]; while (st.length) { const x = st.pop(); (dir[x] || []).forEach(y => { if (!on.has(y)) { on.add(y); st.push(y); } }); } };
+  walk(id, right); walk(id, left);
+  return on;
+}
+function applyHighlight() {
+  const on = sel ? sel.set : null;
+  map.classList.toggle("has-sel", !!sel);
+  document.querySelectorAll(".node").forEach(el => {
+    const id = el.id.slice(2);
+    el.classList.toggle("on", !!on && on.has(id));
+    el.classList.toggle("sel", !!sel && sel.type === "node" && sel.id === id);
+  });
+  svg.querySelectorAll(".edge").forEach(p => {
+    const lit = !!sel && sel.type === "node" && on.has(p.dataset.a) && on.has(p.dataset.b);
+    p.classList.toggle("on", lit);
+  });
+  document.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", !!sel && sel.type === "metric" && c.dataset.m === sel.id));
+  document.querySelectorAll("tr.mrow").forEach(r => r.classList.toggle("on", !!sel && sel.type === "metric" && r.dataset.m === sel.id));
+}
+function listIds(ids) { return ids.length ? ids.map(i => `${i}`).join(", ") : "—"; }
+function selectNode(id) {
+  if (sel && sel.type === "node" && sel.id === id) return clearSel();
+  sel = { type: "node", id, set: chain(id) };
+  const n = byId[id];
+  const ins = left[id] || [], outs = right[id] || [];
+  detail.innerHTML = `<div class="d-head"><span class="d-id">${id}</span><span class="d-title">${esc(n.title)}</span>${n.st ? `<span class="st ${n.st}">${ST[n.st]}</span>` : ""}${n.ext ? '<span class="ext-tag">Ampliación</span>' : ""}</div>
+    <p class="d-body">${esc(n.body || n.sub || "")}</p>
+    <p class="d-links">${ins.length ? `<b>Viene de:</b> ${listIds(ins)}` : ""}${ins.length && outs.length ? " · " : ""}${outs.length ? `<b>Lleva a:</b> ${listIds(outs)}` : ""}${n.m ? ` · <b>Métricas:</b> ${n.m.join(", ")}` : ""}</p>
+    <button type="button" class="clear" id="clr">Ver todo el mapa</button>`;
+  document.getElementById("clr").onclick = clearSel;
+  applyHighlight();
+}
+function selectMetric(m) {
+  if (sel && sel.type === "metric" && sel.id === m) return clearSel();
+  const set = new Set(NODES.filter(n => (n.m || []).includes(m)).map(n => n.id));
+  sel = { type: "metric", id: m, set };
+  const d = MDEF[m];
+  detail.innerHTML = `<div class="d-head"><span class="d-id">${m}</span><span class="d-title">${esc(d[1])}</span></div>
+    <p class="d-body">${esc(d[2])}. Umbral o referencia: ${esc(d[3])}.</p>
+    <p class="d-links"><b>Se usa en:</b> ${listIds([...set])}</p>
+    <button type="button" class="clear" id="clr">Ver todo el mapa</button>`;
+  document.getElementById("clr").onclick = clearSel;
+  applyHighlight();
+}
+function clearSel() {
+  sel = null;
+  detail.innerHTML = `<div class="d-head"><span class="d-title">Cómo leer el mapa</span></div>
+    <p class="d-body">Cada cable une una fuente con el objetivo que la usa, cada objetivo con el caso de uso que hace posible y cada caso de uso con la pregunta que responde. Pulsa cualquier tarjeta para ver su cadena completa, o una métrica (M1…M17) para ver dónde se mide.</p>`;
+  applyHighlight();
+}
+
+const tbody = document.querySelector("#mtable tbody");
+tbody.innerHTML = METRICS.map(r => r.length === 1
+  ? `<tr class="group"><td colspan="4">${esc(r[0])}</td></tr>`
+  : `<tr class="mrow" tabindex="0" data-m="${r[0]}"><td class="mid">${r[0]}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td class="thr">${esc(r[3])}</td></tr>`).join("");
+tbody.addEventListener("click", ev => { const r = ev.target.closest("tr.mrow"); if (r) { selectMetric(r.dataset.m); document.querySelector(".map-scroll").scrollIntoView({ behavior: "smooth", block: "center" }); } });
+tbody.addEventListener("keydown", ev => { const r = ev.target.closest("tr.mrow"); if (r && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); selectMetric(r.dataset.m); } });
+
+clearSel();
+drawWires();
+new ResizeObserver(drawWires).observe(map);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawWires);
+window.addEventListener("load", drawWires);
+</script>
+
+</body></html>

@@ -1,0 +1,1331 @@
+﻿id_estacion,id_conector,tipo_conector_id,tipo_conector,potencia_kw,cantidad,corriente,estado_conector,kw_x_cantidad
+509594,877207,33,CCS (Tipo 2),119.7,1,DC,Operativo,119.7
+509594,877208,33,CCS (Tipo 2),119.7,1,DC,Operativo,119.7
+508943,874857,33,CCS (Tipo 2),150.0,8,DC,Operativo,1200.0
+508943,874858,33,CCS (Tipo 2),50.0,28,DC,Operativo,1400.0
+508937,874848,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+508384,873894,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+508383,873892,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+508383,873893,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+508307,873767,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+508134,873432,33,CCS (Tipo 2),300.0,1,DC,Operativo,300.0
+502499,860659,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+501008,856959,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+501008,856960,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+501008,856961,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+499808,852429,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+499808,853037,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+498824,849915,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+498824,849916,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+497783,847386,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+497783,847387,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+497783,847388,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+497165,845908,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+496653,844501,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+493790,838813,33,CCS (Tipo 2),210.0,2,DC,Operativo,420.0
+492673,835817,33,CCS (Tipo 2),180.0,2,DC,Operativo,360.0
+492672,835816,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+491462,832883,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+490647,830390,33,CCS (Tipo 2),100.0,5,DC,Operativo,500.0
+490647,830391,2,CHAdeMO,80.0,1,DC,Operativo,80.0
+489145,826182,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+488254,823549,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+487286,820703,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+487285,820702,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+486047,817062,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+480238,806167,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+479583,805237,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+479580,805234,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+478747,804212,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+478747,804213,2,CHAdeMO,80.0,1,DC,Operativo,80.0
+478746,804211,25,Tipo 2 (base),7.4,4,AC monofásica,Operativo,29.6
+478161,802936,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+475090,797567,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+475088,797563,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+475087,797562,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+475086,797561,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+475085,797560,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+475084,797559,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+474980,797362,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+474980,797363,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+474980,797364,1036,Tipo 2 (manguera),43.0,1,DC,Operativo,43.0
+474254,795883,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+473093,794530,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+473090,794522,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+473090,794523,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+473090,794524,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+473088,794518,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+473030,794401,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+472780,793915,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+472740,793857,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+472737,793853,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+472736,793850,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+472735,793852,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+472734,793851,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+472731,793844,25,Tipo 2 (base),7.4,4,AC monofásica,Operativo,29.6
+472730,793843,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+472642,793713,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+472641,793710,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+472641,793711,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+472641,793712,1036,Tipo 2 (manguera),22.0,1,AC trifásica,Operativo,22.0
+472640,793709,25,Tipo 2 (base),11.0,3,AC trifásica,Operativo,33.0
+472639,793708,25,Tipo 2 (base),22.0,42,AC trifásica,Operativo,924.0
+472603,793664,33,CCS (Tipo 2),25.0,2,DC,Operativo,50.0
+472603,874849,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+472601,793659,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+472601,793660,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+472567,793602,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+472549,793570,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+472373,793244,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+472139,792862,25,Tipo 2 (base),22.0,21,AC trifásica,Operativo,462.0
+472138,792861,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+472137,792860,25,Tipo 2 (base),7.0,3,AC monofásica,Operativo,21.0
+472136,792859,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+472014,792694,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+472012,792692,25,Tipo 2 (base),7.4,9,AC monofásica,Operativo,66.60000000000001
+471272,791582,33,CCS (Tipo 2),60.0,1,DC,Operativo,60.0
+471272,791583,2,CHAdeMO,60.0,1,DC,Operativo,60.0
+471272,791584,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+462053,777207,25,Tipo 2 (base),3.5,4,AC monofásica,Operativo,14.0
+461739,776736,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+460413,774613,33,CCS (Tipo 2),180.0,12,DC,Operativo,2160.0
+460413,774614,25,Tipo 2 (base),22.0,26,AC trifásica,Operativo,572.0
+460229,774257,33,CCS (Tipo 2),200.0,2,DC,Operativo,400.0
+460228,774254,33,CCS (Tipo 2),200.0,2,DC,Operativo,400.0
+460067,774032,1036,Tipo 2 (manguera),22.0,20,AC trifásica,Operativo,440.0
+460028,773984,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+460028,773985,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+459929,773875,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+459921,773862,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+459873,773796,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+459873,773797,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+456379,765646,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+456378,765643,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+456378,765644,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+456378,765645,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+312824,602749,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+312824,602750,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+312824,602751,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+312731,602535,1036,Tipo 2 (manguera),22.0,5,AC trifásica,Operativo,110.0
+312567,602221,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+311986,600983,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+311796,600708,33,CCS (Tipo 2),180.0,2,DC,Operativo,360.0
+311796,600709,25,Tipo 2 (base),10.0,1,AC trifásica,Operativo,10.0
+311795,600706,33,CCS (Tipo 2),180.0,2,DC,Operativo,360.0
+311795,600707,25,Tipo 2 (base),10.0,2,AC trifásica,Operativo,20.0
+311592,600362,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+311592,600363,2,CHAdeMO,80.0,1,DC,Operativo,80.0
+311243,599746,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+311243,599747,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+311238,599739,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+311238,599740,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+308909,592447,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+308909,592448,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+308544,591293,33,CCS (Tipo 2),400.0,8,DC,Operativo,3200.0
+308361,589863,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+308361,794581,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+307142,586005,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+307138,585999,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+307138,586000,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+307138,586001,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+306838,585475,33,CCS (Tipo 2),240.0,2,DC,Operativo,480.0
+306838,585476,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+306838,585477,33,CCS (Tipo 2),240.0,2,DC,Operativo,480.0
+306837,585474,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+306710,584961,33,CCS (Tipo 2),300.0,4,DC,Operativo,1200.0
+306367,582450,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+306367,582451,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+306367,582452,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+306366,582447,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+306366,582448,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+306366,582449,25,Tipo 2 (base),22.0,3,AC trifásica,Operativo,66.0
+306349,793603,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+306348,582417,25,Tipo 2 (base),22.0,3,AC trifásica,Operativo,66.0
+306341,582406,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+306340,582405,33,CCS (Tipo 2),90.0,2,DC,Operativo,180.0
+306339,582403,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+306339,582404,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+306338,582401,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+306338,582402,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+306225,581103,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+306196,580850,25,Tipo 2 (base),22.0,15,AC trifásica,Operativo,330.0
+306195,580849,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+306193,580847,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+305954,579486,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+305903,579070,33,CCS (Tipo 2),180.0,2,DC,Operativo,360.0
+305896,578863,25,Tipo 2 (base),8.0,8,AC trifásica,Operativo,64.0
+305853,578798,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+305852,600984,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+305728,578556,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+305630,578225,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+305566,578117,33,CCS (Tipo 2),200.0,2,DC,Operativo,400.0
+304927,577141,33,CCS (Tipo 2),150.0,4,DC,Operativo,600.0
+304927,577142,33,CCS (Tipo 2),60.0,1,DC,Operativo,60.0
+304927,577143,2,CHAdeMO,60.0,1,DC,Operativo,60.0
+304927,577144,1036,Tipo 2 (manguera),22.0,1,AC trifásica,Operativo,22.0
+304687,576847,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+304686,576846,28,Schuko,3.7,5,AC monofásica,Operativo,18.5
+304685,576845,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+304681,576838,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+304680,576837,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+304673,576829,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+304414,576446,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+304414,576447,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+304414,576448,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+303497,572218,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+303497,572219,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+303496,572217,33,CCS (Tipo 2),80.0,2,DC,Operativo,160.0
+303495,572215,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+303495,572216,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+303494,572213,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+303494,572214,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+303486,572197,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+303486,572198,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+303485,572195,33,CCS (Tipo 2),30.0,2,DC,Operativo,60.0
+303485,572196,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+303484,572193,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+303484,572194,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+303483,572191,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+303483,572192,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+303473,572101,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+303473,572102,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+303472,572099,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+303472,572100,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+303471,572097,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+303471,572098,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+303470,572095,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+303470,572096,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+303469,572093,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+303469,572094,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+303468,572091,33,CCS (Tipo 2),80.0,2,DC,Operativo,160.0
+303468,572092,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+303181,570189,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+301530,563906,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+301530,563907,2,CHAdeMO,60.0,2,DC,Operativo,120.0
+301529,563905,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+301528,563904,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+301505,563870,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+301504,563869,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+301503,563868,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+301502,563867,1036,Tipo 2 (manguera),7.4,1,AC monofásica,Operativo,7.4
+301501,563866,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+301500,563863,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+301500,563864,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+301500,563865,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+301499,563862,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+301498,563861,28,Schuko,3.0,1,AC monofásica,Operativo,3.0
+301497,563860,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+301496,563859,25,Tipo 2 (base),7.4,10,AC monofásica,Operativo,74.0
+301495,563856,33,CCS (Tipo 2),120.0,3,DC,Operativo,360.0
+301495,563857,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+301495,563858,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+301494,563855,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+301493,563854,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+301492,563853,25,Tipo 2 (base),11.0,4,AC trifásica,Operativo,44.0
+301491,563852,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+301486,563845,25,Tipo 2 (base),3.7,1,AC monofásica,Operativo,3.7
+301485,563844,1036,Tipo 2 (manguera),7.4,1,AC monofásica,Operativo,7.4
+301482,563841,1036,Tipo 2 (manguera),7.4,2,AC monofásica,Operativo,14.8
+301481,563840,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+301480,563839,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+301479,563838,25,Tipo 2 (base),3.7,2,AC monofásica,Operativo,7.4
+301340,563131,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+301340,563132,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+300461,559428,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300393,559343,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300392,559342,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300390,559340,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300389,559339,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300388,559338,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300387,559337,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300356,559062,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300354,559060,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+300353,559059,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300352,559058,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300351,559057,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300350,559056,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300348,559054,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300347,559053,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300346,559052,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300344,559050,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+300015,555646,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+299673,552648,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+299672,552647,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+299383,551367,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+299383,551368,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+299128,549205,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+299105,549119,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+298765,547557,33,CCS (Tipo 2),90.0,2,DC,Operativo,180.0
+298765,547558,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+298764,547556,33,CCS (Tipo 2),30.0,2,DC,Operativo,60.0
+298763,547555,33,CCS (Tipo 2),30.0,3,DC,Operativo,90.0
+298762,547553,33,CCS (Tipo 2),90.0,1,DC,Operativo,90.0
+298762,547554,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+298761,547552,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+298723,547311,25,Tipo 2 (base),7.4,4,AC monofásica,Operativo,29.6
+298637,546596,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+298636,546595,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+298268,544405,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+298268,544406,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+298268,544407,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+298267,544402,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+298267,544403,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+298267,544404,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+298266,544399,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+298266,544400,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+298266,544401,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+298265,544396,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+298265,544397,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+298265,544398,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+298053,543041,1036,Tipo 2 (manguera),7.4,4,AC monofásica,Operativo,29.6
+298052,543040,1036,Tipo 2 (manguera),7.4,12,AC monofásica,Operativo,88.80000000000001
+298022,542995,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+298021,542994,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+298020,542993,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+298018,542991,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+298000,542758,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+297999,542757,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+297998,542756,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+297997,542755,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+297996,542754,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+297995,542753,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+297994,542752,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+297993,542751,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+297992,542750,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+297991,542749,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+297990,542748,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+297829,541181,33,CCS (Tipo 2),150.0,4,DC,Operativo,600.0
+297829,541182,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+297829,541183,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+297829,541184,2,CHAdeMO,60.0,2,DC,Operativo,120.0
+297829,541453,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+297806,541022,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+297490,538501,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+297490,538502,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+297459,538403,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+297458,538402,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+290865,513979,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+290527,513219,33,CCS (Tipo 2),320.0,2,DC,Operativo,640.0
+290526,513218,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+290525,513214,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+290525,513215,33,CCS (Tipo 2),50.0,4,DC,Operativo,200.0
+290525,513216,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+290525,513217,1036,Tipo 2 (manguera),11.0,26,AC trifásica,Operativo,286.0
+290447,513066,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+290445,513062,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+290445,513063,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+290445,513064,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+290134,512475,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+290134,512476,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+290134,512477,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+290106,512427,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+289953,511645,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+289953,511646,25,Tipo 2 (base),7.0,33,AC monofásica,Operativo,231.0
+289949,511638,25,Tipo 2 (base),7.0,8,AC monofásica,Operativo,56.0
+289949,511639,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+289344,508565,33,CCS (Tipo 2),100.0,5,DC,Operativo,500.0
+289344,508566,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+287547,503024,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+285213,499662,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+285211,499661,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+285207,499656,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+284817,498887,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+284816,498886,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+281033,488804,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+281029,488799,25,Tipo 2 (base),7.4,8,AC monofásica,Operativo,59.2
+281025,488792,25,Tipo 2 (base),7.4,8,AC monofásica,Operativo,59.2
+280523,488010,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+280523,488011,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+280474,487858,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+280474,487859,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+280474,487860,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+280183,487376,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+280183,487377,33,CCS (Tipo 2),30.0,1,DC,Operativo,30.0
+280182,487374,1036,Tipo 2 (manguera),7.4,1,AC monofásica,Operativo,7.4
+280182,487375,33,CCS (Tipo 2),30.0,1,DC,Operativo,30.0
+280179,487364,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+280179,487365,25,Tipo 2 (base),7.4,7,AC monofásica,Operativo,51.800000000000004
+280179,487366,28,Schuko,3.6,5,AC monofásica,Operativo,18.0
+280025,486999,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+279960,486865,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+279943,486829,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+279785,486522,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+279785,486523,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+279782,486512,33,CCS (Tipo 2),30.0,1,DC,Operativo,30.0
+279782,486513,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+279781,486511,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+279699,486362,1036,Tipo 2 (manguera),7.4,7,AC monofásica,Operativo,51.800000000000004
+279698,486361,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+279696,486357,25,Tipo 2 (base),6.0,3,AC monofásica,Operativo,18.0
+279640,486291,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+279639,486290,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+279639,486654,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+279638,486289,1036,Tipo 2 (manguera),22.0,6,AC trifásica,Operativo,132.0
+279601,486054,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+279601,601727,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+279601,601728,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+279601,601729,1036,Tipo 2 (manguera),22.0,1,AC trifásica,Operativo,22.0
+279599,486052,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+279588,485925,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+279588,485926,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+279549,485669,25,Tipo 2 (base),22.0,2,,Operativo,44.0
+279362,484396,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+279291,484266,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+279178,484079,33,CCS (Tipo 2),80.0,5,DC,Operativo,400.0
+279178,484080,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+279178,484081,25,Tipo 2 (base),7.4,25,AC monofásica,Operativo,185.0
+278519,481312,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+278518,481311,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274898,477195,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+274898,477196,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+274898,477197,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+274872,477127,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274870,477123,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+274869,477122,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274866,477116,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274863,477113,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274862,477112,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274861,477111,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274860,477110,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274859,477109,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274858,477108,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274855,477104,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274854,477103,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274853,477102,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274852,477101,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274852,832309,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+274851,477100,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274850,477099,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274849,477098,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274848,477097,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274847,477096,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274846,477095,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274844,477093,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274843,477092,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274842,477091,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274841,477090,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274840,477089,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274839,477088,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274837,477086,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274836,477085,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274835,477084,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274834,477083,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274833,477082,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274832,477081,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274831,477080,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274830,477079,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274829,477078,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274828,477077,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274827,477076,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274826,477075,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274825,477074,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274824,477073,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274823,477072,25,Tipo 2 (base),22.0,2,AC trifásica,No operativo,44.0
+274822,477071,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274821,477070,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274820,477069,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274818,477067,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+274817,477066,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274816,477065,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274815,477064,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274814,477063,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274812,477061,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274811,477060,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274810,477059,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274808,477057,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274807,477056,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274806,477055,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274805,477054,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274804,477053,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274803,477052,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274796,477038,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274794,477036,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274793,477035,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274792,477034,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274791,477033,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274790,477032,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274789,477031,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274788,477030,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274787,477029,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274776,476967,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274774,476965,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274773,476964,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274772,476963,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274771,476962,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274770,476961,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274769,476960,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274768,476959,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274767,476958,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274766,476957,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274757,476873,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274756,476872,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274755,476871,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274754,476870,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274753,476869,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274752,476868,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274751,476866,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274747,476855,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+274747,476856,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+274747,476857,33,CCS (Tipo 2),50.0,6,DC,Operativo,300.0
+274747,476858,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+274747,476859,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+274713,476727,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+274529,476117,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274527,476114,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274526,476113,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274525,476112,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+274524,476111,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+273878,473890,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+273084,469786,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+273084,469787,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+273084,469788,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+273017,469337,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+273017,469338,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+273017,469339,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+272976,469202,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+272974,469200,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+272973,469199,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+272972,469198,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+272970,469195,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+272968,469193,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+272967,469192,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+272544,467007,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+271114,461480,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+271100,461456,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+271100,469197,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+270792,460648,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+270792,460649,2,CHAdeMO,60.0,2,DC,Operativo,120.0
+267695,456258,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+266963,454662,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+266961,454660,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+266960,454659,1036,Tipo 2 (manguera),22.0,6,AC trifásica,Operativo,132.0
+266314,453173,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+266074,452668,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+266073,452667,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+266072,452666,1036,Tipo 2 (manguera),22.0,8,AC trifásica,Operativo,176.0
+266071,452665,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+266070,452664,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+265934,452441,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+265933,452440,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+265932,452439,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+265931,452438,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+265855,452246,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+265578,451723,1036,Tipo 2 (manguera),11.0,3,AC trifásica,Operativo,33.0
+265565,451695,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+265565,451696,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+265565,451697,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+265555,451683,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+265555,451684,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+265555,451685,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+265554,451682,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+265553,451680,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+265553,451681,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+265552,451678,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+265552,451679,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+265549,451672,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+265537,451647,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+265536,451646,1036,Tipo 2 (manguera),7.4,4,AC monofásica,Operativo,29.6
+265520,451626,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+260520,438432,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+260516,438416,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+260292,437817,33,CCS (Tipo 2),250.0,20,DC,Operativo,5000.0
+259705,435737,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+259705,601734,33,CCS (Tipo 2),60.0,1,DC,Operativo,60.0
+256765,427888,33,CCS (Tipo 2),300.0,4,DC,Operativo,1200.0
+256765,427889,2,CHAdeMO,80.0,2,DC,Operativo,160.0
+238444,392256,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+238443,392255,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+238393,392179,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+238329,392085,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+238097,391607,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+238094,391599,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+238094,391600,1036,Tipo 2 (manguera),43.0,2,AC trifásica,Operativo,86.0
+238094,391601,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+235655,388760,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+235654,388759,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+235653,388758,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+235581,388638,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+235578,388634,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+235577,388633,25,Tipo 2 (base),11.0,4,AC trifásica,Operativo,44.0
+235575,388629,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+235575,388630,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+235575,388631,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+235574,388626,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+235574,388627,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+235574,388628,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+235572,388624,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+235571,388622,1036,Tipo 2 (manguera),22.0,1,AC trifásica,Operativo,22.0
+235571,388623,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+235570,388620,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+235570,388621,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+235569,388619,1036,Tipo 2 (manguera),22.0,16,AC trifásica,Operativo,352.0
+235557,388596,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+235557,388597,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+235557,388598,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+235543,388565,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+235543,388566,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+235543,388567,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+235509,388491,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+235498,388471,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+235498,388472,1036,Tipo 2 (manguera),22.0,1,AC trifásica,Operativo,22.0
+235498,388473,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+235385,388257,1036,Tipo 2 (manguera),11.0,2,AC trifásica,Operativo,22.0
+235384,388256,1036,Tipo 2 (manguera),11.0,2,AC trifásica,Operativo,22.0
+235352,388182,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+235352,388183,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+235352,388184,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+235351,388179,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+235351,388180,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+235351,388181,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+216966,367151,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+216966,367152,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+216932,367112,25,Tipo 2 (base),22.0,12,AC trifásica,Operativo,264.0
+216931,367111,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+216930,367110,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+216929,367109,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+216928,367108,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+216927,367107,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+216926,367106,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+216925,367105,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+216924,367104,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+216923,367103,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+216922,367102,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+216833,366959,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+213357,355375,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+213353,355367,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+213351,355365,1,Tipo 1 (J1772),3.7,1,AC monofásica,Operativo,3.7
+213350,355364,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+213349,355361,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+213348,355358,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+213348,355359,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+213348,355360,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+213347,355357,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+213346,355356,25,Tipo 2 (base),3.7,1,AC monofásica,Operativo,3.7
+213345,355355,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+213189,355129,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+213130,355044,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+213129,355043,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+213128,355042,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+212800,354386,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+212645,354071,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+212644,354070,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+212643,354069,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+212642,354067,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+212642,354068,16,Otro (16),3.7,2,AC monofásica,Operativo,7.4
+212641,354066,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+212640,354065,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+212639,354064,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+212638,354063,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+212637,354062,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+212636,354059,33,CCS (Tipo 2),100.0,1,DC,No operativo,100.0
+212636,354060,2,CHAdeMO,100.0,1,DC,No operativo,100.0
+212636,354061,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+212636,388554,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+212636,428491,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+212635,354056,33,CCS (Tipo 2),100.0,1,DC,No operativo,100.0
+212635,354057,2,CHAdeMO,100.0,1,DC,No operativo,100.0
+212635,354058,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+212635,388553,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+212635,428490,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+212634,354054,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+212634,354055,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+212633,354053,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+212630,354050,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+212626,354043,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+212626,792691,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+212625,354042,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+212624,354041,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+212624,592334,33,CCS (Tipo 2),30.0,1,DC,Operativo,30.0
+212623,354040,25,Tipo 2 (base),3.7,8,AC monofásica,Operativo,29.6
+212622,354039,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+212619,354022,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+212618,354017,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+212618,354018,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+212618,354019,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+212618,354021,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+212617,354015,28,Schuko,3.7,4,AC monofásica,Operativo,14.8
+212617,354016,16,Otro (16),3.7,2,AC monofásica,Operativo,7.4
+212616,354014,25,Tipo 2 (base),22.0,10,AC trifásica,Operativo,220.0
+212615,354013,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+212614,354012,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+212613,354011,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+212612,354010,25,Tipo 2 (base),3.7,3,AC monofásica,Operativo,11.100000000000001
+212611,354008,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+212611,354009,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+212610,354007,25,Tipo 2 (base),3.6,4,AC monofásica,Operativo,14.4
+212609,354006,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+212608,354005,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+211084,351869,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+211084,351870,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+211084,351871,25,Tipo 2 (base),43.0,1,AC trifásica,Operativo,43.0
+210831,351358,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+210831,351359,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+210831,351360,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210751,351184,33,CCS (Tipo 2),30.0,2,DC,Operativo,60.0
+210751,351185,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+210676,351013,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+210676,351014,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210676,351015,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+210674,351011,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210672,351005,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+210672,351006,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210672,351007,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+210670,350999,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+210670,351000,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210670,351001,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+210668,350995,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+210668,350996,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210475,350568,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210474,350566,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+210474,350567,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210451,350502,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210449,350499,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+210448,350497,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+210448,350498,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210442,350490,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+210440,350487,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+210440,350488,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210355,350326,25,Tipo 2 (base),3.0,2,AC monofásica,Operativo,6.0
+210354,350325,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210284,350184,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210276,350158,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+210276,350159,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+210276,350160,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210275,350155,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+210275,350156,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+210275,350157,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210252,350092,33,CCS (Tipo 2),350.0,6,DC,Operativo,2100.0
+210250,350086,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210250,350087,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+210248,350082,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+210248,350083,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+210248,350084,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210247,350081,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210242,350071,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+210241,350064,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+210241,350065,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210190,349959,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+210171,349912,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210169,349908,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210168,349907,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210167,349906,25,Tipo 2 (base),3.0,2,AC monofásica,Operativo,6.0
+210165,349904,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210119,349806,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+210118,349805,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+210117,349804,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+210117,600992,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+210117,600993,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+210117,600994,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+210036,349647,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+209795,349119,1036,Tipo 2 (manguera),22.0,7,AC trifásica,Operativo,154.0
+209623,348810,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+209622,348809,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+209618,348801,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+209618,348802,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+209618,348803,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+209618,349020,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209615,348793,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+209615,348794,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+209615,348795,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+209615,348796,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+209590,348731,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+209590,348732,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+209590,348733,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+209589,348728,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+209589,348729,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+209589,348730,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+209507,348584,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+209506,348583,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209505,348582,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209504,348581,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209502,348577,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209501,348576,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209499,348574,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209498,348573,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+209497,348572,1036,Tipo 2 (manguera),7.4,4,AC monofásica,Operativo,29.6
+209496,348571,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209495,348570,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209494,348569,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209492,348566,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209491,348565,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209490,348564,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209489,348563,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209488,348562,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209487,348561,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209485,348559,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209483,348557,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209482,348556,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209481,348554,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209474,348540,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209467,348530,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209466,348529,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209321,348271,17,Otro (17),11.0,2,AC trifásica,Operativo,22.0
+209321,348272,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+209320,348269,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+209320,348270,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+209319,348266,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209318,348264,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209317,348262,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+209316,348261,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+209314,348258,17,Otro (17),7.4,1,AC monofásica,Operativo,7.4
+209314,348259,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+209310,348253,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+209309,348251,25,Tipo 2 (base),8.0,8,AC trifásica,Operativo,64.0
+209307,348249,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+209305,349954,33,CCS (Tipo 2),80.0,2,DC,Operativo,160.0
+209305,349955,25,Tipo 2 (base),7.4,3,AC monofásica,Operativo,22.200000000000003
+209304,349902,33,CCS (Tipo 2),30.0,3,DC,Operativo,90.0
+209304,349903,25,Tipo 2 (base),7.4,3,AC monofásica,Operativo,22.200000000000003
+209304,351424,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+209303,348243,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+209303,348244,25,Tipo 2 (base),3.7,1,AC monofásica,Operativo,3.7
+209302,348242,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+209301,348241,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+209222,348053,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+209221,348050,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+209221,348051,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+209221,348052,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+209220,348047,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+209220,348048,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+209220,348049,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+208165,346445,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+208164,346444,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+206128,343925,33,CCS (Tipo 2),60.0,1,DC,Operativo,60.0
+205461,342969,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+205176,342561,1036,Tipo 2 (manguera),7.4,2,AC monofásica,Operativo,14.8
+204392,341476,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204391,341475,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+204390,341473,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+204390,341474,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+204389,341471,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+204389,341472,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+204388,341470,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204387,341469,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204386,341467,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+204386,341468,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+204385,341466,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+204384,341463,25,Tipo 2 (base),7.4,3,AC monofásica,Operativo,22.200000000000003
+204384,341464,28,Schuko,3.7,3,AC monofásica,Operativo,11.100000000000001
+204380,341459,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204379,341457,25,Tipo 2 (base),4.0,1,AC monofásica,Operativo,4.0
+204379,341458,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+204376,341453,25,Tipo 2 (base),5.0,1,AC monofásica,Operativo,5.0
+204376,341454,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+204377,341455,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204375,341452,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+204374,341451,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+204374,348555,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+204373,341450,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204372,341448,25,Tipo 2 (base),3.7,1,AC monofásica,Operativo,3.7
+204372,341449,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+204371,341447,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+204370,341446,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204369,341445,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204365,341441,25,Tipo 2 (base),11.0,4,AC trifásica,Operativo,44.0
+204364,341440,25,Tipo 2 (base),11.0,4,AC trifásica,Operativo,44.0
+204363,341439,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+204362,341437,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204362,341438,28,Schuko,3.7,2,AC monofásica,Operativo,7.4
+204361,341436,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204360,341435,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+204359,341434,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204359,777805,33,CCS (Tipo 2),60.0,2,DC,Planificado,120.0
+204356,341430,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+204354,341428,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204353,341427,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204352,341426,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+204349,341423,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204348,341421,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204347,341419,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+204346,341418,25,Tipo 2 (base),3.7,4,AC monofásica,Operativo,14.8
+204345,341417,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+204344,341416,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+204343,341414,25,Tipo 2 (base),3.7,1,AC monofásica,Operativo,3.7
+204343,341415,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+204340,341411,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+204338,341409,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204336,341405,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+204335,341404,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204334,341403,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204333,341402,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+204332,341401,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+204331,341400,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204330,341398,25,Tipo 2 (base),7.4,4,AC monofásica,Operativo,29.6
+204330,341399,28,Schuko,2.3,4,AC monofásica,Operativo,9.2
+204329,341397,25,Tipo 2 (base),11.0,20,AC trifásica,Operativo,220.0
+204189,341208,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204188,341206,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+204188,341207,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+204187,341204,25,Tipo 2 (base),3.7,2,AC monofásica,Operativo,7.4
+204187,341205,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+204186,341203,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204185,341202,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204183,341200,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204184,341201,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204181,341197,25,Tipo 2 (base),22.0,3,AC trifásica,Operativo,66.0
+204181,341198,28,Schuko,3.7,3,AC monofásica,Operativo,11.100000000000001
+204180,341196,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+204179,341194,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+204179,341195,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+204178,341193,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204177,341191,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+204177,341192,28,Schuko,3.7,1,AC monofásica,Operativo,3.7
+204176,341190,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204175,341189,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204175,585138,33,CCS (Tipo 2),150.0,2,DC,Operativo,300.0
+204175,585139,2,CHAdeMO,80.0,1,DC,Operativo,80.0
+204174,341188,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204173,341187,25,Tipo 2 (base),22.0,12,AC trifásica,Operativo,264.0
+204172,341185,25,Tipo 2 (base),7.4,16,AC monofásica,Operativo,118.4
+204172,341186,28,Schuko,3.7,16,AC monofásica,Operativo,59.2
+204171,341184,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204170,341183,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204169,341182,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204168,341181,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+204167,341180,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+204166,341179,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+204165,341178,1036,Tipo 2 (manguera),11.0,2,AC trifásica,Operativo,22.0
+204159,341159,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+204158,341158,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+204157,341157,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+204156,568318,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+204156,568319,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202772,338988,25,Tipo 2 (base),3.7,8,AC monofásica,Operativo,29.6
+202771,338987,25,Tipo 2 (base),22.0,17,AC trifásica,Operativo,374.0
+202770,338986,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202769,338985,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+202768,338984,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202767,338983,25,Tipo 2 (base),5.4,7,AC monofásica,Operativo,37.800000000000004
+202766,338982,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202765,338980,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202763,338977,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+202761,338975,33,CCS (Tipo 2),22.0,1,DC,Operativo,22.0
+202760,338973,25,Tipo 2 (base),3.7,1,AC monofásica,Operativo,3.7
+202760,338974,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+202759,338972,25,Tipo 2 (base),22.0,10,AC trifásica,Operativo,220.0
+202758,338971,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+202757,338970,25,Tipo 2 (base),3.7,5,AC monofásica,Operativo,18.5
+202756,338969,25,Tipo 2 (base),3.7,5,AC monofásica,Operativo,18.5
+202755,338968,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202754,338967,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202753,338965,33,CCS (Tipo 2),30.0,1,DC,Operativo,30.0
+202753,338966,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+202752,338963,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202752,338964,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+202751,338962,25,Tipo 2 (base),22.0,10,AC trifásica,Operativo,220.0
+202749,338960,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202750,338961,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202748,338959,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202747,338958,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+202746,338957,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202745,338956,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202742,338953,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202741,338952,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202740,338950,25,Tipo 2 (base),3.7,2,AC monofásica,Operativo,7.4
+202740,338951,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+202660,338850,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202659,338849,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202658,338848,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202649,338839,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202648,338838,1036,Tipo 2 (manguera),22.0,8,AC trifásica,Operativo,176.0
+202647,338837,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+202646,338836,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202645,338835,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202644,338834,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202643,338833,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202642,338832,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+202641,338831,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+202640,338830,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202639,338829,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202638,338828,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+202637,338827,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202636,338826,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202635,338824,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202634,338822,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+202634,338823,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+202633,338821,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202631,338819,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202630,338818,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202629,338816,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202628,338814,1036,Tipo 2 (manguera),7.4,1,AC monofásica,Operativo,7.4
+202628,338815,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+202627,338813,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202626,338812,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202625,338811,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+202624,338810,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202623,338809,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202622,338808,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202621,338807,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202620,338806,25,Tipo 2 (base),11.0,4,AC trifásica,Operativo,44.0
+202619,338805,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202618,338804,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+202617,338803,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202616,338802,1036,Tipo 2 (manguera),7.4,1,AC monofásica,Operativo,7.4
+202615,338801,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202611,338794,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202610,338793,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+202609,338792,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202608,338791,1036,Tipo 2 (manguera),3.7,11,AC monofásica,Operativo,40.7
+202607,338790,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202606,338789,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202605,338787,1036,Tipo 2 (manguera),3.7,22,AC monofásica,Operativo,81.4
+202604,338786,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+202604,601733,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+202603,338785,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+202602,338784,25,Tipo 2 (base),7.4,4,AC monofásica,Operativo,29.6
+202601,338783,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202599,338781,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+202598,338779,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202598,338780,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+202597,338778,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202583,338759,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202582,338758,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202581,338756,25,Tipo 2 (base),7.0,2,AC monofásica,Operativo,14.0
+202581,338757,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+202580,338755,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+202579,338753,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202579,338754,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+202578,338752,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202577,338751,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+202576,338750,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+202575,338749,25,Tipo 2 (base),3.7,3,AC monofásica,Operativo,11.100000000000001
+202573,338746,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202569,338740,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+202533,338689,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202532,338688,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202531,338686,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+202531,338687,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+202530,338684,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202530,338685,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+202513,338656,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202512,338655,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202511,338654,25,Tipo 2 (base),22.0,6,AC trifásica,Operativo,132.0
+202510,338653,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202509,338652,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+202508,338651,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202507,338650,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202506,338649,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202505,338648,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202504,338647,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+202503,338646,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202502,338643,33,CCS (Tipo 2),40.0,1,DC,Operativo,40.0
+202502,338644,2,CHAdeMO,40.0,1,DC,Operativo,40.0
+202502,338645,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+202501,338642,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202499,338639,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+202499,338640,28,Schuko,3.4,2,AC monofásica,Operativo,6.8
+202498,338638,25,Tipo 2 (base),6.0,1,AC monofásica,Operativo,6.0
+202496,338635,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202495,338634,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202493,338632,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202492,338631,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202491,338630,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202490,338629,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202489,338628,1036,Tipo 2 (manguera),22.0,3,AC trifásica,Operativo,66.0
+202489,342118,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+202488,338627,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202487,338626,25,Tipo 2 (base),7.4,3,AC monofásica,Operativo,22.200000000000003
+202487,347276,28,Schuko,3.7,3,AC monofásica,Operativo,11.100000000000001
+202486,338624,25,Tipo 2 (base),22.0,3,AC trifásica,Operativo,66.0
+202486,338625,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+202483,338618,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202482,338617,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+202481,338616,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202480,338615,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+202479,338614,25,Tipo 2 (base),11.0,1,AC trifásica,Operativo,11.0
+202478,338613,25,Tipo 2 (base),11.0,3,AC trifásica,Operativo,33.0
+202477,338612,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+202476,338611,25,Tipo 2 (base),11.0,3,AC trifásica,Operativo,33.0
+202474,338609,25,Tipo 2 (base),7.4,4,AC monofásica,Operativo,29.6
+202474,797684,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202472,338606,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202471,338605,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+202469,338601,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202468,338599,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+202468,338600,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+202467,338598,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202466,338597,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202465,338596,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202464,338595,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202463,338594,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202462,338593,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202461,338592,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202459,338588,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202459,338589,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+202459,338590,18,Otro (18),22.0,2,AC trifásica,Operativo,44.0
+202457,338584,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202456,338583,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202455,338582,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202454,338581,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202453,338580,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202452,338577,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202451,338576,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202450,338575,25,Tipo 2 (base),3.7,2,AC monofásica,Operativo,7.4
+202387,338475,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202386,338474,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202379,338460,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202377,338457,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202376,338456,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+202374,338452,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202374,338453,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+202199,338030,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+202199,338031,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+202199,338032,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+202198,338027,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+202198,338029,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+202197,338024,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+202197,338025,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+202197,338026,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201868,337224,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201868,337225,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201868,337226,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201867,337222,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201867,337223,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201867,350569,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+201867,777730,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+201860,337208,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201860,337209,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201860,337210,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201859,337205,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201859,337206,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201859,337207,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201858,337203,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201858,337204,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201525,336310,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201525,336311,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201525,341465,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+201524,336308,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201524,336309,2,CHAdeMO,50.0,1,,Operativo,50.0
+201522,336302,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201522,336303,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201522,336304,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201520,336297,33,CCS (Tipo 2),50.0,1,,Operativo,50.0
+201520,336298,2,CHAdeMO,50.0,1,,Operativo,50.0
+201520,336299,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201519,336295,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201519,336296,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+201518,336292,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201518,336293,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201518,336294,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+201517,336290,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201517,336291,2,CHAdeMO,50.0,1,,Operativo,50.0
+201516,336287,33,CCS (Tipo 2),60.0,2,DC,Operativo,120.0
+201516,336289,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+201515,336284,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201515,336285,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201515,336286,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+201514,336282,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201514,336283,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201513,336279,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201513,336280,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201513,336281,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201512,336276,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201512,336277,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201512,336278,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201511,336273,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201511,336274,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201511,336275,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201472,336182,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201472,336183,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201472,336184,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201471,336179,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201471,336180,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201471,336181,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201457,336145,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201457,336146,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201456,336142,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201456,336143,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+201456,336144,1036,Tipo 2 (manguera),43.0,2,AC trifásica,Operativo,86.0
+201454,336137,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201454,336138,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201453,336135,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201453,336136,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+201434,336106,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201434,336107,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201434,336108,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+201434,777800,1036,Tipo 2 (manguera),22.0,1,AC trifásica,Operativo,22.0
+201433,336103,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201433,336104,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201433,336105,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201431,336098,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201431,336099,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201430,336096,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201430,336097,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201429,336094,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+201429,336095,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+201429,349258,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+201428,336091,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201428,336092,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201428,336093,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+201427,336088,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201427,336089,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201427,336090,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+201426,336087,33,CCS (Tipo 2),180.0,2,DC,Operativo,360.0
+201425,336084,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201425,336085,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201425,336086,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+201424,336082,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201424,336083,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201423,336079,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201423,336080,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+201423,336081,1036,Tipo 2 (manguera),43.0,2,AC trifásica,Operativo,86.0
+201423,527712,1036,Tipo 2 (manguera),22.0,4,AC trifásica,Operativo,88.0
+201422,336076,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+201422,336077,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201422,336078,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+201421,336073,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201421,336074,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+201421,336075,1036,Tipo 2 (manguera),43.0,2,AC trifásica,Operativo,86.0
+201420,336071,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201420,336072,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201419,336069,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201419,336070,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201418,336067,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201418,336068,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+201417,336063,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201417,336064,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201417,336065,1036,Tipo 2 (manguera),22.0,1,AC trifásica,Operativo,22.0
+201417,336066,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+201416,336059,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+201416,336060,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201416,336061,1036,Tipo 2 (manguera),22.0,1,DC,Operativo,22.0
+201416,336062,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+201415,336055,33,CCS (Tipo 2),50.0,3,DC,Operativo,150.0
+201415,336056,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+201415,336057,1036,Tipo 2 (manguera),22.0,6,AC trifásica,Operativo,132.0
+201415,336058,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+201315,335812,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+201315,335813,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+201315,335814,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+201314,335809,33,CCS (Tipo 2),100.0,1,DC,Operativo,100.0
+201314,335810,2,CHAdeMO,100.0,1,DC,Operativo,100.0
+201314,335811,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+201313,335806,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+201313,335807,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201313,335808,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+201312,335803,33,CCS (Tipo 2),100.0,2,DC,Operativo,200.0
+201312,335804,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+201312,335805,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+201311,335802,33,CCS (Tipo 2),250.0,8,DC,Operativo,2000.0
+201311,532765,33,CCS (Tipo 2),250.0,8,DC,Operativo,2000.0
+195467,325532,33,CCS (Tipo 2),350.0,2,DC,Operativo,700.0
+195467,325533,33,CCS (Tipo 2),180.0,6,DC,Operativo,1080.0
+195467,325534,2,CHAdeMO,80.0,2,DC,Operativo,160.0
+195465,325529,33,CCS (Tipo 2),320.0,2,DC,Operativo,640.0
+195464,325527,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+195464,325528,33,CCS (Tipo 2),120.0,2,DC,Operativo,240.0
+195463,325524,33,CCS (Tipo 2),400.0,2,DC,Operativo,800.0
+195463,325525,33,CCS (Tipo 2),200.0,6,DC,Operativo,1200.0
+195463,325526,2,CHAdeMO,80.0,2,DC,Operativo,160.0
+195463,336114,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+193237,314315,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+193237,314368,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+190905,309654,33,CCS (Tipo 2),400.0,2,DC,Operativo,800.0
+190905,309655,33,CCS (Tipo 2),200.0,6,DC,Operativo,1200.0
+190905,326512,2,CHAdeMO,80.0,2,DC,Operativo,160.0
+190905,336115,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+190789,309416,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+190789,309417,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+190789,309418,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+190495,308854,33,CCS (Tipo 2),350.0,2,DC,Operativo,700.0
+190494,308853,33,CCS (Tipo 2),350.0,2,DC,Operativo,700.0
+188552,304554,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+188552,304555,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+188552,304556,1036,Tipo 2 (manguera),22.0,1,AC trifásica,Operativo,22.0
+188551,304551,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+188551,304552,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+188551,304553,1036,Tipo 2 (manguera),22.0,1,AC trifásica,Operativo,22.0
+188550,304548,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+188550,304549,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+188550,304550,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+188392,304176,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+176154,273707,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+176154,273708,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+176154,273709,1036,Tipo 2 (manguera),43.0,1,AC trifásica,Operativo,43.0
+175295,271874,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+175294,271871,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+175294,271872,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+175294,271873,25,Tipo 2 (base),43.0,2,,Operativo,86.0
+175293,271868,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+175293,271869,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+175293,271870,25,Tipo 2 (base),43.0,1,,Operativo,43.0
+174618,270551,33,CCS (Tipo 2),320.0,2,DC,Operativo,640.0
+174618,270552,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+174618,341717,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+174551,270435,25,Tipo 2 (base),22.0,8,AC trifásica,Operativo,176.0
+174101,268864,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+174101,268865,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+174101,268866,1036,Tipo 2 (manguera),43.0,2,,Operativo,86.0
+173926,267640,33,CCS (Tipo 2),90.0,2,DC,Operativo,180.0
+173926,267641,2,CHAdeMO,90.0,2,DC,Operativo,180.0
+173926,791641,33,CCS (Tipo 2),360.0,4,DC,Operativo,1440.0
+170597,260419,25,Tipo 2 (base),22.0,6,AC monofásica,Operativo,132.0
+167138,253104,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+165124,236740,25,Tipo 2 (base),22.0,2,AC monofásica,Operativo,44.0
+165123,236737,33,CCS (Tipo 2),50.0,1,DC,Operativo,50.0
+165123,236738,2,CHAdeMO,50.0,1,DC,Operativo,50.0
+165123,236739,1036,Tipo 2 (manguera),44.0,1,AC trifásica,Operativo,44.0
+163510,338817,25,Tipo 2 (base),22.0,10,AC trifásica,Operativo,220.0
+162919,234457,33,CCS (Tipo 2),50.0,2,DC,,100.0
+162919,234458,2,CHAdeMO,50.0,2,DC,,100.0
+162919,234459,1036,Tipo 2 (manguera),43.0,2,AC trifásica,,86.0
+162247,233511,25,Tipo 2 (base),3.68,2,AC monofásica,Operativo,7.36
+161528,232454,33,CCS (Tipo 2),50.0,2,DC,,100.0
+161528,232455,2,CHAdeMO,50.0,2,DC,,100.0
+161528,348382,1036,Tipo 2 (manguera),22.0,2,AC trifásica,Operativo,44.0
+160956,231639,30,Tesla (Model S/X),11.0,2,AC trifásica,Operativo,22.0
+160846,231520,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+160846,231522,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+160846,231524,1036,Tipo 2 (manguera),43.0,2,AC trifásica,Operativo,86.0
+157607,227083,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+157607,227084,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+157607,227085,1036,Tipo 2 (manguera),43.0,2,AC trifásica,Operativo,86.0
+157443,226791,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+157443,226792,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+157443,226793,1036,Tipo 2 (manguera),43.0,2,AC trifásica,Operativo,86.0
+157313,226569,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+157313,226570,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+157313,226571,1036,Tipo 2 (manguera),43.0,2,AC trifásica,Operativo,86.0
+129852,181814,2,CHAdeMO,50.0,2,DC,Operativo,100.0
+129852,181815,33,CCS (Tipo 2),50.0,2,DC,Operativo,100.0
+129852,181816,1036,Tipo 2 (manguera),43.0,2,AC trifásica,Operativo,86.0
+118009,167028,30,Tesla (Model S/X),7.0,1,AC monofásica,Operativo,7.0
+118009,340330,1036,Tipo 2 (manguera),11.0,1,AC trifásica,Operativo,11.0
+114776,161526,28,Schuko,3.0,1,AC monofásica,Operativo,3.0
+112443,158167,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+112441,158164,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+112410,158112,25,Tipo 2 (base),7.0,1,AC monofásica,Operativo,7.0
+112410,158113,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+112409,158110,25,Tipo 2 (base),7.4,2,AC monofásica,Operativo,14.8
+112409,158111,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+112408,158108,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+112408,158109,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+112407,158106,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+112407,158107,28,Schuko,2.3,2,AC monofásica,Operativo,4.6
+107860,152306,25,Tipo 2 (base),3.4,1,AC monofásica,Operativo,3.4
+107860,152307,25,Tipo 2 (base),3.4,1,AC monofásica,Operativo,3.4
+107860,152308,25,Tipo 2 (base),3.4,1,AC monofásica,Operativo,3.4
+107860,152309,13,Otro (13),3.4,1,AC monofásica,Operativo,3.4
+107860,152310,13,Otro (13),3.4,1,AC monofásica,Operativo,3.4
+105976,841032,25,Tipo 2 (base),22.0,4,AC trifásica,Operativo,88.0
+101429,143214,25,Tipo 2 (base),7.0,1,AC monofásica,Operativo,7.0
+101429,143215,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+101393,143160,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+101393,143161,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+100186,141524,25,Tipo 2 (base),22.0,1,AC trifásica,Operativo,22.0
+100186,141525,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+99765,140958,25,Tipo 2 (base),7.0,1,AC trifásica,Operativo,7.0
+99765,140959,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+99755,140938,25,Tipo 2 (base),7.4,1,AC monofásica,Operativo,7.4
+99755,140939,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+99331,140358,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+99322,140341,25,Tipo 2 (base),22.0,2,AC trifásica,Operativo,44.0
+99316,140329,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+99296,140294,25,Tipo 2 (base),7.0,1,AC monofásica,Operativo,7.0
+99296,140295,28,Schuko,2.3,1,AC monofásica,Operativo,2.3
+99239,140201,28,Schuko,2.3,1,AC monofásica,No operativo,2.3
+99239,140202,25,Tipo 2 (base),7.0,1,AC monofásica,No operativo,7.0
+97204,138036,25,Tipo 2 (base),11.0,2,AC trifásica,Operativo,22.0
+97197,138025,25,Tipo 2 (base),3.6,4,AC monofásica,Operativo,14.4
+97197,138026,28,Schuko,2.76,4,AC monofásica,Operativo,11.04
+91153,129266,25,Tipo 2 (base),4.0,1,AC monofásica,Operativo,4.0

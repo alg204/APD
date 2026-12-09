@@ -1,0 +1,50 @@
+
+@prefix schema: <https://schema.org/> .
+@prefix apd: <https://example.org/apd/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# ERROR 1: Codigo INE incorrecto
+
+<https://example.org/apd/municipio/999>
+    a schema:AdministrativeArea ;
+    schema:identifier "999" ;
+    schema:name "Municipio ficticio" .
+
+# Estacion con varios errores
+
+<https://example.org/apd/estacion/1>
+    a schema:CivicStructure ;
+    schema:identifier "1" ;
+
+    # ERROR 2: Falta el nombre
+
+    # ERROR 3: Municipio inexistente
+    schema:containedInPlace
+        <https://example.org/apd/municipio/00000> ;
+
+    # ERROR 4: Latitud fuera de rango
+    schema:geo [
+        a schema:GeoCoordinates ;
+        schema:latitude "120.0"^^xsd:decimal ;
+        schema:longitude "-0.4810"^^xsd:decimal
+    ] ;
+
+    # ERROR 5: Caracteristica sin valor
+    schema:additionalProperty [
+        a schema:PropertyValue ;
+        schema:name "Potencia"
+    ] .
+
+# ERROR 6: Identificador de estacion duplicado
+
+<https://example.org/apd/estacion/2>
+    a schema:CivicStructure ;
+    schema:identifier "1" ;
+    schema:name "Segunda estacion ficticia" ;
+    schema:containedInPlace
+        <https://example.org/apd/municipio/999> ;
+    schema:geo [
+        a schema:GeoCoordinates ;
+        schema:latitude "38.3452"^^xsd:decimal ;
+        schema:longitude "-0.4810"^^xsd:decimal
+    ] .

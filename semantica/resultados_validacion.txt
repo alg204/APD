@@ -1,0 +1,20 @@
+=======================================================
+PROYECTO APD - VALIDACION RDF
+=======================================================
+Fecha: 2026-12-09 10:26:00
+Archivos: prueba_rdf.ttl
+
+ESTADISTICAS DEL GRAFO
+Tripletas totales: 24
+Estaciones: 1
+Municipios: 1
+Operadores: 1
+Enlaces Wikidata: 0
+
+RESULTADO SHACL
+Validation Report
+Conforms: True
+
+
+ESTADO FINAL: VALIDO
+=======================================================

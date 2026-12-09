@@ -1,0 +1,70 @@
+============================================================
+PROYECTO APD - CONSULTAS SPARQL
+============================================================
+Fecha: 2026-12-09 10:29:32
+Archivos: prueba_rdf.ttl
+Tripletas cargadas: 24
+
+------------------------------------------------------------
+CONSULTA 1 - Numero total de tripletas
+------------------------------------------------------------
+totalTripletas
+24
+Filas obtenidas: 1
+
+------------------------------------------------------------
+CONSULTA 2 - Recuento de entidades
+------------------------------------------------------------
+tipo | total
+https://schema.org/AdministrativeArea | 1
+https://schema.org/CivicStructure | 1
+https://schema.org/Organization | 1
+Filas obtenidas: 3
+
+------------------------------------------------------------
+CONSULTA 3 - Estaciones por municipio
+------------------------------------------------------------
+municipio | nombre | total
+https://example.org/apd/municipio/03014 | Alicante/Alacant | 1
+Filas obtenidas: 1
+
+------------------------------------------------------------
+CONSULTA 4 - Estaciones sin municipio valido
+------------------------------------------------------------
+estacion
+Filas obtenidas: 0
+Sin resultados.
+
+------------------------------------------------------------
+CONSULTA 5 - Coordenadas incorrectas
+------------------------------------------------------------
+estacion | latitud | longitud
+Filas obtenidas: 0
+Sin resultados.
+
+------------------------------------------------------------
+CONSULTA 6 - Identificadores duplicados
+------------------------------------------------------------
+tipo | identificador | total
+Filas obtenidas: 0
+Sin resultados.
+
+------------------------------------------------------------
+CONSULTA 7 - Enlaces con Wikidata
+------------------------------------------------------------
+entidad | wikidata
+Filas obtenidas: 0
+Sin resultados.
+
+------------------------------------------------------------
+CONSULTA 8 - Municipios sin enlace Wikidata
+------------------------------------------------------------
+municipio | nombre
+https://example.org/apd/municipio/03014 | Alicante/Alacant
+Filas obtenidas: 1
+
+============================================================
+RESUMEN FINAL
+Consultas ejecutadas correctamente: 8
+Consultas con errores: 0
+============================================================

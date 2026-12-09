@@ -1,0 +1,224 @@
+osm_id;tipo;latitud;longitud;amenity;nombre;operador;capacidad
+5223758374;node;37.9921154;-0.6863993;charging_station;;;2
+5539761629;node;38.6022138;-0.0477824;charging_station;;;
+5790649964;node;38.3469332;-0.4879312;charging_station;;fenie energia;1
+5848662866;node;38.8177193;0.0217836;charging_station;;Centro Comercial Portal de la Marina;3
+6362405237;node;38.1030417;-0.8497535;charging_station;Estación de Recarga (0421);FENÍE ENERGÍA (0421);
+8369437517;node;37.9278906;-0.7360219;charging_station;;Iberdrola;2
+8400892292;node;38.4808078;-0.772094;charging_station;;;2
+8400892293;node;38.4782934;-0.78348;charging_station;;;2
+8736528287;node;38.5363129;-0.1161333;charging_station;;;
+8786266480;node;38.6439819;0.0554584;charging_station;;;
+8786357394;node;38.6647083;0.0873045;charging_station;;;
+8790215202;node;38.7151182;0.0495218;charging_station;;Iberdrola;
+8856370647;node;38.6319322;-0.7766502;charging_station;;Iberdrola;
+8895103875;node;38.08892;-0.9383093;charging_station;;;2
+8895103876;node;38.079671;-0.9488322;charging_station;;;2
+8895103877;node;38.0944877;-0.9384421;charging_station;;;2
+8895181339;node;38.8181858;0.0244924;charging_station;;Iberdrola;4
+8895181340;node;38.8172785;0.0232459;charging_station;;EDP;4
+8895637323;node;38.717031;0.0581843;charging_station;;Iberdrola;2
+8918789288;node;38.3828886;-0.5087134;charging_station;;;
+8918789289;node;38.3811502;-0.5111187;charging_station;;;
+8918789290;node;38.3846111;-0.5170422;charging_station;;;
+8918789291;node;38.3843039;-0.5262813;charging_station;;;
+8936548563;node;37.9108242;-0.7404241;charging_station;Iberdrola;Iberdrola;2
+8946793200;node;38.5347014;-0.103277;charging_station;;;
+8968257381;node;38.5386456;-0.1293033;charging_station;;Iberdrola;2
+8985927779;node;38.2825949;-0.7123342;charging_station;;Endesa;2
+9078218556;node;38.8393892;0.0952052;charging_station;;Iberdrola;1
+9078218557;node;38.8382399;0.0928393;charging_station;Hospital Denia;Repsol;2
+9078218558;node;38.8393853;0.0977057;charging_station;Repsol, Denia;Repsol;3
+9082092379;node;38.1953555;-0.5601402;charging_station;;;
+9143798331;node;38.2344323;-0.7903972;charging_station;enercoop;;2
+9146680299;node;38.8168984;0.022202;charging_station;Ondara Supercharger;Tesla;8
+9212189203;node;38.8174571;0.0201735;charging_station;;ELEC;4
+9228802882;node;38.7934335;0.0344643;charging_station;;Ajuntament de Pedreguer;2
+9278433262;node;38.8456214;0.1143917;charging_station;;Iberdrola;2
+9278433263;node;38.8455599;0.1144753;charging_station;;Iberdrola;2
+9278470018;node;38.8394194;0.0952054;charging_station;;Iberdrola;1
+9312856128;node;38.8488637;0.0959556;charging_station;;;2
+9383623273;node;38.834806;0.1200406;charging_station;;Iberdrola;2
+9412740718;node;38.8434558;-0.1076503;charging_station;;;
+9419190859;node;38.5987353;-0.0566916;charging_station;;Iberdrola;2
+9421684111;node;38.8186611;0.0177366;charging_station;;;4
+9421684112;node;38.8186384;0.0183953;charging_station;;;4
+9496904882;node;38.8439216;0.1067185;charging_station;;Iberdrola;4
+9594162629;node;38.8355696;0.104868;charging_station;;Mercadona;2
+9611760476;node;38.8183412;0.0238353;charging_station;;Iberdrola;8
+9613465113;node;38.8438493;-0.1110847;charging_station;;;
+9641138119;node;38.8584777;0.0574777;charging_station;;;
+9670017559;node;38.6303171;-0.0438583;charging_station;;Iberdrola;2
+9673113425;node;38.5334902;-0.1718798;charging_station;;;
+9673113426;node;38.5334881;-0.1718382;charging_station;;;
+9673113427;node;38.533362;-0.1719698;charging_station;;;
+9706171262;node;38.794976;0.1779146;charging_station;;;
+9786759807;node;38.8525127;0.0934214;charging_station;;Iberdrola;2
+9838576204;node;38.8172861;0.0205513;charging_station;;;
+9860962883;node;38.7879042;0.1723883;charging_station;;;2
+9886024547;node;38.6757961;-0.1993548;charging_station;;Iberdrola;4
+9895525835;node;38.8300585;0.0144789;charging_station;;edp;4
+9896334739;node;38.8342001;0.1026098;charging_station;;Iberdrola;2
+9896339301;node;38.8370447;0.1090525;charging_station;;Iberdrola;2
+9900194626;node;38.8384948;0.1219017;charging_station;;;5
+9964683342;node;38.6448055;0.0552879;charging_station;;;
+10073351984;node;38.8221021;0.0223415;charging_station;;Iberdrola;2
+10096232070;node;38.698727;-0.4740338;charging_station;;Iberdrola;2
+10316563253;node;38.5412078;-0.1315416;charging_station;;Iberdrola;
+10542718356;node;38.7117286;-0.4594222;charging_station;;;2
+10542730830;node;38.7105105;-0.462669;charging_station;;Iberdrola;2
+10555179497;node;38.7032261;-0.4776574;charging_station;;Iberdrola;2
+10555625101;node;38.7005269;-0.4790847;charging_station;;Iberdrola;2
+10555648179;node;38.6995097;-0.48231;charging_station;;Iberdrola;2
+10555718042;node;38.5347903;-0.2046301;charging_station;IONITY La Marina Este;Ionity;2
+10555723634;node;38.5358643;-0.2039803;charging_station;Ionity La Marina Oeste;Ionity;2
+10558999078;node;38.7068644;-0.4696087;charging_station;;Iberdrola;2
+10569158923;node;38.7056157;-0.464487;charging_station;;;
+10569158924;node;38.7056082;-0.4644829;charging_station;;;1
+10569158925;node;38.7056747;-0.4645298;charging_station;;;
+10569158926;node;38.7057025;-0.4645679;charging_station;;;
+10569158927;node;38.7057268;-0.4646011;charging_station;;;
+10569158928;node;38.7057516;-0.4646351;charging_station;;;
+10569158929;node;38.7057719;-0.464663;charging_station;;;1
+10569158930;node;38.7057892;-0.4646866;charging_station;;;1
+10623124429;node;38.2950017;-0.6206256;charging_station;;;
+10651285405;node;38.7799004;-0.5155288;charging_station;;;
+10665631769;node;37.9288102;-0.7364342;charging_station;;Zenia Boulevard;1
+10665631789;node;37.9278841;-0.7360025;charging_station;;Iberdrola;2
+10669287021;node;37.9330315;-0.726963;charging_station;;Iberdrola;2
+10673895580;node;38.1911951;-0.564965;charging_station;;;2
+10676496530;node;38.693437;-0.474044;charging_station;;;2
+10676797600;node;38.4071073;-0.4241179;charging_station;;Carrefour;
+10678050629;node;38.4324329;-0.397331;charging_station;;Endesa;2
+10684122542;node;38.8490953;0.0067989;charging_station;;;
+10757634550;node;38.5362629;-0.1755328;charging_station;;Carrefour;1
+10760259940;node;38.7420992;0.0048657;charging_station;;;
+10780288365;node;38.7983114;0.0860089;charging_station;;Feníe Energias;2
+10797343600;node;38.6950529;-0.1041334;charging_station;;;
+10815333601;node;38.8156096;0.0215663;charging_station;;;
+11036030683;node;38.0905711;-0.6532799;charging_station;;;
+11042186157;node;38.7609196;0.1994194;charging_station;;;2
+11049111879;node;38.1175928;-0.6571528;charging_station;;;
+11065053825;node;38.5332202;-0.1721728;charging_station;;Iberdrola;4
+11107485234;node;38.847656;-0.1488597;charging_station;;;
+11155998514;node;38.6777867;0.1062068;charging_station;;;2
+11157792584;node;37.9630718;-0.7046622;charging_station;;;
+11211823426;node;37.9256922;-0.7362004;charging_station;Ionity La Zenia;Ionity;6
+11233307153;node;38.6915967;-0.4899379;charging_station;;;2
+11233446598;node;38.6877026;-0.4932559;charging_station;;;2
+11238002523;node;38.7174846;0.1692497;charging_station;;im2 e-mobility;0
+11306838244;node;38.7982622;0.0831198;charging_station;;;2
+11331475485;node;38.7730458;0.0841276;charging_station;;;
+11332899438;node;38.4986413;-0.6025106;charging_station;Cargador EV Wenea;wenea;50kW
+11420366885;node;38.6880188;0.1314858;charging_station;;;2
+11531547999;node;38.7424925;-0.0089242;charging_station;;;
+11538330998;node;38.7965217;0.0384061;charging_station;;;2
+11551718133;node;38.6974261;-0.480301;charging_station;;;
+11556288070;node;38.6904514;-0.4974114;charging_station;;;1
+11580208173;node;38.650657;0.0721554;charging_station;;;
+11708706748;node;38.1546502;-0.882225;charging_station;;Endesa X;2
+11766408753;node;38.7814152;-0.061914;charging_station;;;2
+11772668472;node;38.3366954;-0.5018555;charging_station;;;
+11810207048;node;38.7444874;-0.4379128;charging_station;;;2
+11810216266;node;38.7162493;-0.4618804;charging_station;;Saltoki;2
+11810217120;node;38.735151;-0.4411161;charging_station;;;2
+11810264577;node;38.6848607;-0.4897008;charging_station;;;
+11810284926;node;38.6109635;-0.4194012;charging_station;;;
+11835750753;node;38.0519415;-0.6761683;charging_station;Iberdrola Oasis Center;Iberdrola;2
+11894030556;node;38.7723975;-0.0067268;charging_station;;;
+11897584797;node;38.3828126;-0.4515252;charging_station;;Iberdrola;
+11897587362;node;38.3098667;-0.6056246;charging_station;;Iberdrola;
+11897598578;node;38.3077414;-0.6055908;charging_station;;Iberdrola;
+11917528620;node;38.3461333;-0.5235352;charging_station;;Porsche;
+11920670709;node;38.3903672;-0.751582;charging_station;;;
+11921977698;node;38.5943473;-0.6687533;charging_station;;Eranovum;
+11921977699;node;38.5965164;-0.6675926;charging_station;;Iberdrola;
+11921977700;node;38.6008443;-0.6695344;charging_station;;Repsol;
+11921977701;node;38.6190039;-0.5851036;charging_station;;Iberdrola;
+11921977702;node;38.6189578;-0.5849662;charging_station;;Iberdrola;
+11956143373;node;38.7988326;0.1871171;charging_station;;Iberdrola;1
+12009830758;node;38.371442;-0.4576825;charging_station;;;
+12033972472;node;38.726635;0.042641;charging_station;;;
+12133726221;node;38.6296621;-0.8661531;charging_station;;Iberdrola;
+12133735460;node;38.6398149;-0.8710944;charging_station;;;
+12133735461;node;38.6376013;-0.8842535;charging_station;;Iberdrola;
+12133735462;node;38.6314625;-0.8461974;charging_station;;Iberdrola;
+12196467483;node;38.694253;-0.4770824;charging_station;;;2
+12407407953;node;38.5341955;-0.1733191;charging_station;;Iberdrola;1
+12407410761;node;38.5341981;-0.1732495;charging_station;;Iberdrola;1
+12407413250;node;38.534442;-0.1723697;charging_station;Iberdrola;Iberdrola;1
+12407416371;node;38.5320328;-0.1744752;charging_station;;;
+12407419502;node;38.5344082;-0.1723793;charging_station;Iberdrola;Iberdrola;2
+12409187942;node;38.4070675;-0.4264795;charging_station;;ALDI;2
+12409191448;node;38.4071183;-0.4265849;charging_station;;ALDI;2
+12415404766;node;37.9269737;-0.7358032;charging_station;;Iberdrola;2
+12539996071;node;38.3532554;-0.472206;charging_station;Alicante Supercharger;Tesla;20
+12582893701;node;38.6764452;-0.1106666;charging_station;;;
+12648505602;node;38.8378947;0.0918499;charging_station;;;
+12688518364;node;38.7542754;-0.3788693;charging_station;;Iberdrola;2
+12688535465;node;38.7536108;-0.3789351;charging_station;;Iberdrola;2
+12700683705;node;38.781559;-0.4308552;charging_station;;Endesa X;
+12718126256;node;38.7085711;-0.4726036;charging_station;;Repsol;
+12729555238;node;38.8333444;0.1120459;charging_station;;Umbrella e-mobilty;3
+12834383064;node;38.5726264;-0.0761776;charging_station;;;4
+12836437546;node;38.7252149;-0.4505699;charging_station;;;8
+12943321270;node;37.9094765;-0.7440216;charging_station;Eranovum;;2
+13047574310;node;38.6758005;-0.1993019;charging_station;Cargador;;
+13055568839;node;38.3384766;-0.776776;charging_station;;Iberdrola - Ayto. Aspe;2
+13064746048;node;38.3474779;-0.7690656;charging_station;ChargePoint;Iberdrola - ayto. Aspe;2
+13110864701;node;37.8969105;-0.7532642;charging_station;;;
+13313154456;node;37.9686506;-0.7433349;charging_station;;Iberdrola;2
+13318058190;node;37.9297581;-0.7368046;charging_station;;Galp;
+13327971698;node;38.7180209;0.0533686;charging_station;;Iberdrola;1
+13391216222;node;38.7170571;0.0581353;charging_station;;Iberdrola;2
+13418170304;node;38.5372334;-0.1786123;charging_station;;;
+13418170305;node;38.5371998;-0.17867;charging_station;;;
+13420758801;node;38.782835;0.1726331;charging_station;;We Camp;
+13504757544;node;37.9288129;-0.7367344;charging_station;;;2
+13504849927;node;37.9287883;-0.736689;charging_station;;;2
+13504873673;node;37.9286067;-0.736823;charging_station;;;1
+13504880455;node;37.9288606;-0.7366303;charging_station;;;2
+13504880456;node;37.928727;-0.7367347;charging_station;;;2
+13504882096;node;37.9285759;-0.7369365;charging_station;;;1
+13504888589;node;37.9288816;-0.7366775;charging_station;;;2
+13504903740;node;37.9286151;-0.7368379;charging_station;;;1
+13504910236;node;37.928567;-0.7369178;charging_station;;;1
+13504910237;node;37.9287555;-0.7367838;charging_station;;;2
+13504916115;node;37.9286391;-0.7368788;charging_station;;;2
+13504916116;node;37.9286922;-0.7368346;charging_station;;;2
+13504918833;node;37.9285447;-0.7368757;charging_station;;;1
+13504919504;node;37.9286646;-0.7367839;charging_station;;;2
+13511929626;node;38.5322242;-0.1685155;charging_station;;;
+13607998629;node;38.3427803;-0.4795356;charging_station;;;
+13607998630;node;38.3427158;-0.4795067;charging_station;;;
+13659213226;node;38.7184026;0.0604155;charging_station;;Iberdrola;2
+13659225935;node;38.7441203;-0.0178566;charging_station;;Iberdrola;2
+13692132446;node;38.3697705;-0.4662527;charging_station;;;
+13871455108;node;38.5374044;-0.1068905;charging_station;;Iberdrola;
+13895982177;node;38.5348382;-0.5050205;charging_station;;Iberdrola;
+14140692085;node;38.1463757;-0.961993;charging_station;;Iberdrola;2
+14140708854;node;38.1421265;-0.9612303;charging_station;;;
+14166218156;node;38.344635;-0.5230748;charging_station;;Repsol;2
+14166225457;node;38.3449526;-0.5189738;charging_station;;;
+14169471359;node;38.0890992;-0.6562157;charging_station;;;
+14178546973;node;37.8689583;-0.7619665;charging_station;;;
+14196480552;node;38.5427272;-0.1201094;charging_station;;Iberdrola;
+14200795947;node;38.5381216;-0.1204159;charging_station;;Circutor;
+14211652592;node;38.256072;-0.7073856;charging_station;;Iberdrola;2
+14392192860;node;38.2639967;-0.7215442;charging_station;;;20
+14411467397;node;38.1352222;-0.6864014;charging_station;;;2
+1254443202;way;;;charging_station;;;2
+1269161947;way;;;charging_station;;;6
+1290730133;way;;;charging_station;;;
+1290730134;way;;;charging_station;;;
+1421988106;way;;;charging_station;;;
+1455036717;way;;;charging_station;;Iberdrola;2
+1473297943;way;;;charging_station;Iberdrola;Iberdrola;2
+1473554442;way;;;charging_station;;;2
+1475667608;way;;;charging_station;Iberdrola;Iberdrola;2
+1475667622;way;;;charging_station;Iberdrola;Iberdrola;2
+1479364435;way;;;charging_station;Iberdrola;Iberdrola;2
+1514905026;way;;;charging_station;;Iberdrola;
+1514905027;way;;;charging_station;;Iberdrola;
+1525545245;way;;;charging_station;;;2
+1528074864;way;;;charging_station;;;2

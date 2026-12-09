@@ -1,0 +1,2 @@
+datos/origen/dgt/movimientos/*.txt filter=lfs diff=lfs merge=lfs -text
+datos/origen/dgt/electrolineras.xml filter=lfs diff=lfs merge=lfs -text

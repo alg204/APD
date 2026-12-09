@@ -1,0 +1,17 @@
+Registros en el fichero: 917
+M1  Tasa de parseo: 917/917 = 100.0%
+M2  Validez geográfica (dentro de la provincia): 915/917 = 99.8%
+     de ellos asignados al municipio más cercano (<2 km): 18
+M3  Completitud (potencia, conector, operador, uso): 917/917 = 100.0%
+     sin operador: 0 · sin potencia: 0
+M6  Asignación a código INE: 99.8%
+Municipios con al menos una estación pública operativa: 100 de 141
+Estaciones públicas operativas: 707 · conectores: 2558 · kW: 103,911
+Rango de fechas de alta: 2017-07-31 a 2026-09-18
+
+Limitaciones:
+ - OCM solo registra altas (DateCreated); las bajas no tienen fecha, por lo que el acumulado
+   es un máximo. DateCreated es la fecha de alta en OCM, no de instalación.
+ - potencia_total_kw = suma de PowerKW x Quantity; en cargadores duales puede sobrestimar la
+   potencia simultánea real.
+ - Estaciones fuera de la provincia (CP de otras provincias) se marcan con fuera_provincia.

@@ -1,0 +1,8 @@
+ejecucion_id;fecha_carga;transformacion;ambito;metrica;descripcion;numerador;denominador;valor;umbral;cumple
+t08-20261209-170705;2026-12-09 17:07:05;t07_parque_vehiculos;Fichas municipales DGT;M3;Completitud: campos obligatorios informados;8514;8514;100.000;>= 99 %;S
+t08-20261209-170705;2026-12-09 17:07:05;t07_parque_vehiculos;Fichas municipales DGT;M4;Cobertura: pares (año, municipio) presentes / 142 x años;852;852;100.000;>= 100 %;S
+t08-20261209-170705;2026-12-09 17:07:05;t07_parque_vehiculos;Fichas municipales DGT;M5;Duplicados: filas con clave (año, municipio) única;852;852;100.000;>= 100 %;S
+t08-20261209-170705;2026-12-09 17:07:05;t07_parque_vehiculos;Fichas municipales DGT;M6;Asignación INE: códigos con formato 03xxx;852;852;100.000;>= 100 %;S
+t08-20261209-170705;2026-12-09 17:07:05;t07_parque_vehiculos;Fichas municipales DGT;M7;Concordancia: BEV+PHEV=CERO, turismos<=total, %BEV 0-100;852;852;100.000;>= 100 %;S
+t08-20261209-170705;2026-12-09 17:07:05;t07_parque_vehiculos;MATRABA sep-2026;M1;Parseo: vehículos con fecha de trámite válida;15048;15048;100.000;>= 99 %;S
+t08-20261209-170705;2026-12-09 17:07:05;t07_parque_vehiculos;MATRABA sep-2026;M6;Asignación INE: vehículos con municipio de la dimensión;15048;15048;100.000;>= 99 %;S
