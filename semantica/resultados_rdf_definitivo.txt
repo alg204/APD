@@ -1,0 +1,35 @@
+Turtle: 108292 tripletas
+JSON-LD: 108292 tripletas
+Grafos equivalentes: True
+SHACL: True
+Validation Report
+Conforms: True
+
+Fuentes: {'DGT': 670, 'OCM': 1330}
+Tipos de potencia: {('potencia_kw', 'None'): 2000, ('potencia_total_kw', 'None'): 2000}
+Consulta 1: Tripletas (1 filas)
+108292
+Consulta 2: Entidades (5 filas)
+https://schema.org/Place | 2000
+https://schema.org/AdministrativeArea | 124
+https://schema.org/Organization | 46
+https://schema.org/GeoCoordinates | 2000
+https://schema.org/PropertyValue | 21988
+Consulta 3: Fuentes (2 filas)
+DGT | 670
+OCM | 1330
+Consulta 4: Municipios sin referencia valida (0 filas)
+Consulta 5: Coordenadas fuera de rango (0 filas)
+Consulta 6: Identificadores duplicados (0 filas)
+Consulta 7: Enlaces Wikidata (0 filas)
+Consulta 8: Municipios y operadores sin Wikidata (2 filas)
+https://schema.org/AdministrativeArea | 124
+https://schema.org/Organization | 46
+ERRORES: 0
+ADVERTENCIAS: 5
+Propiedades ausentes (revisar nulabilidad): {'corriente': 12}
+No hay puntos OSM en el grafo base
+Potencias expresadas como texto, recomendable tipar como decimal
+Enriquecimiento de Nico no incorporado como archivo adicional
+Cobertura PostgreSQL no comprobada
+ESTADO: PARCIAL / CON ADVERTENCIAS

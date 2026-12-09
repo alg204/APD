@@ -1,0 +1,7 @@
+bloque;control;esperado;obtenido;estado;detalle
+A Recuentos;Municipios en dw.dim_municipio (141 + 03000);142;139;ERROR;Si faltan, sus hechos van a 03000 o se rechazan (ver detalle A1)
+A Recuentos;Filas en dw.fact_parque_municipio (142 x 6 años);852;834;ERROR;Las que faltan están en datos/calidad/rechazos_carga_parque.csv
+A Recuentos;Filas en dw.mv_indicadores_municipio_anio (141 x 6 años);846;828;ERROR;Excluye 03000. Si sale 0, falta REFRESH MATERIALIZED VIEW
+E Geografía;Estaciones cuyo código INE no existe en dw.dim_municipio;0;1;ERROR;La carga las manda a 03000 en lugar de a su municipio
+E Geografía;Hechos OCM asignados al municipio técnico 03000;0;1;ERROR;OCM siempre trae coordenadas: ninguna estación debería quedar sin municipio
+F Coherencia;Años 2020-2025 sin ningún punto público en toda la provincia;0;2;ERROR;v_red_anual acumula altas: fecha_id debería ser la fecha de alta, no la de verificación

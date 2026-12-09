@@ -1,0 +1,52 @@
+"bloque","control","esperado","obtenido","estado","detalle"
+"A Recuentos","Municipios en dw.dim_municipio (141 + 03000)",142,139,"ERROR","Si faltan, sus hechos van a 03000 o se rechazan (ver detalle A1)"
+"A Recuentos","Miembro 03000 ""sin especificar"" presente",1,1,"OK",NULL
+"A Recuentos","Días en dw.dim_tiempo (2015-01-01 a 2026-12-31)",4383,4383,"OK",NULL
+"A Recuentos","Filas en dw.dim_fuente",3,3,"OK",NULL
+"A Recuentos","Filas en dw.dim_acceso",8,8,"OK",NULL
+"A Recuentos","Filas en dw.dim_conector",9,9,"OK",NULL
+"A Recuentos","Filas en dw.dim_rango_potencia",4,4,"OK",NULL
+"A Recuentos","Operadores OCM en dw.dim_operador",46,46,"OK",NULL
+"A Recuentos","Miembro ""Desconocido"" de dw.dim_operador",1,1,"OK",NULL
+"A Recuentos","Estaciones en stg.ocm_estaciones",917,917,"OK",NULL
+"A Recuentos","Conectores en stg.ocm_conectores",1330,1330,"OK",NULL
+"A Recuentos","Hechos OCM = conectores de staging en Alicante",1324,1324,"OK",NULL
+"A Recuentos","Estaciones distintas en el hecho OCM",915,915,"OK",NULL
+"A Recuentos","Filas en dw.fact_parque_municipio (142 x 6 años)",852,834,"ERROR","Las que faltan están en datos/calidad/rechazos_carga_parque.csv"
+"A Recuentos","Filas en dw.mv_indicadores_municipio_anio (141 x 6 años)",846,828,"ERROR","Excluye 03000. Si sale 0, falta REFRESH MATERIALIZED VIEW"
+"B Nulos","Estaciones de staging sin coordenadas",0,0,"OK",NULL
+"B Nulos","Estaciones de staging sin operador, uso o fecha",0,0,"OK",NULL
+"B Nulos","Conectores de staging sin tipo, potencia o cantidad",0,0,"OK",NULL
+"B Nulos","Hechos OCM sin geometría o con geometría vacía",0,0,"OK",NULL
+"B Nulos","Parque sin población (salvo 03000)",0,0,"OK",NULL
+"B Nulos","Municipios reales sin geometría o con geometría no válida",0,0,"OK",NULL
+"C Duplicados","Estaciones repetidas en staging",0,0,"OK",NULL
+"C Duplicados","Conectores repetidos en staging (estación, conector)",0,0,"OK",NULL
+"C Duplicados","Conector cargado más de una vez en el hecho (con cualquier fecha)",0,0,"OK",NULL
+"C Duplicados","Nombres de operador repetidos",0,0,"OK",NULL
+"C Duplicados","Parque: (fecha, municipio) repetidos",0,0,"OK",NULL
+"D Relaciones","Conectores de staging sin estación",0,0,"OK",NULL
+"D Relaciones","Estaciones de staging sin conectores",0,0,"OK",NULL
+"D Relaciones","Operadores de staging sin fila en dw.dim_operador",0,0,"OK",NULL
+"D Relaciones","Hechos con operador ""Desconocido""",0,0,"OK",NULL
+"D Relaciones","Hechos con estación que no está en staging",0,0,"OK",NULL
+"D Relaciones","Hechos cuyo operador no coincide con el de staging",0,0,"OK",NULL
+"D Relaciones","Hechos cuyo tipo de conector no coincide con staging",0,0,"OK",NULL
+"D Relaciones","Conectores clasificados como ""Otro""",7,7,"OK",NULL
+"D Relaciones","Hechos con acceso distinto al uso de staging",0,0,"OK",NULL
+"E Geografía","Estaciones de staging fuera de la provincia (excluidas de la carga)",2,2,"OK",NULL
+"E Geografía","Estaciones cuyo código INE no existe en dw.dim_municipio",0,1,"ERROR","La carga las manda a 03000 en lugar de a su municipio"
+"E Geografía","Hechos OCM asignados al municipio técnico 03000",0,1,"ERROR","OCM siempre trae coordenadas: ninguna estación debería quedar sin municipio"
+"E Geografía","Hechos con municipio distinto al código INE de staging",0,0,"OK",NULL
+"E Geografía","Estaciones fuera del polígono de su municipio (a menos de 2 km)",18,18,"OK",NULL
+"E Geografía","Estaciones a más de 2 km de su municipio",0,0,"OK",NULL
+"E Geografía","Geometrías de hechos con SRID distinto de 4326",0,0,"OK",NULL
+"F Coherencia","Potencia fuera de su rango de potencia",0,0,"OK",NULL
+"F Coherencia","es_rapido no coincide con el rango (Rápida / Ultrarrápida)",0,0,"OK",NULL
+"F Coherencia","Potencia o tomas distintas de staging",0,0,"OK",NULL
+"F Coherencia","Hecho con fecha posterior a hoy",0,0,"OK",NULL
+"F Coherencia","Años 2020-2025 sin ningún punto público en toda la provincia",0,2,"ERROR","v_red_anual acumula altas: fecha_id debería ser la fecha de alta, no la de verificación"
+"F Coherencia","Parque: BEV + PHEV distinto de la etiqueta CERO",0,0,"OK",NULL
+"F Coherencia","Parque: turismos mayor que el parque total",0,0,"OK",NULL
+"F Coherencia","Conector ""Otro"" con marcas de tipo (one-hot) activadas",0,0,"OK",NULL
+"F Coherencia","Conectores conocidos sin tipo de corriente o sin marca one-hot",0,0,"OK",NULL
