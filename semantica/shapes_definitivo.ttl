@@ -1,0 +1,25 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix s: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix a: <https://apd-recarga.es/recurso/validacion/> .
+a:Punto a sh:NodeShape ; sh:targetClass s:Place ; sh:nodeKind sh:IRI ;
+ sh:pattern "^https://apd-recarga[.]es/recurso/punto/[0-9]+$" ;
+ sh:property [ sh:path s:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ;
+ sh:property [ sh:path s:containedInPlace ; sh:minCount 1 ; sh:maxCount 1 ; sh:class s:AdministrativeArea ; sh:nodeKind sh:IRI ] ;
+ sh:property [ sh:path s:provider ; sh:minCount 1 ; sh:maxCount 1 ; sh:class s:Organization ; sh:nodeKind sh:IRI ] ;
+ sh:property [ sh:path s:geo ; sh:minCount 1 ; sh:maxCount 1 ; sh:class s:GeoCoordinates ] ;
+ sh:property [ sh:path s:additionalProperty ; sh:minCount 1 ; sh:class s:PropertyValue ] .
+a:Municipio a sh:NodeShape ; sh:targetClass s:AdministrativeArea ; sh:nodeKind sh:IRI ;
+ sh:pattern "^https://apd-recarga[.]es/recurso/municipio/03[0-9]{3}$" ;
+ sh:property [ sh:path s:name ; sh:minCount 1 ; sh:nodeKind sh:Literal ; sh:minLength 1 ] ;
+ sh:property [ sh:path s:sameAs ; sh:nodeKind sh:IRI ] .
+a:Operador a sh:NodeShape ; sh:targetClass s:Organization ; sh:nodeKind sh:IRI ;
+ sh:pattern "^https://apd-recarga[.]es/recurso/operador/[0-9]+$" ;
+ sh:property [ sh:path s:name ; sh:minCount 1 ; sh:nodeKind sh:Literal ; sh:minLength 1 ] ;
+ sh:property [ sh:path s:sameAs ; sh:nodeKind sh:IRI ] .
+a:Geo a sh:NodeShape ; sh:targetClass s:GeoCoordinates ;
+ sh:property [ sh:path s:latitude ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:minInclusive -90 ; sh:maxInclusive 90 ] ;
+ sh:property [ sh:path s:longitude ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:minInclusive -180 ; sh:maxInclusive 180 ] .
+a:Propiedad a sh:NodeShape ; sh:targetClass s:PropertyValue ;
+ sh:property [ sh:path s:name ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:Literal ; sh:minLength 1 ] ;
+ sh:property [ sh:path s:value ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:Literal ] .

@@ -1,0 +1,23 @@
+# CONSULTA 1 - Tripletas
+SELECT (COUNT(*) AS ?total) WHERE { ?s ?p ?o }
+# CONSULTA 2 - Entidades
+PREFIX s: <https://schema.org/>
+SELECT ?tipo (COUNT(DISTINCT ?x) AS ?total) WHERE { ?x a ?tipo } GROUP BY ?tipo
+# CONSULTA 3 - Fuentes
+PREFIX s: <https://schema.org/>
+SELECT ?fuente (COUNT(DISTINCT ?p) AS ?total) WHERE { ?p a s:Place ; s:additionalProperty ?v . ?v s:name "fuente" ; s:value ?fuente } GROUP BY ?fuente
+# CONSULTA 4 - Municipios sin referencia valida
+PREFIX s: <https://schema.org/>
+SELECT ?p WHERE { ?p a s:Place . FILTER NOT EXISTS { ?p s:containedInPlace ?m . ?m a s:AdministrativeArea } }
+# CONSULTA 5 - Coordenadas fuera de rango
+PREFIX s: <https://schema.org/>
+SELECT ?p ?lat ?lon WHERE { ?p a s:Place ; s:geo ?g . ?g s:latitude ?lat ; s:longitude ?lon . FILTER (?lat < -90 || ?lat > 90 || ?lon < -180 || ?lon > 180) }
+# CONSULTA 6 - Identificadores duplicados
+PREFIX s: <https://schema.org/>
+SELECT ?id (COUNT(DISTINCT ?p) AS ?total) WHERE { ?p a s:Place ; s:identifier ?id } GROUP BY ?id HAVING(COUNT(DISTINCT ?p)>1)
+# CONSULTA 7 - Enlaces Wikidata
+PREFIX s: <https://schema.org/>
+SELECT ?tipo (COUNT(DISTINCT ?e) AS ?total) WHERE { ?e a ?tipo ; s:sameAs ?w . FILTER(isIRI(?w) && REGEX(STR(?w), "^https?://www[.]wikidata[.]org/entity/Q[1-9][0-9]*$")) } GROUP BY ?tipo
+# CONSULTA 8 - Municipios y operadores sin Wikidata
+PREFIX s: <https://schema.org/>
+SELECT ?tipo (COUNT(DISTINCT ?e) AS ?total) WHERE { VALUES ?tipo { s:AdministrativeArea s:Organization } ?e a ?tipo . FILTER NOT EXISTS { ?e s:sameAs ?w . FILTER(isIRI(?w) && REGEX(STR(?w), "^https?://www[.]wikidata[.]org/entity/Q[1-9][0-9]*$")) } } GROUP BY ?tipo

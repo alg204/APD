@@ -1,0 +1,12 @@
+Diagnostico directo con RDFLib 7.5.0 sobre los archivos originales de Oussama.
+Turtle: 108292 tripletas. JSON-LD: 108292 tripletas. Igualdad exacta de conjuntos: True.
+2000 recursos schema:Place; 124 municipios; 46 operadores; 2000 coordenadas; 21988 propiedades.
+2000 identificadores distintos. Fuentes: OCM 1330, DGT 670, OSM 0.
+Potencia por toma en rango (0,400], numero de tomas positivo y potencia total igual al producto: 0 incidencias en este control.
+Indicador recarga rapida coherente con potencia >=50: 0 incidencias.
+12 recursos carecen de propiedad corriente. Potencias almacenadas como texto.
+0 enlaces schema:sameAs.
+Sintaxis del archivo SHACL: 84 tripletas, parseo correcto.
+SHACL no ejecutado (PySHACL no instalado en el entorno de revision).
+Ejecucion completa del script y consultas no verificada (limite de tiempo del entorno).
+Cobertura de PostgreSQL e identidad de Wikidata pendientes.
