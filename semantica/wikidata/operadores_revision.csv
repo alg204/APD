@@ -1,0 +1,47 @@
+id_ocm;nombre_ocm;qid;confianza;enlazar;motivo
+1;(Unknown Operator);;no_aplica;N;Operador genérico de OCM: no es una organización
+23;Tesla (Tesla-only charging);Q478214;alta;S;Red propia de Tesla, Inc.
+38;Lidl;Q151954;alta;S;Cadena de supermercados Lidl
+45;(Business Owner at Location);;no_aplica;N;Operador genérico de OCM (dueño del local): no es una organización
+91;Repsol - Ibil (ES);Q131896188;alta;S;Ibil: operador español de recarga (Repsol)
+103;Allego BV;Q75560554;alta;S;Allego: proveedor de puntos de recarga
+207;Endesa;Q1275336;alta;S;Endesa (su filial de movilidad es Endesa X, Q104874542)
+2247;Iberdrola | BP Pulse (ES);Q1437502 Q39057719;media;N;Empresa conjunta sin entidad propia en Wikidata; Iberdrola y bp pulse son entidades distintas
+3275;Renault;Q6686;alta;S;Fabricante Renault
+3276;EDP;Q1341222;alta;S;Energías de Portugal
+3279;Fenie Energía (Spain);Q113464312;alta;S;Feníe Energía, empresa española
+3299;Ionity;Q42717773;alta;S;Red europea de recarga de alta potencia
+3324;Zunder;Q126870872;alta;S;Operador español de recarga
+3371;Wenea;Q127503074;alta;S;Red de recarga Wenea
+3377;eTecnic;Q126922055;alta;S;Etecnic, movilidad eléctrica
+3401;Electromaps;;ninguna;N;Sin entidad en Wikidata (solo coincide un artículo científico)
+3459;ACCIONA - Cargacoches;Q339142;media;N;Cargacoches es un servicio de Acciona; no es la misma entidad que el grupo
+3464;ALDI SÜD (DE);Q41171672;alta;S;Aldi Süd, tal como lo nombra OCM. Ojo: en España las tiendas Aldi son del grupo Aldi Nord, así que la atribución de OCM puede ser errónea
+3489;Electra;Q128592938;alta;S;Electra (go-electra.com), opera en España
+3499;Mercadona;Q377705;alta;S;Cadena española de supermercados
+3523;Porsche Smart Mobility GmbH;Q40993;media;N;Filial sin entidad propia; Porsche (Q40993) es la matriz
+3534;Tesla (including non-tesla);Q478214;alta;S;Red de Tesla, Inc. abierta a otros vehículos
+3550;PowerDot (Es);Q123574541;alta;S;Powerdot (powerdot.eu); etiqueta en Wikidata con errata "Poerdot"
+3552;BarterGo (ES);;ninguna;N;Sin entidad en Wikidata
+3556;Place To Plug;;ninguna;N;Sin entidad en Wikidata
+3557;GALP Electric;Q135275372;alta;S;Galp Electric, operador de recarga de Galp
+3558;Nissan (ES) Dealer Network;Q20165;media;N;Red de concesionarios; no es la misma entidad que el fabricante
+3571;TotalEnergies (ES);Q94820486;alta;S;TotalEnergies España
+3583;Eranovum (ES);Q134607197;alta;S;Operador español de recarga
+3584;Moeve (ES);Q608819;alta;S;Moeve (antes Cepsa)
+3586;POWY;;ninguna;N;Sin entidad en Wikidata
+3588;Atlante;;ninguna;N;Sin entidad en Wikidata (solo homónimos)
+3589;Yawatt (Es);;ninguna;N;Sin entidad en Wikidata
+3632;PowerGo;Q131936958 Q132155953;media;N;Ambiguo: hay dos empresas PowerGo (Países Bajos y Dinamarca)
+3732;GSS Power (ES);;ninguna;N;Sin entidad en Wikidata
+3750;Plenergy (ES);Q127497985;alta;S;Plenergy, compañía española de carburantes
+3786;Umbrella eMobility (ES);;ninguna;N;Sin entidad en Wikidata
+3798;REMO Mobility (ES);;ninguna;N;Sin entidad en Wikidata
+3809;Qwello;Q130302686;alta;S;Operador europeo de recarga
+3816;ChargeGuru;;ninguna;N;Sin entidad en Wikidata
+3889;emovili Fast (ES);;ninguna;N;Sin entidad en Wikidata
+3955;Pavapark (ES);;ninguna;N;Sin entidad en Wikidata
+3956;AENA EV (ES);Q19826726;media;N;Servicio de recarga de Aena; enlazar solo si el grupo lo acepta
+3960;Carrefour (ES);Q217599;media;N;Carrefour (grupo); no hay entidad de Carrefour España
+3975;Interparking (ES);Q1895863;media;N;Interparking (grupo belga); no hay entidad de la filial española
+4028;Telpark (ES);Q124151364;media;N;Entidad mal tipada en Wikidata ("aparcamiento"); revisar

@@ -1,0 +1,1320 @@
+{
+ "@context": {
+  "schema": "https://schema.org/",
+  "wd": "http://www.wikidata.org/entity/"
+ },
+ "@graph": [
+  {
+   "@id": "http://apd.ua.es/recarga/operador/38",
+   "@type": "schema:Organization",
+   "schema:identifier": "38",
+   "schema:sameAs": {
+    "@id": "wd:Q151954"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03104",
+   "@type": "schema:City",
+   "schema:identifier": "03104",
+   "schema:sameAs": {
+    "@id": "wd:Q1751353"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03136",
+   "@type": "schema:City",
+   "schema:identifier": "03136",
+   "schema:sameAs": {
+    "@id": "wd:Q1768862"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03903",
+   "@type": "schema:City",
+   "schema:identifier": "03903",
+   "schema:sameAs": {
+    "@id": "wd:Q1983327"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03075",
+   "@type": "schema:City",
+   "schema:identifier": "03075",
+   "schema:sameAs": {
+    "@id": "wd:Q984526"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03003",
+   "@type": "schema:City",
+   "schema:identifier": "03003",
+   "schema:sameAs": {
+    "@id": "wd:Q1753479"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03111",
+   "@type": "schema:City",
+   "schema:identifier": "03111",
+   "schema:sameAs": {
+    "@id": "wd:Q1768833"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03027",
+   "@type": "schema:City",
+   "schema:identifier": "03027",
+   "schema:sameAs": {
+    "@id": "wd:Q1770182"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3489",
+   "@type": "schema:Organization",
+   "schema:identifier": "3489",
+   "schema:sameAs": {
+    "@id": "wd:Q128592938"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03015",
+   "@type": "schema:City",
+   "schema:identifier": "03015",
+   "schema:sameAs": {
+    "@id": "wd:Q620600"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03005",
+   "@type": "schema:City",
+   "schema:identifier": "03005",
+   "schema:sameAs": {
+    "@id": "wd:Q618585"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03117",
+   "@type": "schema:City",
+   "schema:identifier": "03117",
+   "schema:sameAs": {
+    "@id": "wd:Q1983216"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03022",
+   "@type": "schema:City",
+   "schema:identifier": "03022",
+   "schema:sameAs": {
+    "@id": "wd:Q1770136"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03097",
+   "@type": "schema:City",
+   "schema:identifier": "03097",
+   "schema:sameAs": {
+    "@id": "wd:Q983550"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03081",
+   "@type": "schema:City",
+   "schema:identifier": "03081",
+   "schema:sameAs": {
+    "@id": "wd:Q1752098"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03051",
+   "@type": "schema:City",
+   "schema:identifier": "03051",
+   "schema:sameAs": {
+    "@id": "wd:Q1553410"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03128",
+   "@type": "schema:City",
+   "schema:identifier": "03128",
+   "schema:sameAs": {
+    "@id": "wd:Q521633"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03106",
+   "@type": "schema:City",
+   "schema:identifier": "03106",
+   "schema:sameAs": {
+    "@id": "wd:Q1983306"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3275",
+   "@type": "schema:Organization",
+   "schema:identifier": "3275",
+   "schema:sameAs": {
+    "@id": "wd:Q6686"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03078",
+   "@type": "schema:City",
+   "schema:identifier": "03078",
+   "schema:sameAs": {
+    "@id": "wd:Q1985343"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03049",
+   "@type": "schema:City",
+   "schema:identifier": "03049",
+   "schema:sameAs": {
+    "@id": "wd:Q1750915"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03052",
+   "@type": "schema:City",
+   "schema:identifier": "03052",
+   "schema:sameAs": {
+    "@id": "wd:Q1553440"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03066",
+   "@type": "schema:City",
+   "schema:identifier": "03066",
+   "schema:sameAs": {
+    "@id": "wd:Q608985"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03096",
+   "@type": "schema:City",
+   "schema:identifier": "03096",
+   "schema:sameAs": {
+    "@id": "wd:Q587785"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03036",
+   "@type": "schema:City",
+   "schema:identifier": "03036",
+   "schema:sameAs": {
+    "@id": "wd:Q1771932"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03093",
+   "@type": "schema:City",
+   "schema:identifier": "03093",
+   "schema:sameAs": {
+    "@id": "wd:Q983473"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03122",
+   "@type": "schema:City",
+   "schema:identifier": "03122",
+   "schema:sameAs": {
+    "@id": "wd:Q491667"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03085",
+   "@type": "schema:City",
+   "schema:identifier": "03085",
+   "schema:sameAs": {
+    "@id": "wd:Q533769"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03109",
+   "@type": "schema:City",
+   "schema:identifier": "03109",
+   "schema:sameAs": {
+    "@id": "wd:Q1751454"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03037",
+   "@type": "schema:City",
+   "schema:identifier": "03037",
+   "schema:sameAs": {
+    "@id": "wd:Q1752443"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03132",
+   "@type": "schema:City",
+   "schema:identifier": "03132",
+   "schema:sameAs": {
+    "@id": "wd:Q1641908"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/91",
+   "@type": "schema:Organization",
+   "schema:identifier": "91",
+   "schema:sameAs": {
+    "@id": "wd:Q131896188"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03004",
+   "@type": "schema:City",
+   "schema:identifier": "03004",
+   "schema:sameAs": {
+    "@id": "wd:Q618657"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03074",
+   "@type": "schema:City",
+   "schema:identifier": "03074",
+   "schema:sameAs": {
+    "@id": "wd:Q1769353"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03124",
+   "@type": "schema:City",
+   "schema:identifier": "03124",
+   "schema:sameAs": {
+    "@id": "wd:Q985137"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03017",
+   "@type": "schema:City",
+   "schema:identifier": "03017",
+   "schema:sameAs": {
+    "@id": "wd:Q621092"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03102",
+   "@type": "schema:City",
+   "schema:identifier": "03102",
+   "schema:sameAs": {
+    "@id": "wd:Q102835"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03068",
+   "@type": "schema:City",
+   "schema:identifier": "03068",
+   "schema:sameAs": {
+    "@id": "wd:Q1751994"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03127",
+   "@type": "schema:City",
+   "schema:identifier": "03127",
+   "schema:sameAs": {
+    "@id": "wd:Q1766232"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03139",
+   "@type": "schema:City",
+   "schema:identifier": "03139",
+   "schema:sameAs": {
+    "@id": "wd:Q935589"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03134",
+   "@type": "schema:City",
+   "schema:identifier": "03134",
+   "schema:sameAs": {
+    "@id": "wd:Q1770167"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03016",
+   "@type": "schema:City",
+   "schema:identifier": "03016",
+   "schema:sameAs": {
+    "@id": "wd:Q1770937"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03120",
+   "@type": "schema:City",
+   "schema:identifier": "03120",
+   "schema:sameAs": {
+    "@id": "wd:Q984531"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03077",
+   "@type": "schema:City",
+   "schema:identifier": "03077",
+   "schema:sameAs": {
+    "@id": "wd:Q1768905"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/207",
+   "@type": "schema:Organization",
+   "schema:identifier": "207",
+   "schema:sameAs": {
+    "@id": "wd:Q1275336"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03013",
+   "@type": "schema:City",
+   "schema:identifier": "03013",
+   "schema:sameAs": {
+    "@id": "wd:Q620867"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03902",
+   "@type": "schema:City",
+   "schema:identifier": "03902",
+   "schema:sameAs": {
+    "@id": "wd:Q956513"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03094",
+   "@type": "schema:City",
+   "schema:identifier": "03094",
+   "schema:sameAs": {
+    "@id": "wd:Q984403"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03045",
+   "@type": "schema:City",
+   "schema:identifier": "03045",
+   "schema:sameAs": {
+    "@id": "wd:Q891663"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03039",
+   "@type": "schema:City",
+   "schema:identifier": "03039",
+   "schema:sameAs": {
+    "@id": "wd:Q1770191"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03131",
+   "@type": "schema:City",
+   "schema:identifier": "03131",
+   "schema:sameAs": {
+    "@id": "wd:Q578908"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03001",
+   "@type": "schema:City",
+   "schema:identifier": "03001",
+   "schema:sameAs": {
+    "@id": "wd:Q618588"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3557",
+   "@type": "schema:Organization",
+   "schema:identifier": "3557",
+   "schema:sameAs": {
+    "@id": "wd:Q135275372"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03055",
+   "@type": "schema:City",
+   "schema:identifier": "03055",
+   "schema:sameAs": {
+    "@id": "wd:Q1752447"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3571",
+   "@type": "schema:Organization",
+   "schema:identifier": "3571",
+   "schema:sameAs": {
+    "@id": "wd:Q94820486"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03084",
+   "@type": "schema:City",
+   "schema:identifier": "03084",
+   "schema:sameAs": {
+    "@id": "wd:Q1770128"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03009",
+   "@type": "schema:City",
+   "schema:identifier": "03009",
+   "schema:sameAs": {
+    "@id": "wd:Q494777"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03030",
+   "@type": "schema:City",
+   "schema:identifier": "03030",
+   "schema:sameAs": {
+    "@id": "wd:Q1753061"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03098",
+   "@type": "schema:City",
+   "schema:identifier": "03098",
+   "schema:sameAs": {
+    "@id": "wd:Q1768824"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03064",
+   "@type": "schema:City",
+   "schema:identifier": "03064",
+   "schema:sameAs": {
+    "@id": "wd:Q782158"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3583",
+   "@type": "schema:Organization",
+   "schema:identifier": "3583",
+   "schema:sameAs": {
+    "@id": "wd:Q134607197"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/103",
+   "@type": "schema:Organization",
+   "schema:identifier": "103",
+   "schema:sameAs": {
+    "@id": "wd:Q75560554"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03043",
+   "@type": "schema:City",
+   "schema:identifier": "03043",
+   "schema:sameAs": {
+    "@id": "wd:Q1763764"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3377",
+   "@type": "schema:Organization",
+   "schema:identifier": "3377",
+   "schema:sameAs": {
+    "@id": "wd:Q126922055"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03034",
+   "@type": "schema:City",
+   "schema:identifier": "03034",
+   "schema:sameAs": {
+    "@id": "wd:Q1650580"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3276",
+   "@type": "schema:Organization",
+   "schema:identifier": "3276",
+   "schema:sameAs": {
+    "@id": "wd:Q1341222"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3499",
+   "@type": "schema:Organization",
+   "schema:identifier": "3499",
+   "schema:sameAs": {
+    "@id": "wd:Q377705"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03119",
+   "@type": "schema:City",
+   "schema:identifier": "03119",
+   "schema:sameAs": {
+    "@id": "wd:Q740204"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03014",
+   "@type": "schema:City",
+   "schema:identifier": "03014",
+   "schema:sameAs": {
+    "@id": "wd:Q11959"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03010",
+   "@type": "schema:City",
+   "schema:identifier": "03010",
+   "schema:sameAs": {
+    "@id": "wd:Q619122"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03011",
+   "@type": "schema:City",
+   "schema:identifier": "03011",
+   "schema:sameAs": {
+    "@id": "wd:Q619126"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03113",
+   "@type": "schema:City",
+   "schema:identifier": "03113",
+   "schema:sameAs": {
+    "@id": "wd:Q606240"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03020",
+   "@type": "schema:City",
+   "schema:identifier": "03020",
+   "schema:sameAs": {
+    "@id": "wd:Q1770144"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03002",
+   "@type": "schema:City",
+   "schema:identifier": "03002",
+   "schema:sameAs": {
+    "@id": "wd:Q1228383"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03050",
+   "@type": "schema:City",
+   "schema:identifier": "03050",
+   "schema:sameAs": {
+    "@id": "wd:Q842224"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03112",
+   "@type": "schema:City",
+   "schema:identifier": "03112",
+   "schema:sameAs": {
+    "@id": "wd:Q1751262"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03138",
+   "@type": "schema:City",
+   "schema:identifier": "03138",
+   "schema:sameAs": {
+    "@id": "wd:Q1751998"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03059",
+   "@type": "schema:City",
+   "schema:identifier": "03059",
+   "schema:sameAs": {
+    "@id": "wd:Q1616611"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03105",
+   "@type": "schema:City",
+   "schema:identifier": "03105",
+   "schema:sameAs": {
+    "@id": "wd:Q1751965"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03092",
+   "@type": "schema:City",
+   "schema:identifier": "03092",
+   "schema:sameAs": {
+    "@id": "wd:Q1768714"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03062",
+   "@type": "schema:City",
+   "schema:identifier": "03062",
+   "schema:sameAs": {
+    "@id": "wd:Q1768811"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03095",
+   "@type": "schema:City",
+   "schema:identifier": "03095",
+   "schema:sameAs": {
+    "@id": "wd:Q290824"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03072",
+   "@type": "schema:City",
+   "schema:identifier": "03072",
+   "schema:sameAs": {
+    "@id": "wd:Q1768853"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03019",
+   "@type": "schema:City",
+   "schema:identifier": "03019",
+   "schema:sameAs": {
+    "@id": "wd:Q1770153"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03118",
+   "@type": "schema:City",
+   "schema:identifier": "03118",
+   "schema:sameAs": {
+    "@id": "wd:Q2074405"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03038",
+   "@type": "schema:City",
+   "schema:identifier": "03038",
+   "schema:sameAs": {
+    "@id": "wd:Q1770942"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03065",
+   "@type": "schema:City",
+   "schema:identifier": "03065",
+   "schema:sameAs": {
+    "@id": "wd:Q10509"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03008",
+   "@type": "schema:City",
+   "schema:identifier": "03008",
+   "schema:sameAs": {
+    "@id": "wd:Q619123"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03058",
+   "@type": "schema:City",
+   "schema:identifier": "03058",
+   "schema:sameAs": {
+    "@id": "wd:Q1640230"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03100",
+   "@type": "schema:City",
+   "schema:identifier": "03100",
+   "schema:sameAs": {
+    "@id": "wd:Q984818"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03101",
+   "@type": "schema:City",
+   "schema:identifier": "03101",
+   "schema:sameAs": {
+    "@id": "wd:Q1750923"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03073",
+   "@type": "schema:City",
+   "schema:identifier": "03073",
+   "schema:sameAs": {
+    "@id": "wd:Q1769746"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03031",
+   "@type": "schema:City",
+   "schema:identifier": "03031",
+   "schema:sameAs": {
+    "@id": "wd:Q487981"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03070",
+   "@type": "schema:City",
+   "schema:identifier": "03070",
+   "schema:sameAs": {
+    "@id": "wd:Q1768790"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03904",
+   "@type": "schema:City",
+   "schema:identifier": "03904",
+   "schema:sameAs": {
+    "@id": "wd:Q2265463"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3550",
+   "@type": "schema:Organization",
+   "schema:identifier": "3550",
+   "schema:sameAs": {
+    "@id": "wd:Q123574541"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03056",
+   "@type": "schema:City",
+   "schema:identifier": "03056",
+   "schema:sameAs": {
+    "@id": "wd:Q1231003"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03129",
+   "@type": "schema:City",
+   "schema:identifier": "03129",
+   "schema:sameAs": {
+    "@id": "wd:Q1751457"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03123",
+   "@type": "schema:City",
+   "schema:identifier": "03123",
+   "schema:sameAs": {
+    "@id": "wd:Q1553513"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3750",
+   "@type": "schema:Organization",
+   "schema:identifier": "3750",
+   "schema:sameAs": {
+    "@id": "wd:Q127497985"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03061",
+   "@type": "schema:City",
+   "schema:identifier": "03061",
+   "schema:sameAs": {
+    "@id": "wd:Q1752092"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3584",
+   "@type": "schema:Organization",
+   "schema:identifier": "3584",
+   "schema:sameAs": {
+    "@id": "wd:Q608819"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03091",
+   "@type": "schema:City",
+   "schema:identifier": "03091",
+   "schema:sameAs": {
+    "@id": "wd:Q1985301"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03107",
+   "@type": "schema:City",
+   "schema:identifier": "03107",
+   "schema:sameAs": {
+    "@id": "wd:Q1768847"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03021",
+   "@type": "schema:City",
+   "schema:identifier": "03021",
+   "schema:sameAs": {
+    "@id": "wd:Q621626"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03018",
+   "@type": "schema:City",
+   "schema:identifier": "03018",
+   "schema:sameAs": {
+    "@id": "wd:Q436491"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03041",
+   "@type": "schema:City",
+   "schema:identifier": "03041",
+   "schema:sameAs": {
+    "@id": "wd:Q1649406"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3371",
+   "@type": "schema:Organization",
+   "schema:identifier": "3371",
+   "schema:sameAs": {
+    "@id": "wd:Q127503074"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03033",
+   "@type": "schema:City",
+   "schema:identifier": "03033",
+   "schema:sameAs": {
+    "@id": "wd:Q370955"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03012",
+   "@type": "schema:City",
+   "schema:identifier": "03012",
+   "schema:sameAs": {
+    "@id": "wd:Q954749"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3534",
+   "@type": "schema:Organization",
+   "schema:identifier": "3534",
+   "schema:sameAs": {
+    "@id": "wd:Q478214"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03007",
+   "@type": "schema:City",
+   "schema:identifier": "03007",
+   "schema:sameAs": {
+    "@id": "wd:Q619130"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03115",
+   "@type": "schema:City",
+   "schema:identifier": "03115",
+   "schema:sameAs": {
+    "@id": "wd:Q1995214"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3464",
+   "@type": "schema:Organization",
+   "schema:identifier": "3464",
+   "schema:sameAs": {
+    "@id": "wd:Q41171672"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03032",
+   "@type": "schema:City",
+   "schema:identifier": "03032",
+   "schema:sameAs": {
+    "@id": "wd:Q930303"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03029",
+   "@type": "schema:City",
+   "schema:identifier": "03029",
+   "schema:sameAs": {
+    "@id": "wd:Q1763714"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03044",
+   "@type": "schema:City",
+   "schema:identifier": "03044",
+   "schema:sameAs": {
+    "@id": "wd:Q1763754"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03023",
+   "@type": "schema:City",
+   "schema:identifier": "03023",
+   "schema:sameAs": {
+    "@id": "wd:Q621622"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03099",
+   "@type": "schema:City",
+   "schema:identifier": "03099",
+   "schema:sameAs": {
+    "@id": "wd:Q487786"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03035",
+   "@type": "schema:City",
+   "schema:identifier": "03035",
+   "schema:sameAs": {
+    "@id": "wd:Q1770091"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3324",
+   "@type": "schema:Organization",
+   "schema:identifier": "3324",
+   "schema:sameAs": {
+    "@id": "wd:Q126870872"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03103",
+   "@type": "schema:City",
+   "schema:identifier": "03103",
+   "schema:sameAs": {
+    "@id": "wd:Q1995277"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03057",
+   "@type": "schema:City",
+   "schema:identifier": "03057",
+   "schema:sameAs": {
+    "@id": "wd:Q1768778"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03083",
+   "@type": "schema:City",
+   "schema:identifier": "03083",
+   "schema:sameAs": {
+    "@id": "wd:Q747527"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03125",
+   "@type": "schema:City",
+   "schema:identifier": "03125",
+   "schema:sameAs": {
+    "@id": "wd:Q1983238"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03040",
+   "@type": "schema:City",
+   "schema:identifier": "03040",
+   "schema:sameAs": {
+    "@id": "wd:Q1637136"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03048",
+   "@type": "schema:City",
+   "schema:identifier": "03048",
+   "schema:sameAs": {
+    "@id": "wd:Q1770160"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03133",
+   "@type": "schema:City",
+   "schema:identifier": "03133",
+   "schema:sameAs": {
+    "@id": "wd:Q221749"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03067",
+   "@type": "schema:City",
+   "schema:identifier": "03067",
+   "schema:sameAs": {
+    "@id": "wd:Q426123"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03089",
+   "@type": "schema:City",
+   "schema:identifier": "03089",
+   "schema:sameAs": {
+    "@id": "wd:Q1645615"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03082",
+   "@type": "schema:City",
+   "schema:identifier": "03082",
+   "schema:sameAs": {
+    "@id": "wd:Q851020"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03053",
+   "@type": "schema:City",
+   "schema:identifier": "03053",
+   "schema:sameAs": {
+    "@id": "wd:Q1646122"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03046",
+   "@type": "schema:City",
+   "schema:identifier": "03046",
+   "schema:sameAs": {
+    "@id": "wd:Q1749271"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03076",
+   "@type": "schema:City",
+   "schema:identifier": "03076",
+   "schema:sameAs": {
+    "@id": "wd:Q927965"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03060",
+   "@type": "schema:City",
+   "schema:identifier": "03060",
+   "schema:sameAs": {
+    "@id": "wd:Q1768829"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3279",
+   "@type": "schema:Organization",
+   "schema:identifier": "3279",
+   "schema:sameAs": {
+    "@id": "wd:Q113464312"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03110",
+   "@type": "schema:City",
+   "schema:identifier": "03110",
+   "schema:sameAs": {
+    "@id": "wd:Q1983198"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03080",
+   "@type": "schema:City",
+   "schema:identifier": "03080",
+   "schema:sameAs": {
+    "@id": "wd:Q1768912"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03135",
+   "@type": "schema:City",
+   "schema:identifier": "03135",
+   "schema:sameAs": {
+    "@id": "wd:Q1983371"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03130",
+   "@type": "schema:City",
+   "schema:identifier": "03130",
+   "schema:sameAs": {
+    "@id": "wd:Q1750925"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03028",
+   "@type": "schema:City",
+   "schema:identifier": "03028",
+   "schema:sameAs": {
+    "@id": "wd:Q621839"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03047",
+   "@type": "schema:City",
+   "schema:identifier": "03047",
+   "schema:sameAs": {
+    "@id": "wd:Q671272"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03140",
+   "@type": "schema:City",
+   "schema:identifier": "03140",
+   "schema:sameAs": {
+    "@id": "wd:Q502249"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03114",
+   "@type": "schema:City",
+   "schema:identifier": "03114",
+   "schema:sameAs": {
+    "@id": "wd:Q1752019"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03086",
+   "@type": "schema:City",
+   "schema:identifier": "03086",
+   "schema:sameAs": {
+    "@id": "wd:Q1770111"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03042",
+   "@type": "schema:City",
+   "schema:identifier": "03042",
+   "schema:sameAs": {
+    "@id": "wd:Q817349"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/23",
+   "@type": "schema:Organization",
+   "schema:identifier": "23",
+   "schema:sameAs": {
+    "@id": "wd:Q478214"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03901",
+   "@type": "schema:City",
+   "schema:identifier": "03901",
+   "schema:sameAs": {
+    "@id": "wd:Q987444"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03063",
+   "@type": "schema:City",
+   "schema:identifier": "03063",
+   "schema:sameAs": {
+    "@id": "wd:Q646725"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03090",
+   "@type": "schema:City",
+   "schema:identifier": "03090",
+   "schema:sameAs": {
+    "@id": "wd:Q1631458"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03025",
+   "@type": "schema:City",
+   "schema:identifier": "03025",
+   "schema:sameAs": {
+    "@id": "wd:Q1751451"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03054",
+   "@type": "schema:City",
+   "schema:identifier": "03054",
+   "schema:sameAs": {
+    "@id": "wd:Q1753070"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03121",
+   "@type": "schema:City",
+   "schema:identifier": "03121",
+   "schema:sameAs": {
+    "@id": "wd:Q257707"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03116",
+   "@type": "schema:City",
+   "schema:identifier": "03116",
+   "schema:sameAs": {
+    "@id": "wd:Q1993759"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03026",
+   "@type": "schema:City",
+   "schema:identifier": "03026",
+   "schema:sameAs": {
+    "@id": "wd:Q1649859"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03137",
+   "@type": "schema:City",
+   "schema:identifier": "03137",
+   "schema:sameAs": {
+    "@id": "wd:Q1983231"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03024",
+   "@type": "schema:City",
+   "schema:identifier": "03024",
+   "schema:sameAs": {
+    "@id": "wd:Q1752438"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03006",
+   "@type": "schema:City",
+   "schema:identifier": "03006",
+   "schema:sameAs": {
+    "@id": "wd:Q619496"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03069",
+   "@type": "schema:City",
+   "schema:identifier": "03069",
+   "schema:sameAs": {
+    "@id": "wd:Q1646107"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03071",
+   "@type": "schema:City",
+   "schema:identifier": "03071",
+   "schema:sameAs": {
+    "@id": "wd:Q376236"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03079",
+   "@type": "schema:City",
+   "schema:identifier": "03079",
+   "schema:sameAs": {
+    "@id": "wd:Q530567"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3809",
+   "@type": "schema:Organization",
+   "schema:identifier": "3809",
+   "schema:sameAs": {
+    "@id": "wd:Q130302686"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/operador/3299",
+   "@type": "schema:Organization",
+   "schema:identifier": "3299",
+   "schema:sameAs": {
+    "@id": "wd:Q42717773"
+   }
+  },
+  {
+   "@id": "http://apd.ua.es/recarga/municipio/03088",
+   "@type": "schema:City",
+   "schema:identifier": "03088",
+   "schema:sameAs": {
+    "@id": "wd:Q1769358"
+   }
+  }
+ ]
+}

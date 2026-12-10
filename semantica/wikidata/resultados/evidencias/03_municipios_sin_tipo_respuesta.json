@@ -1,0 +1,43 @@
+{
+ "head": {
+  "vars": [
+   "municipio",
+   "ine",
+   "etiqueta"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1763764"
+    },
+    "etiqueta": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Biar"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03043"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10509"
+    },
+    "etiqueta": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Elx"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03065"
+    }
+   }
+  ]
+ }
+}

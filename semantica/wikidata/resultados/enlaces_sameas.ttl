@@ -1,0 +1,661 @@
+@prefix mun: <http://apd.ua.es/recarga/municipio/> .
+@prefix op: <http://apd.ua.es/recarga/operador/> .
+@prefix schema: <https://schema.org/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+mun:03001 a schema:City ;
+    schema:identifier "03001" ;
+    schema:sameAs wd:Q618588 .
+
+mun:03002 a schema:City ;
+    schema:identifier "03002" ;
+    schema:sameAs wd:Q1228383 .
+
+mun:03003 a schema:City ;
+    schema:identifier "03003" ;
+    schema:sameAs wd:Q1753479 .
+
+mun:03004 a schema:City ;
+    schema:identifier "03004" ;
+    schema:sameAs wd:Q618657 .
+
+mun:03005 a schema:City ;
+    schema:identifier "03005" ;
+    schema:sameAs wd:Q618585 .
+
+mun:03006 a schema:City ;
+    schema:identifier "03006" ;
+    schema:sameAs wd:Q619496 .
+
+mun:03007 a schema:City ;
+    schema:identifier "03007" ;
+    schema:sameAs wd:Q619130 .
+
+mun:03008 a schema:City ;
+    schema:identifier "03008" ;
+    schema:sameAs wd:Q619123 .
+
+mun:03009 a schema:City ;
+    schema:identifier "03009" ;
+    schema:sameAs wd:Q494777 .
+
+mun:03010 a schema:City ;
+    schema:identifier "03010" ;
+    schema:sameAs wd:Q619122 .
+
+mun:03011 a schema:City ;
+    schema:identifier "03011" ;
+    schema:sameAs wd:Q619126 .
+
+mun:03012 a schema:City ;
+    schema:identifier "03012" ;
+    schema:sameAs wd:Q954749 .
+
+mun:03013 a schema:City ;
+    schema:identifier "03013" ;
+    schema:sameAs wd:Q620867 .
+
+mun:03014 a schema:City ;
+    schema:identifier "03014" ;
+    schema:sameAs wd:Q11959 .
+
+mun:03015 a schema:City ;
+    schema:identifier "03015" ;
+    schema:sameAs wd:Q620600 .
+
+mun:03016 a schema:City ;
+    schema:identifier "03016" ;
+    schema:sameAs wd:Q1770937 .
+
+mun:03017 a schema:City ;
+    schema:identifier "03017" ;
+    schema:sameAs wd:Q621092 .
+
+mun:03018 a schema:City ;
+    schema:identifier "03018" ;
+    schema:sameAs wd:Q436491 .
+
+mun:03019 a schema:City ;
+    schema:identifier "03019" ;
+    schema:sameAs wd:Q1770153 .
+
+mun:03020 a schema:City ;
+    schema:identifier "03020" ;
+    schema:sameAs wd:Q1770144 .
+
+mun:03021 a schema:City ;
+    schema:identifier "03021" ;
+    schema:sameAs wd:Q621626 .
+
+mun:03022 a schema:City ;
+    schema:identifier "03022" ;
+    schema:sameAs wd:Q1770136 .
+
+mun:03023 a schema:City ;
+    schema:identifier "03023" ;
+    schema:sameAs wd:Q621622 .
+
+mun:03024 a schema:City ;
+    schema:identifier "03024" ;
+    schema:sameAs wd:Q1752438 .
+
+mun:03025 a schema:City ;
+    schema:identifier "03025" ;
+    schema:sameAs wd:Q1751451 .
+
+mun:03026 a schema:City ;
+    schema:identifier "03026" ;
+    schema:sameAs wd:Q1649859 .
+
+mun:03027 a schema:City ;
+    schema:identifier "03027" ;
+    schema:sameAs wd:Q1770182 .
+
+mun:03028 a schema:City ;
+    schema:identifier "03028" ;
+    schema:sameAs wd:Q621839 .
+
+mun:03029 a schema:City ;
+    schema:identifier "03029" ;
+    schema:sameAs wd:Q1763714 .
+
+mun:03030 a schema:City ;
+    schema:identifier "03030" ;
+    schema:sameAs wd:Q1753061 .
+
+mun:03031 a schema:City ;
+    schema:identifier "03031" ;
+    schema:sameAs wd:Q487981 .
+
+mun:03032 a schema:City ;
+    schema:identifier "03032" ;
+    schema:sameAs wd:Q930303 .
+
+mun:03033 a schema:City ;
+    schema:identifier "03033" ;
+    schema:sameAs wd:Q370955 .
+
+mun:03034 a schema:City ;
+    schema:identifier "03034" ;
+    schema:sameAs wd:Q1650580 .
+
+mun:03035 a schema:City ;
+    schema:identifier "03035" ;
+    schema:sameAs wd:Q1770091 .
+
+mun:03036 a schema:City ;
+    schema:identifier "03036" ;
+    schema:sameAs wd:Q1771932 .
+
+mun:03037 a schema:City ;
+    schema:identifier "03037" ;
+    schema:sameAs wd:Q1752443 .
+
+mun:03038 a schema:City ;
+    schema:identifier "03038" ;
+    schema:sameAs wd:Q1770942 .
+
+mun:03039 a schema:City ;
+    schema:identifier "03039" ;
+    schema:sameAs wd:Q1770191 .
+
+mun:03040 a schema:City ;
+    schema:identifier "03040" ;
+    schema:sameAs wd:Q1637136 .
+
+mun:03041 a schema:City ;
+    schema:identifier "03041" ;
+    schema:sameAs wd:Q1649406 .
+
+mun:03042 a schema:City ;
+    schema:identifier "03042" ;
+    schema:sameAs wd:Q817349 .
+
+mun:03043 a schema:City ;
+    schema:identifier "03043" ;
+    schema:sameAs wd:Q1763764 .
+
+mun:03044 a schema:City ;
+    schema:identifier "03044" ;
+    schema:sameAs wd:Q1763754 .
+
+mun:03045 a schema:City ;
+    schema:identifier "03045" ;
+    schema:sameAs wd:Q891663 .
+
+mun:03046 a schema:City ;
+    schema:identifier "03046" ;
+    schema:sameAs wd:Q1749271 .
+
+mun:03047 a schema:City ;
+    schema:identifier "03047" ;
+    schema:sameAs wd:Q671272 .
+
+mun:03048 a schema:City ;
+    schema:identifier "03048" ;
+    schema:sameAs wd:Q1770160 .
+
+mun:03049 a schema:City ;
+    schema:identifier "03049" ;
+    schema:sameAs wd:Q1750915 .
+
+mun:03050 a schema:City ;
+    schema:identifier "03050" ;
+    schema:sameAs wd:Q842224 .
+
+mun:03051 a schema:City ;
+    schema:identifier "03051" ;
+    schema:sameAs wd:Q1553410 .
+
+mun:03052 a schema:City ;
+    schema:identifier "03052" ;
+    schema:sameAs wd:Q1553440 .
+
+mun:03053 a schema:City ;
+    schema:identifier "03053" ;
+    schema:sameAs wd:Q1646122 .
+
+mun:03054 a schema:City ;
+    schema:identifier "03054" ;
+    schema:sameAs wd:Q1753070 .
+
+mun:03055 a schema:City ;
+    schema:identifier "03055" ;
+    schema:sameAs wd:Q1752447 .
+
+mun:03056 a schema:City ;
+    schema:identifier "03056" ;
+    schema:sameAs wd:Q1231003 .
+
+mun:03057 a schema:City ;
+    schema:identifier "03057" ;
+    schema:sameAs wd:Q1768778 .
+
+mun:03058 a schema:City ;
+    schema:identifier "03058" ;
+    schema:sameAs wd:Q1640230 .
+
+mun:03059 a schema:City ;
+    schema:identifier "03059" ;
+    schema:sameAs wd:Q1616611 .
+
+mun:03060 a schema:City ;
+    schema:identifier "03060" ;
+    schema:sameAs wd:Q1768829 .
+
+mun:03061 a schema:City ;
+    schema:identifier "03061" ;
+    schema:sameAs wd:Q1752092 .
+
+mun:03062 a schema:City ;
+    schema:identifier "03062" ;
+    schema:sameAs wd:Q1768811 .
+
+mun:03063 a schema:City ;
+    schema:identifier "03063" ;
+    schema:sameAs wd:Q646725 .
+
+mun:03064 a schema:City ;
+    schema:identifier "03064" ;
+    schema:sameAs wd:Q782158 .
+
+mun:03065 a schema:City ;
+    schema:identifier "03065" ;
+    schema:sameAs wd:Q10509 .
+
+mun:03066 a schema:City ;
+    schema:identifier "03066" ;
+    schema:sameAs wd:Q608985 .
+
+mun:03067 a schema:City ;
+    schema:identifier "03067" ;
+    schema:sameAs wd:Q426123 .
+
+mun:03068 a schema:City ;
+    schema:identifier "03068" ;
+    schema:sameAs wd:Q1751994 .
+
+mun:03069 a schema:City ;
+    schema:identifier "03069" ;
+    schema:sameAs wd:Q1646107 .
+
+mun:03070 a schema:City ;
+    schema:identifier "03070" ;
+    schema:sameAs wd:Q1768790 .
+
+mun:03071 a schema:City ;
+    schema:identifier "03071" ;
+    schema:sameAs wd:Q376236 .
+
+mun:03072 a schema:City ;
+    schema:identifier "03072" ;
+    schema:sameAs wd:Q1768853 .
+
+mun:03073 a schema:City ;
+    schema:identifier "03073" ;
+    schema:sameAs wd:Q1769746 .
+
+mun:03074 a schema:City ;
+    schema:identifier "03074" ;
+    schema:sameAs wd:Q1769353 .
+
+mun:03075 a schema:City ;
+    schema:identifier "03075" ;
+    schema:sameAs wd:Q984526 .
+
+mun:03076 a schema:City ;
+    schema:identifier "03076" ;
+    schema:sameAs wd:Q927965 .
+
+mun:03077 a schema:City ;
+    schema:identifier "03077" ;
+    schema:sameAs wd:Q1768905 .
+
+mun:03078 a schema:City ;
+    schema:identifier "03078" ;
+    schema:sameAs wd:Q1985343 .
+
+mun:03079 a schema:City ;
+    schema:identifier "03079" ;
+    schema:sameAs wd:Q530567 .
+
+mun:03080 a schema:City ;
+    schema:identifier "03080" ;
+    schema:sameAs wd:Q1768912 .
+
+mun:03081 a schema:City ;
+    schema:identifier "03081" ;
+    schema:sameAs wd:Q1752098 .
+
+mun:03082 a schema:City ;
+    schema:identifier "03082" ;
+    schema:sameAs wd:Q851020 .
+
+mun:03083 a schema:City ;
+    schema:identifier "03083" ;
+    schema:sameAs wd:Q747527 .
+
+mun:03084 a schema:City ;
+    schema:identifier "03084" ;
+    schema:sameAs wd:Q1770128 .
+
+mun:03085 a schema:City ;
+    schema:identifier "03085" ;
+    schema:sameAs wd:Q533769 .
+
+mun:03086 a schema:City ;
+    schema:identifier "03086" ;
+    schema:sameAs wd:Q1770111 .
+
+mun:03088 a schema:City ;
+    schema:identifier "03088" ;
+    schema:sameAs wd:Q1769358 .
+
+mun:03089 a schema:City ;
+    schema:identifier "03089" ;
+    schema:sameAs wd:Q1645615 .
+
+mun:03090 a schema:City ;
+    schema:identifier "03090" ;
+    schema:sameAs wd:Q1631458 .
+
+mun:03091 a schema:City ;
+    schema:identifier "03091" ;
+    schema:sameAs wd:Q1985301 .
+
+mun:03092 a schema:City ;
+    schema:identifier "03092" ;
+    schema:sameAs wd:Q1768714 .
+
+mun:03093 a schema:City ;
+    schema:identifier "03093" ;
+    schema:sameAs wd:Q983473 .
+
+mun:03094 a schema:City ;
+    schema:identifier "03094" ;
+    schema:sameAs wd:Q984403 .
+
+mun:03095 a schema:City ;
+    schema:identifier "03095" ;
+    schema:sameAs wd:Q290824 .
+
+mun:03096 a schema:City ;
+    schema:identifier "03096" ;
+    schema:sameAs wd:Q587785 .
+
+mun:03097 a schema:City ;
+    schema:identifier "03097" ;
+    schema:sameAs wd:Q983550 .
+
+mun:03098 a schema:City ;
+    schema:identifier "03098" ;
+    schema:sameAs wd:Q1768824 .
+
+mun:03099 a schema:City ;
+    schema:identifier "03099" ;
+    schema:sameAs wd:Q487786 .
+
+mun:03100 a schema:City ;
+    schema:identifier "03100" ;
+    schema:sameAs wd:Q984818 .
+
+mun:03101 a schema:City ;
+    schema:identifier "03101" ;
+    schema:sameAs wd:Q1750923 .
+
+mun:03102 a schema:City ;
+    schema:identifier "03102" ;
+    schema:sameAs wd:Q102835 .
+
+mun:03103 a schema:City ;
+    schema:identifier "03103" ;
+    schema:sameAs wd:Q1995277 .
+
+mun:03104 a schema:City ;
+    schema:identifier "03104" ;
+    schema:sameAs wd:Q1751353 .
+
+mun:03105 a schema:City ;
+    schema:identifier "03105" ;
+    schema:sameAs wd:Q1751965 .
+
+mun:03106 a schema:City ;
+    schema:identifier "03106" ;
+    schema:sameAs wd:Q1983306 .
+
+mun:03107 a schema:City ;
+    schema:identifier "03107" ;
+    schema:sameAs wd:Q1768847 .
+
+mun:03109 a schema:City ;
+    schema:identifier "03109" ;
+    schema:sameAs wd:Q1751454 .
+
+mun:03110 a schema:City ;
+    schema:identifier "03110" ;
+    schema:sameAs wd:Q1983198 .
+
+mun:03111 a schema:City ;
+    schema:identifier "03111" ;
+    schema:sameAs wd:Q1768833 .
+
+mun:03112 a schema:City ;
+    schema:identifier "03112" ;
+    schema:sameAs wd:Q1751262 .
+
+mun:03113 a schema:City ;
+    schema:identifier "03113" ;
+    schema:sameAs wd:Q606240 .
+
+mun:03114 a schema:City ;
+    schema:identifier "03114" ;
+    schema:sameAs wd:Q1752019 .
+
+mun:03115 a schema:City ;
+    schema:identifier "03115" ;
+    schema:sameAs wd:Q1995214 .
+
+mun:03116 a schema:City ;
+    schema:identifier "03116" ;
+    schema:sameAs wd:Q1993759 .
+
+mun:03117 a schema:City ;
+    schema:identifier "03117" ;
+    schema:sameAs wd:Q1983216 .
+
+mun:03118 a schema:City ;
+    schema:identifier "03118" ;
+    schema:sameAs wd:Q2074405 .
+
+mun:03119 a schema:City ;
+    schema:identifier "03119" ;
+    schema:sameAs wd:Q740204 .
+
+mun:03120 a schema:City ;
+    schema:identifier "03120" ;
+    schema:sameAs wd:Q984531 .
+
+mun:03121 a schema:City ;
+    schema:identifier "03121" ;
+    schema:sameAs wd:Q257707 .
+
+mun:03122 a schema:City ;
+    schema:identifier "03122" ;
+    schema:sameAs wd:Q491667 .
+
+mun:03123 a schema:City ;
+    schema:identifier "03123" ;
+    schema:sameAs wd:Q1553513 .
+
+mun:03124 a schema:City ;
+    schema:identifier "03124" ;
+    schema:sameAs wd:Q985137 .
+
+mun:03125 a schema:City ;
+    schema:identifier "03125" ;
+    schema:sameAs wd:Q1983238 .
+
+mun:03127 a schema:City ;
+    schema:identifier "03127" ;
+    schema:sameAs wd:Q1766232 .
+
+mun:03128 a schema:City ;
+    schema:identifier "03128" ;
+    schema:sameAs wd:Q521633 .
+
+mun:03129 a schema:City ;
+    schema:identifier "03129" ;
+    schema:sameAs wd:Q1751457 .
+
+mun:03130 a schema:City ;
+    schema:identifier "03130" ;
+    schema:sameAs wd:Q1750925 .
+
+mun:03131 a schema:City ;
+    schema:identifier "03131" ;
+    schema:sameAs wd:Q578908 .
+
+mun:03132 a schema:City ;
+    schema:identifier "03132" ;
+    schema:sameAs wd:Q1641908 .
+
+mun:03133 a schema:City ;
+    schema:identifier "03133" ;
+    schema:sameAs wd:Q221749 .
+
+mun:03134 a schema:City ;
+    schema:identifier "03134" ;
+    schema:sameAs wd:Q1770167 .
+
+mun:03135 a schema:City ;
+    schema:identifier "03135" ;
+    schema:sameAs wd:Q1983371 .
+
+mun:03136 a schema:City ;
+    schema:identifier "03136" ;
+    schema:sameAs wd:Q1768862 .
+
+mun:03137 a schema:City ;
+    schema:identifier "03137" ;
+    schema:sameAs wd:Q1983231 .
+
+mun:03138 a schema:City ;
+    schema:identifier "03138" ;
+    schema:sameAs wd:Q1751998 .
+
+mun:03139 a schema:City ;
+    schema:identifier "03139" ;
+    schema:sameAs wd:Q935589 .
+
+mun:03140 a schema:City ;
+    schema:identifier "03140" ;
+    schema:sameAs wd:Q502249 .
+
+mun:03901 a schema:City ;
+    schema:identifier "03901" ;
+    schema:sameAs wd:Q987444 .
+
+mun:03902 a schema:City ;
+    schema:identifier "03902" ;
+    schema:sameAs wd:Q956513 .
+
+mun:03903 a schema:City ;
+    schema:identifier "03903" ;
+    schema:sameAs wd:Q1983327 .
+
+mun:03904 a schema:City ;
+    schema:identifier "03904" ;
+    schema:sameAs wd:Q2265463 .
+
+op:103 a schema:Organization ;
+    schema:identifier "103" ;
+    schema:sameAs wd:Q75560554 .
+
+op:207 a schema:Organization ;
+    schema:identifier "207" ;
+    schema:sameAs wd:Q1275336 .
+
+op:23 a schema:Organization ;
+    schema:identifier "23" ;
+    schema:sameAs wd:Q478214 .
+
+op:3275 a schema:Organization ;
+    schema:identifier "3275" ;
+    schema:sameAs wd:Q6686 .
+
+op:3276 a schema:Organization ;
+    schema:identifier "3276" ;
+    schema:sameAs wd:Q1341222 .
+
+op:3279 a schema:Organization ;
+    schema:identifier "3279" ;
+    schema:sameAs wd:Q113464312 .
+
+op:3299 a schema:Organization ;
+    schema:identifier "3299" ;
+    schema:sameAs wd:Q42717773 .
+
+op:3324 a schema:Organization ;
+    schema:identifier "3324" ;
+    schema:sameAs wd:Q126870872 .
+
+op:3371 a schema:Organization ;
+    schema:identifier "3371" ;
+    schema:sameAs wd:Q127503074 .
+
+op:3377 a schema:Organization ;
+    schema:identifier "3377" ;
+    schema:sameAs wd:Q126922055 .
+
+op:3464 a schema:Organization ;
+    schema:identifier "3464" ;
+    schema:sameAs wd:Q41171672 .
+
+op:3489 a schema:Organization ;
+    schema:identifier "3489" ;
+    schema:sameAs wd:Q128592938 .
+
+op:3499 a schema:Organization ;
+    schema:identifier "3499" ;
+    schema:sameAs wd:Q377705 .
+
+op:3534 a schema:Organization ;
+    schema:identifier "3534" ;
+    schema:sameAs wd:Q478214 .
+
+op:3550 a schema:Organization ;
+    schema:identifier "3550" ;
+    schema:sameAs wd:Q123574541 .
+
+op:3557 a schema:Organization ;
+    schema:identifier "3557" ;
+    schema:sameAs wd:Q135275372 .
+
+op:3571 a schema:Organization ;
+    schema:identifier "3571" ;
+    schema:sameAs wd:Q94820486 .
+
+op:3583 a schema:Organization ;
+    schema:identifier "3583" ;
+    schema:sameAs wd:Q134607197 .
+
+op:3584 a schema:Organization ;
+    schema:identifier "3584" ;
+    schema:sameAs wd:Q608819 .
+
+op:3750 a schema:Organization ;
+    schema:identifier "3750" ;
+    schema:sameAs wd:Q127497985 .
+
+op:38 a schema:Organization ;
+    schema:identifier "38" ;
+    schema:sameAs wd:Q151954 .
+
+op:3809 a schema:Organization ;
+    schema:identifier "3809" ;
+    schema:sameAs wd:Q130302686 .
+
+op:91 a schema:Organization ;
+    schema:identifier "91" ;
+    schema:sameAs wd:Q131896188 .
+

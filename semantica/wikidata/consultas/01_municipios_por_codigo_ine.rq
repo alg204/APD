@@ -1,0 +1,15 @@
+# 01 · Municipios de la provincia de Alicante en Wikidata, por código INE (P772)
+# Endpoint: https://query.wikidata.org/sparql
+# Se filtran los códigos de exactamente 5 cifras que empiezan por 03: P772 también
+# aparece en entidades de población (11 cifras) y en la propia provincia ("03").
+# No se exige P31 = municipio de España (Q2074737) porque Elche (Q10509) y Biar
+# (Q1763764) no lo tienen; el código INE de 5 cifras ya identifica el municipio.
+SELECT ?municipio ?ine (SAMPLE(?es) AS ?etiqueta_es) (SAMPLE(?ca) AS ?etiqueta_ca)
+WHERE {
+  ?municipio wdt:P772 ?ine .
+  FILTER(REGEX(?ine, "^03[0-9]{3}$"))
+  OPTIONAL { ?municipio rdfs:label ?es FILTER(LANG(?es) = "es") }
+  OPTIONAL { ?municipio rdfs:label ?ca FILTER(LANG(?ca) = "ca") }
+}
+GROUP BY ?municipio ?ine
+ORDER BY ?ine

@@ -1,0 +1,852 @@
+{
+ "fuente": "https://query.wikidata.org/sparql (consulta 01)",
+ "fecha_consulta": "2026-12-10",
+ "filas": [
+  {
+   "cod_ine": "03001",
+   "qid": "Q618588",
+   "etiqueta_es": "Adsubia",
+   "etiqueta_ca": "l'Atzúbia"
+  },
+  {
+   "cod_ine": "03002",
+   "qid": "Q1228383",
+   "etiqueta_es": "Agost",
+   "etiqueta_ca": "Agost"
+  },
+  {
+   "cod_ine": "03003",
+   "qid": "Q1753479",
+   "etiqueta_es": "Agres",
+   "etiqueta_ca": "Agres"
+  },
+  {
+   "cod_ine": "03004",
+   "qid": "Q618657",
+   "etiqueta_es": "Aguas de Busot",
+   "etiqueta_ca": "Aigües"
+  },
+  {
+   "cod_ine": "03005",
+   "qid": "Q618585",
+   "etiqueta_es": "Albatera",
+   "etiqueta_ca": "Albatera"
+  },
+  {
+   "cod_ine": "03006",
+   "qid": "Q619496",
+   "etiqueta_es": "Alcalalí",
+   "etiqueta_ca": "Alcalalí"
+  },
+  {
+   "cod_ine": "03007",
+   "qid": "Q619130",
+   "etiqueta_es": "Alcocer de Planes",
+   "etiqueta_ca": "Alcosser"
+  },
+  {
+   "cod_ine": "03008",
+   "qid": "Q619123",
+   "etiqueta_es": "Alcolecha",
+   "etiqueta_ca": "Alcoleja"
+  },
+  {
+   "cod_ine": "03009",
+   "qid": "Q494777",
+   "etiqueta_es": "Alcoy",
+   "etiqueta_ca": "Alcoi"
+  },
+  {
+   "cod_ine": "03010",
+   "qid": "Q619122",
+   "etiqueta_es": "Alfafara",
+   "etiqueta_ca": "Alfafara"
+  },
+  {
+   "cod_ine": "03011",
+   "qid": "Q619126",
+   "etiqueta_es": "Alfaz del Pi",
+   "etiqueta_ca": "l'Alfàs del Pi"
+  },
+  {
+   "cod_ine": "03012",
+   "qid": "Q954749",
+   "etiqueta_es": "Algorfa",
+   "etiqueta_ca": "Algorfa"
+  },
+  {
+   "cod_ine": "03013",
+   "qid": "Q620867",
+   "etiqueta_es": "Algueña",
+   "etiqueta_ca": "l'Alguenya"
+  },
+  {
+   "cod_ine": "03014",
+   "qid": "Q11959",
+   "etiqueta_es": "Alicante",
+   "etiqueta_ca": "Alacant"
+  },
+  {
+   "cod_ine": "03015",
+   "qid": "Q620600",
+   "etiqueta_es": "Almoradí",
+   "etiqueta_ca": "Almoradí"
+  },
+  {
+   "cod_ine": "03016",
+   "qid": "Q1770937",
+   "etiqueta_es": "Almudaina",
+   "etiqueta_ca": "Almudaina"
+  },
+  {
+   "cod_ine": "03017",
+   "qid": "Q621092",
+   "etiqueta_es": "Alquería de Aznar",
+   "etiqueta_ca": "l'Alqueria d'Asnar"
+  },
+  {
+   "cod_ine": "03018",
+   "qid": "Q436491",
+   "etiqueta_es": "Altea",
+   "etiqueta_ca": "Altea"
+  },
+  {
+   "cod_ine": "03019",
+   "qid": "Q1770153",
+   "etiqueta_es": "Aspe",
+   "etiqueta_ca": "Asp"
+  },
+  {
+   "cod_ine": "03020",
+   "qid": "Q1770144",
+   "etiqueta_es": "Balones",
+   "etiqueta_ca": "Balones"
+  },
+  {
+   "cod_ine": "03021",
+   "qid": "Q621626",
+   "etiqueta_es": "Banyeres de Mariola",
+   "etiqueta_ca": "Banyeres de Mariola"
+  },
+  {
+   "cod_ine": "03022",
+   "qid": "Q1770136",
+   "etiqueta_es": "Benasau",
+   "etiqueta_ca": "Benasau"
+  },
+  {
+   "cod_ine": "03023",
+   "qid": "Q621622",
+   "etiqueta_es": "Benejama",
+   "etiqueta_ca": "Beneixama"
+  },
+  {
+   "cod_ine": "03024",
+   "qid": "Q1752438",
+   "etiqueta_es": "Benejúzar",
+   "etiqueta_ca": "Benejússer"
+  },
+  {
+   "cod_ine": "03025",
+   "qid": "Q1751451",
+   "etiqueta_es": "Benferri",
+   "etiqueta_ca": "Benferri"
+  },
+  {
+   "cod_ine": "03026",
+   "qid": "Q1649859",
+   "etiqueta_es": "Beniarbeig",
+   "etiqueta_ca": "Beniarbeig"
+  },
+  {
+   "cod_ine": "03027",
+   "qid": "Q1770182",
+   "etiqueta_es": "Beniardá",
+   "etiqueta_ca": "Beniardà"
+  },
+  {
+   "cod_ine": "03028",
+   "qid": "Q621839",
+   "etiqueta_es": "Beniarrés",
+   "etiqueta_ca": "Beniarrés"
+  },
+  {
+   "cod_ine": "03029",
+   "qid": "Q1763714",
+   "etiqueta_es": "Benichembla",
+   "etiqueta_ca": "Benigembla"
+  },
+  {
+   "cod_ine": "03030",
+   "qid": "Q1753061",
+   "etiqueta_es": "Benidoleig",
+   "etiqueta_ca": "Benidoleig"
+  },
+  {
+   "cod_ine": "03031",
+   "qid": "Q487981",
+   "etiqueta_es": "Benidorm",
+   "etiqueta_ca": "Benidorm"
+  },
+  {
+   "cod_ine": "03032",
+   "qid": "Q930303",
+   "etiqueta_es": "Benifallim",
+   "etiqueta_ca": "Benifallim"
+  },
+  {
+   "cod_ine": "03033",
+   "qid": "Q370955",
+   "etiqueta_es": "Benifato",
+   "etiqueta_ca": "Benifato"
+  },
+  {
+   "cod_ine": "03034",
+   "qid": "Q1650580",
+   "etiqueta_es": "Benijófar",
+   "etiqueta_ca": "Benijòfer"
+  },
+  {
+   "cod_ine": "03035",
+   "qid": "Q1770091",
+   "etiqueta_es": "Benilloba",
+   "etiqueta_ca": "Benilloba"
+  },
+  {
+   "cod_ine": "03036",
+   "qid": "Q1771932",
+   "etiqueta_es": "Benillup",
+   "etiqueta_ca": "Benillup"
+  },
+  {
+   "cod_ine": "03037",
+   "qid": "Q1752443",
+   "etiqueta_es": "Benimantell",
+   "etiqueta_ca": "Benimantell"
+  },
+  {
+   "cod_ine": "03038",
+   "qid": "Q1770942",
+   "etiqueta_es": "Benimarfull",
+   "etiqueta_ca": "Benimarfull"
+  },
+  {
+   "cod_ine": "03039",
+   "qid": "Q1770191",
+   "etiqueta_es": "Benimasot",
+   "etiqueta_ca": "Benimassot"
+  },
+  {
+   "cod_ine": "03040",
+   "qid": "Q1637136",
+   "etiqueta_es": "Benimeli",
+   "etiqueta_ca": "Benimeli"
+  },
+  {
+   "cod_ine": "03041",
+   "qid": "Q1649406",
+   "etiqueta_es": "Benisa",
+   "etiqueta_ca": "Benissa"
+  },
+  {
+   "cod_ine": "03042",
+   "qid": "Q817349",
+   "etiqueta_es": "Benitachell",
+   "etiqueta_ca": "el Poble Nou de Benitatxell"
+  },
+  {
+   "cod_ine": "03043",
+   "qid": "Q1763764",
+   "etiqueta_es": "Biar",
+   "etiqueta_ca": "Biar"
+  },
+  {
+   "cod_ine": "03044",
+   "qid": "Q1763754",
+   "etiqueta_es": "Bigastro",
+   "etiqueta_ca": "Bigastre"
+  },
+  {
+   "cod_ine": "03045",
+   "qid": "Q891663",
+   "etiqueta_es": "Bolulla",
+   "etiqueta_ca": "Bolulla"
+  },
+  {
+   "cod_ine": "03046",
+   "qid": "Q1749271",
+   "etiqueta_es": "Busot",
+   "etiqueta_ca": "Busot"
+  },
+  {
+   "cod_ine": "03047",
+   "qid": "Q671272",
+   "etiqueta_es": "Calpe",
+   "etiqueta_ca": "Calp"
+  },
+  {
+   "cod_ine": "03048",
+   "qid": "Q1770160",
+   "etiqueta_es": "Callosa de Ensarriá",
+   "etiqueta_ca": "Callosa d'en Sarrià"
+  },
+  {
+   "cod_ine": "03049",
+   "qid": "Q1750915",
+   "etiqueta_es": "Callosa de Segura",
+   "etiqueta_ca": "Callosa de Segura"
+  },
+  {
+   "cod_ine": "03050",
+   "qid": "Q842224",
+   "etiqueta_es": "El Campello",
+   "etiqueta_ca": "el Campello"
+  },
+  {
+   "cod_ine": "03051",
+   "qid": "Q1553410",
+   "etiqueta_es": "Campo de Mirra",
+   "etiqueta_ca": "el Camp de Mirra"
+  },
+  {
+   "cod_ine": "03052",
+   "qid": "Q1553440",
+   "etiqueta_es": "Cañada",
+   "etiqueta_ca": "la Canyada"
+  },
+  {
+   "cod_ine": "03053",
+   "qid": "Q1646122",
+   "etiqueta_es": "Castalla",
+   "etiqueta_ca": "Castalla"
+  },
+  {
+   "cod_ine": "03054",
+   "qid": "Q1753070",
+   "etiqueta_es": "Castell de Castells",
+   "etiqueta_ca": "Castell de Castells"
+  },
+  {
+   "cod_ine": "03055",
+   "qid": "Q1752447",
+   "etiqueta_es": "Catral",
+   "etiqueta_ca": "Catral"
+  },
+  {
+   "cod_ine": "03056",
+   "qid": "Q1231003",
+   "etiqueta_es": "Cocentaina",
+   "etiqueta_ca": "Cocentaina"
+  },
+  {
+   "cod_ine": "03057",
+   "qid": "Q1768778",
+   "etiqueta_es": "Confrides",
+   "etiqueta_ca": "Confrides"
+  },
+  {
+   "cod_ine": "03058",
+   "qid": "Q1640230",
+   "etiqueta_es": "Cox",
+   "etiqueta_ca": "Coix"
+  },
+  {
+   "cod_ine": "03059",
+   "qid": "Q1616611",
+   "etiqueta_es": "Crevillente",
+   "etiqueta_ca": "Crevillent"
+  },
+  {
+   "cod_ine": "03060",
+   "qid": "Q1768829",
+   "etiqueta_es": "Cuatretondeta",
+   "etiqueta_ca": "Quatretondeta"
+  },
+  {
+   "cod_ine": "03061",
+   "qid": "Q1752092",
+   "etiqueta_es": "Daya Nueva",
+   "etiqueta_ca": "Daia Nova"
+  },
+  {
+   "cod_ine": "03062",
+   "qid": "Q1768811",
+   "etiqueta_es": "Daya Vieja",
+   "etiqueta_ca": "Daia Vella"
+  },
+  {
+   "cod_ine": "03063",
+   "qid": "Q646725",
+   "etiqueta_es": "Denia",
+   "etiqueta_ca": "Dénia"
+  },
+  {
+   "cod_ine": "03064",
+   "qid": "Q782158",
+   "etiqueta_es": "Dolores",
+   "etiqueta_ca": "Dolores"
+  },
+  {
+   "cod_ine": "03065",
+   "qid": "Q10509",
+   "etiqueta_es": "",
+   "etiqueta_ca": "Elx"
+  },
+  {
+   "cod_ine": "03066",
+   "qid": "Q608985",
+   "etiqueta_es": "Elda",
+   "etiqueta_ca": "Elda"
+  },
+  {
+   "cod_ine": "03067",
+   "qid": "Q426123",
+   "etiqueta_es": "Facheca",
+   "etiqueta_ca": "Fageca"
+  },
+  {
+   "cod_ine": "03068",
+   "qid": "Q1751994",
+   "etiqueta_es": "Famorca",
+   "etiqueta_ca": "Famorca"
+  },
+  {
+   "cod_ine": "03069",
+   "qid": "Q1646107",
+   "etiqueta_es": "Finestrat",
+   "etiqueta_ca": "Finestrat"
+  },
+  {
+   "cod_ine": "03070",
+   "qid": "Q1768790",
+   "etiqueta_es": "Formentera del Segura",
+   "etiqueta_ca": "Formentera del Segura"
+  },
+  {
+   "cod_ine": "03071",
+   "qid": "Q376236",
+   "etiqueta_es": "Gata de Gorgos",
+   "etiqueta_ca": "Gata de Gorgos"
+  },
+  {
+   "cod_ine": "03072",
+   "qid": "Q1768853",
+   "etiqueta_es": "Gayanes",
+   "etiqueta_ca": "Gaianes"
+  },
+  {
+   "cod_ine": "03073",
+   "qid": "Q1769746",
+   "etiqueta_es": "Gorga",
+   "etiqueta_ca": "Gorga"
+  },
+  {
+   "cod_ine": "03074",
+   "qid": "Q1769353",
+   "etiqueta_es": "Granja de Rocamora",
+   "etiqueta_ca": "la Granja de Rocamora"
+  },
+  {
+   "cod_ine": "03075",
+   "qid": "Q984526",
+   "etiqueta_es": "Guadalest",
+   "etiqueta_ca": "el Castell de Guadalest"
+  },
+  {
+   "cod_ine": "03076",
+   "qid": "Q927965",
+   "etiqueta_es": "Guardamar del Segura",
+   "etiqueta_ca": "Guardamar del Segura"
+  },
+  {
+   "cod_ine": "03077",
+   "qid": "Q1768905",
+   "etiqueta_es": "Hondón de las Nieves",
+   "etiqueta_ca": "el Fondó de les Neus"
+  },
+  {
+   "cod_ine": "03078",
+   "qid": "Q1985343",
+   "etiqueta_es": "Hondón de los Frailes",
+   "etiqueta_ca": "el Fondó dels Frares"
+  },
+  {
+   "cod_ine": "03079",
+   "qid": "Q530567",
+   "etiqueta_es": "Ibi",
+   "etiqueta_ca": "Ibi"
+  },
+  {
+   "cod_ine": "03080",
+   "qid": "Q1768912",
+   "etiqueta_es": "Jacarilla",
+   "etiqueta_ca": "Xacarella"
+  },
+  {
+   "cod_ine": "03081",
+   "qid": "Q1752098",
+   "etiqueta_es": "Jalón",
+   "etiqueta_ca": "Xaló"
+  },
+  {
+   "cod_ine": "03082",
+   "qid": "Q851020",
+   "etiqueta_es": "Jávea",
+   "etiqueta_ca": "Xàbia"
+  },
+  {
+   "cod_ine": "03083",
+   "qid": "Q747527",
+   "etiqueta_es": "Jijona",
+   "etiqueta_ca": "Xixona"
+  },
+  {
+   "cod_ine": "03084",
+   "qid": "Q1770128",
+   "etiqueta_es": "Lorcha",
+   "etiqueta_ca": "l'Orxa"
+  },
+  {
+   "cod_ine": "03085",
+   "qid": "Q533769",
+   "etiqueta_es": "Llíber",
+   "etiqueta_ca": "Llíber"
+  },
+  {
+   "cod_ine": "03086",
+   "qid": "Q1770111",
+   "etiqueta_es": "Millena",
+   "etiqueta_ca": "Millena"
+  },
+  {
+   "cod_ine": "03088",
+   "qid": "Q1769358",
+   "etiqueta_es": "Monforte del Cid",
+   "etiqueta_ca": "Montfort"
+  },
+  {
+   "cod_ine": "03089",
+   "qid": "Q1645615",
+   "etiqueta_es": "Monóvar",
+   "etiqueta_ca": "Monòver"
+  },
+  {
+   "cod_ine": "03090",
+   "qid": "Q1631458",
+   "etiqueta_es": "Muchamiel",
+   "etiqueta_ca": "Mutxamel"
+  },
+  {
+   "cod_ine": "03091",
+   "qid": "Q1985301",
+   "etiqueta_es": "Murla",
+   "etiqueta_ca": "Murla"
+  },
+  {
+   "cod_ine": "03092",
+   "qid": "Q1768714",
+   "etiqueta_es": "Muro de Alcoy",
+   "etiqueta_ca": "Muro d'Alcoi"
+  },
+  {
+   "cod_ine": "03093",
+   "qid": "Q983473",
+   "etiqueta_es": "Novelda",
+   "etiqueta_ca": "Novelda"
+  },
+  {
+   "cod_ine": "03094",
+   "qid": "Q984403",
+   "etiqueta_es": "La Nucía",
+   "etiqueta_ca": "la Nucia"
+  },
+  {
+   "cod_ine": "03095",
+   "qid": "Q290824",
+   "etiqueta_es": "Ondara",
+   "etiqueta_ca": "Ondara"
+  },
+  {
+   "cod_ine": "03096",
+   "qid": "Q587785",
+   "etiqueta_es": "Onil",
+   "etiqueta_ca": "Onil"
+  },
+  {
+   "cod_ine": "03097",
+   "qid": "Q983550",
+   "etiqueta_es": "Orba",
+   "etiqueta_ca": "Orba"
+  },
+  {
+   "cod_ine": "03098",
+   "qid": "Q1768824",
+   "etiqueta_es": "Orcheta",
+   "etiqueta_ca": "Orxeta"
+  },
+  {
+   "cod_ine": "03099",
+   "qid": "Q487786",
+   "etiqueta_es": "Orihuela",
+   "etiqueta_ca": "Oriola"
+  },
+  {
+   "cod_ine": "03100",
+   "qid": "Q984818",
+   "etiqueta_es": "Parcent",
+   "etiqueta_ca": "Parcent"
+  },
+  {
+   "cod_ine": "03101",
+   "qid": "Q1750923",
+   "etiqueta_es": "Pedreguer",
+   "etiqueta_ca": "Pedreguer"
+  },
+  {
+   "cod_ine": "03102",
+   "qid": "Q102835",
+   "etiqueta_es": "Pego",
+   "etiqueta_ca": "Pego"
+  },
+  {
+   "cod_ine": "03103",
+   "qid": "Q1995277",
+   "etiqueta_es": "Penáguila",
+   "etiqueta_ca": "Penàguila"
+  },
+  {
+   "cod_ine": "03104",
+   "qid": "Q1751353",
+   "etiqueta_es": "Petrer",
+   "etiqueta_ca": "Petrer"
+  },
+  {
+   "cod_ine": "03105",
+   "qid": "Q1751965",
+   "etiqueta_es": "Pinoso",
+   "etiqueta_ca": "el Pinós"
+  },
+  {
+   "cod_ine": "03106",
+   "qid": "Q1983306",
+   "etiqueta_es": "Planes",
+   "etiqueta_ca": "Planes"
+  },
+  {
+   "cod_ine": "03107",
+   "qid": "Q1768847",
+   "etiqueta_es": "Polop",
+   "etiqueta_ca": "Polop"
+  },
+  {
+   "cod_ine": "03109",
+   "qid": "Q1751454",
+   "etiqueta_es": "Rafal",
+   "etiqueta_ca": "Rafal"
+  },
+  {
+   "cod_ine": "03110",
+   "qid": "Q1983198",
+   "etiqueta_es": "Ráfol de Almunia",
+   "etiqueta_ca": "el Ràfol d'Almúnia"
+  },
+  {
+   "cod_ine": "03111",
+   "qid": "Q1768833",
+   "etiqueta_es": "Redován",
+   "etiqueta_ca": "Redovà"
+  },
+  {
+   "cod_ine": "03112",
+   "qid": "Q1751262",
+   "etiqueta_es": "Relleu",
+   "etiqueta_ca": "Relleu"
+  },
+  {
+   "cod_ine": "03113",
+   "qid": "Q606240",
+   "etiqueta_es": "Rojales",
+   "etiqueta_ca": "Rojals"
+  },
+  {
+   "cod_ine": "03114",
+   "qid": "Q1752019",
+   "etiqueta_es": "La Romana",
+   "etiqueta_ca": "la Romana"
+  },
+  {
+   "cod_ine": "03115",
+   "qid": "Q1995214",
+   "etiqueta_es": "Sagra",
+   "etiqueta_ca": "Sagra"
+  },
+  {
+   "cod_ine": "03116",
+   "qid": "Q1993759",
+   "etiqueta_es": "Salinas",
+   "etiqueta_ca": "Salines"
+  },
+  {
+   "cod_ine": "03117",
+   "qid": "Q1983216",
+   "etiqueta_es": "Sanet y Negrals",
+   "etiqueta_ca": "Sanet i els Negrals"
+  },
+  {
+   "cod_ine": "03118",
+   "qid": "Q2074405",
+   "etiqueta_es": "San Fulgencio",
+   "etiqueta_ca": "Sant Fulgenci"
+  },
+  {
+   "cod_ine": "03119",
+   "qid": "Q740204",
+   "etiqueta_es": "San Juan de Alicante",
+   "etiqueta_ca": "Sant Joan d'Alacant"
+  },
+  {
+   "cod_ine": "03120",
+   "qid": "Q984531",
+   "etiqueta_es": "San Miguel de Salinas",
+   "etiqueta_ca": "Sant Miquel de les Salines"
+  },
+  {
+   "cod_ine": "03121",
+   "qid": "Q257707",
+   "etiqueta_es": "Santa Pola",
+   "etiqueta_ca": "Santa Pola"
+  },
+  {
+   "cod_ine": "03122",
+   "qid": "Q491667",
+   "etiqueta_es": "San Vicente del Raspeig",
+   "etiqueta_ca": "Sant Vicent del Raspeig"
+  },
+  {
+   "cod_ine": "03123",
+   "qid": "Q1553513",
+   "etiqueta_es": "Sax",
+   "etiqueta_ca": "Saix"
+  },
+  {
+   "cod_ine": "03124",
+   "qid": "Q985137",
+   "etiqueta_es": "Sella",
+   "etiqueta_ca": "Sella"
+  },
+  {
+   "cod_ine": "03125",
+   "qid": "Q1983238",
+   "etiqueta_es": "Senija",
+   "etiqueta_ca": "Senija"
+  },
+  {
+   "cod_ine": "03127",
+   "qid": "Q1766232",
+   "etiqueta_es": "Tárbena",
+   "etiqueta_ca": "Tàrbena"
+  },
+  {
+   "cod_ine": "03128",
+   "qid": "Q521633",
+   "etiqueta_es": "Teulada",
+   "etiqueta_ca": "Teulada"
+  },
+  {
+   "cod_ine": "03129",
+   "qid": "Q1751457",
+   "etiqueta_es": "Tibi",
+   "etiqueta_ca": "Tibi"
+  },
+  {
+   "cod_ine": "03130",
+   "qid": "Q1750925",
+   "etiqueta_es": "Tollos",
+   "etiqueta_ca": "Tollos"
+  },
+  {
+   "cod_ine": "03131",
+   "qid": "Q578908",
+   "etiqueta_es": "Tormos",
+   "etiqueta_ca": "Tormos"
+  },
+  {
+   "cod_ine": "03132",
+   "qid": "Q1641908",
+   "etiqueta_es": "Torremanzanas",
+   "etiqueta_ca": "la Torre de les Maçanes"
+  },
+  {
+   "cod_ine": "03133",
+   "qid": "Q221749",
+   "etiqueta_es": "Torrevieja",
+   "etiqueta_ca": "Torrevella"
+  },
+  {
+   "cod_ine": "03134",
+   "qid": "Q1770167",
+   "etiqueta_es": "Vall de Alcalá",
+   "etiqueta_ca": "la Vall d'Alcalà"
+  },
+  {
+   "cod_ine": "03135",
+   "qid": "Q1983371",
+   "etiqueta_es": "Vall de Ebo",
+   "etiqueta_ca": "la Vall d'Ebo"
+  },
+  {
+   "cod_ine": "03136",
+   "qid": "Q1768862",
+   "etiqueta_es": "Vall de Gallinera",
+   "etiqueta_ca": "la Vall de Gallinera"
+  },
+  {
+   "cod_ine": "03137",
+   "qid": "Q1983231",
+   "etiqueta_es": "Vall de Laguart",
+   "etiqueta_ca": "la Vall de Laguar"
+  },
+  {
+   "cod_ine": "03138",
+   "qid": "Q1751998",
+   "etiqueta_es": "Vergel",
+   "etiqueta_ca": "el Verger"
+  },
+  {
+   "cod_ine": "03139",
+   "qid": "Q935589",
+   "etiqueta_es": "Villajoyosa",
+   "etiqueta_ca": "la Vila Joiosa"
+  },
+  {
+   "cod_ine": "03140",
+   "qid": "Q502249",
+   "etiqueta_es": "Villena",
+   "etiqueta_ca": "Villena"
+  },
+  {
+   "cod_ine": "03901",
+   "qid": "Q987444",
+   "etiqueta_es": "Els Poblets",
+   "etiqueta_ca": "els Poblets"
+  },
+  {
+   "cod_ine": "03902",
+   "qid": "Q956513",
+   "etiqueta_es": "Pilar de la Horadada",
+   "etiqueta_ca": "el Pilar de la Foradada"
+  },
+  {
+   "cod_ine": "03903",
+   "qid": "Q1983327",
+   "etiqueta_es": "Los Montesinos",
+   "etiqueta_ca": "Los Montesinos"
+  },
+  {
+   "cod_ine": "03904",
+   "qid": "Q2265463",
+   "etiqueta_es": "San Isidro",
+   "etiqueta_ca": "Sant Isidre"
+  }
+ ]
+}

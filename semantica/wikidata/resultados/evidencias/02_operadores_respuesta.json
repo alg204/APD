@@ -1,0 +1,936 @@
+{
+ "head": {
+  "vars": [
+   "entidad",
+   "etiqueta",
+   "descripcion",
+   "tipos",
+   "paises",
+   "sitio_web"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q20165"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Nissan"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "fabricante de automóviles de Japón"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "empresa de capital abierto | productor de automóviles | marca"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Japón"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.nissan-global.com/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q41171672"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Aldi Süd"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "multinational discount grocery store chain operating in AU, CH, CN, DE, HU, IE, IT, UK, US, not to be confused with Aldi Nord"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "cadena de supermercados | tienda de descuento | konzern"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Hungría | Irlanda | Estados Unidos | Italia | Suiza | Reino Unido | República Popular China | Alemania | Australia"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.aldi-sued.de/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q339142"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Acciona"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "empresa española"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "empresa | negocio | empresa de capital abierto"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "http://www.acciona.com/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q377705"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Mercadona"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "cadena española de supermercados"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "cadena de supermercados"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España | Portugal"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.mercadona.com"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q608819"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Moeve"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "empresa multinacional española de petróleo y gas"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "cadena de gasolineras | empresa | negocio"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.moeveglobal.com/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1275336"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Endesa"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "multinacional española"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "empresa | empresa de electricidad | empresa de capital abierto"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.endesa.com/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1437502"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Iberdrola"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "multinacional española"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "empresa | negocio | empresa de electricidad | empresa de capital abierto"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.iberdrola.com"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q19826726"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Aena"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "operador público de aeropuertos y helipuertos de España"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "Sociedad Mercantil Estatal"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "http://www.aena.es"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q94820486"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "TotalEnergies España"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Operaciones en España del grupo energético francés TotalEnergies"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "compañía"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.totalenergies.es"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q113464312"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Feníe Energía"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Spanish company"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "negocio"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.fenieenergia.es/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q126870872"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Zunder"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "operador de red de estaciones de carga para vehículos eléctricos español"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "compañía"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://zunder.com/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q126922055"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Etecnic"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "sustainable energy and electric mobility company"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "compañía"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://etecnic.es/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q127497985"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Plenergy"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "compañía de petróleo y gas"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "cadena de gasolineras | empresa | negocio"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://plenoil.es/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q127503074"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Wenea"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "EV charging network"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "marca"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://wenea.com/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q128592938"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Electra"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "French company specializing in ultra-fast charging stations"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "negocio | marca"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España | Italia | Francia | Alemania"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.go-electra.com/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q131896188"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ibil"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Spanish electric vehicle charging station operator"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "empresa de energía"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "http://www.ibil.es"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q134607197"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Eranovum"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Spanish electric vehicle charging station operator"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "empresa de energía"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "España"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://eranovum.energy/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q478214"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Tesla"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "empresa estadounidense de automoción, almacenamiento de energía y energía solar"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "empresa | negocio | corporación"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Estados Unidos"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.tesla.com/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q217599"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Carrefour"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "cadena francesa de hipermercados"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "cadena de supermercados | cadena de tiendas | marca"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Bélgica | Francia"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.carrefour.com"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1895863"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Interparking"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "car park operator in Belgium and parent organization of the Interparking Group"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "negocio | compañía"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Bélgica"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.interparking.be/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q132155953"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "PowerGo"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "EV infrastructure company"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "negocio"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Dinamarca"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.powergo.dk/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1341222"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Energías de Portugal"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "empresa de energía portuguesa"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "negocio | empresa de capital abierto"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Portugal"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.edp.pt"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q135275372"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Galp Electric"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "operator of EVSE in Portugal"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "estación de carga"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Portugal"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39057719"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "bp pulse"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "electric vehicle charging company"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "compañía"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Países Bajos | Reino Unido"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.bppulse.com"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q75560554"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Allego"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "provider of EV charging stations for cities and companies"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": ""
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Países Bajos"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.allego.eu/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6686"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Renault"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "empresa francesa fabricante de automóviles"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "productor de automóviles | organización"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Francia"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.renaultgroup.com/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q40993"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Porsche"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Fabricante alemán de automóviles deportivos, superdeportivos y de lujo"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "empresa de capital abierto | productor de automóviles"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Alemania"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.porsche.com"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q151954"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Lidl"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "cadena alemana de supermercados"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "cadena de supermercados | negocio | tienda de descuento"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Alemania"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.lidl.de"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q42717773"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Ionity"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "European joint venture to build a high-power-charging network for electric vehicles"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "empresa | negocio | compañía"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Alemania"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://ionity.eu/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q130302686"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Qwello"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "European charging station operator"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "negocio"
+    },
+    "paises": {
+     "type": "literal",
+     "value": "Alemania"
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://qwello.eu/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q123574541"
+    },
+    "etiqueta": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Poerdot"
+    },
+    "descripcion": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "operador de estaciones de carga para vehículos eléctricos"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "estación de carga | empresa de energía | marca"
+    },
+    "paises": {
+     "type": "literal",
+     "value": ""
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://powerdot.eu/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q124151364"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Telpark"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "car parking area"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": ""
+    },
+    "paises": {
+     "type": "literal",
+     "value": ""
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.telpark.com/es/"
+    }
+   },
+   {
+    "entidad": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q131936958"
+    },
+    "etiqueta": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "PowerGo"
+    },
+    "descripcion": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "EV charging solutions"
+    },
+    "tipos": {
+     "type": "literal",
+     "value": "compañía"
+    },
+    "paises": {
+     "type": "literal",
+     "value": ""
+    },
+    "sitio_web": {
+     "type": "uri",
+     "value": "https://www.powergo.nl/"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+Enriquecimiento con Wikidata · 2026-12-10 17:22 · modo Wikidata en línea
+Proyecto: C:\APD | URI municipio: http://apd.ua.es/recarga/municipio/{cod_ine} | URI operador: http://apd.ua.es/recarga/operador/{id_ocm}
+
+== 1 · Municipios ==
+Municipios con código INE pero sin P31 = municipio de España: 03043 Biar (Q1763764), 03065 Elx (Q10509)
+Municipios del proyecto: 141 | entidades Wikidata con código 03xxx: 141
+Enlazados OK: 141 | revisar nombre: 0 | sin entidad: 0 | código INE con varias entidades: 0 | códigos solo en Wikidata: ninguno
+
+== 1b · Control de coincidencias: población Wikidata frente a fichas DGT 2025 ==
+Municipios comparados: 141 | mediana |dif| = 0.43 % | con |dif| > 5.0 %: 2
+  AVISO población: 03085 Llíber 882 vs 952
+  AVISO población: 03130 Tollos 32 vs 34
+
+== 2 · Operadores ==
+Operadores: 46 | confianza {'alta': 23, 'media': 9, 'ninguna': 12, 'no_aplica': 2} | enlazados con sameAs: 23
+QID revisados que no existen en Wikidata: ninguno
+
+== 3 · Tripletas schema:sameAs ==
+Tripletas: 492 | ficheros: enlaces_sameas.ttl, enlaces_sameas.jsonld
+  https://schema.org/City: 141 recursos con schema:sameAs
+  https://schema.org/Organization: 23 recursos con schema:sameAs
+
+Fin. Municipios con incidencia: 0

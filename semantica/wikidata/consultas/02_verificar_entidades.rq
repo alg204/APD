@@ -1,0 +1,21 @@
+# 02 · Verificación de las entidades de operadores elegidas
+# Comprueba que cada QID existe y devuelve su etiqueta, descripción, tipo (P31), país (P17) y web (P856).
+# Etiqueta y descripción en español y, si no hay, en inglés.
+# El script sustituye la marca VALORES (entre llaves) por la lista de QID (wd:Q151954 wd:Q377705 ...).
+SELECT ?entidad
+       (COALESCE(SAMPLE(?et_es), SAMPLE(?et_en)) AS ?etiqueta)
+       (COALESCE(SAMPLE(?de_es), SAMPLE(?de_en)) AS ?descripcion)
+       (GROUP_CONCAT(DISTINCT ?tipoEt; separator = " | ") AS ?tipos)
+       (GROUP_CONCAT(DISTINCT ?paisEt; separator = " | ") AS ?paises)
+       (SAMPLE(?web) AS ?sitio_web)
+WHERE {
+  VALUES ?entidad { {VALORES} }
+  OPTIONAL { ?entidad rdfs:label ?et_es FILTER(LANG(?et_es) = "es") }
+  OPTIONAL { ?entidad rdfs:label ?et_en FILTER(LANG(?et_en) = "en") }
+  OPTIONAL { ?entidad schema:description ?de_es FILTER(LANG(?de_es) = "es") }
+  OPTIONAL { ?entidad schema:description ?de_en FILTER(LANG(?de_en) = "en") }
+  OPTIONAL { ?entidad wdt:P31 ?tipo . ?tipo rdfs:label ?tipoEt FILTER(LANG(?tipoEt) = "es") }
+  OPTIONAL { ?entidad wdt:P17 ?pais . ?pais rdfs:label ?paisEt FILTER(LANG(?paisEt) = "es") }
+  OPTIONAL { ?entidad wdt:P856 ?web }
+}
+GROUP BY ?entidad

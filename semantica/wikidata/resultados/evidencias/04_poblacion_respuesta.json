@@ -1,0 +1,4105 @@
+{
+ "head": {
+  "vars": [
+   "municipio",
+   "ine",
+   "poblacion",
+   "fecha_poblacion",
+   "superficie_km2",
+   "web"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q618588"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03001"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "589"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "14.73"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://atzubia.org/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1228383"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03002"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "5225"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "66.64"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.agost.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1753479"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03003"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "623"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "25.8"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.agres.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q618657"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03004"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1199"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "18.47"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.aigues.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q618585"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03005"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "13566"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "66.327"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.albatera.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619496"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03006"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1428"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "14.4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://va.alcalali.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619130"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03007"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "263"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4.39"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.alcocerdeplanes.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619123"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03008"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "184"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "14.56"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.alcoleja.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q494777"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03009"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "61468"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "129.86"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.alcoi.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619122"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03010"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "419"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "19.78"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.alfafara.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619126"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03011"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "21080"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "19.36"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.lalfas.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q954749"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03012"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "3788"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "18.47"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.algorfa.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q620867"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03013"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1328"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "18.43"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.alguenya.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11959"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03014"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "366221"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "201.27"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.alicante.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q620600"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03015"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "22965"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "42.72"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.almoradi.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770937"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03016"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "128"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8.82"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.almudaina.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q621092"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03017"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "519"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1.08"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.lalqueriadasnar.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q436491"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03018"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "24592"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "34.43"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.altea.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770153"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03019"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "22397"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "69.79"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.aspe.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770144"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03020"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "132"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "11.2"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.balones.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q621626"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03021"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "7347"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "50.28"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.portademariola.com/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770136"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03022"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "174"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.benasau.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q621622"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03023"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1696"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "34.89"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.beneixama.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752438"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03024"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "5811"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "34.89"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://benejuzar.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751451"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03025"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2099"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12.4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benferri.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1649859"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03026"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2499"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "7"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.beniarbeig.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770182"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03027"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "226"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "15.74"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.beniarda.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q621839"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03028"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1117"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "20.2"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.beniarres.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1763714"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03029"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "590"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "18.4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benigembla.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1753061"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03030"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1245"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benidoleig.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q487981"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03031"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "77327"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "38.51"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://benidorm.org/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q930303"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03032"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "130"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "13.7"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benifallim.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q370955"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03033"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "162"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benifato.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1650580"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03034"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "3679"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4.4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benijofar.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770091"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03035"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "744"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9.5"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benilloba.es/va"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1771932"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03036"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "110"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "3.4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benillup.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752443"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03037"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "548"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "38"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benimantell.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770942"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03038"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "465"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benimarfull.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770191"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03039"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "85"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9.5"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benimassot.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1637136"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03040"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "474"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.benimeli.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1649406"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03041"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12471"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "69.71"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.ajbenissa.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q817349"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03042"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4911"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12.65"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.elpoblenoudebenitatxell.com/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1763764"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03043"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "3677"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "98"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.biar.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1763754"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03044"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "7537"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.bigastro.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q891663"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03045"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "490"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "13.57"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.bolulla.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1749271"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03046"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "3782"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "34"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://busot.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q671272"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03047"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "27616"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "23.51"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.calp.es/va"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770160"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03048"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8182"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "34.66"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.callosa.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1750915"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03049"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "19988"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "25"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.callosadesegura.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842224"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03050"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "31419"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "55.27"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.elcampello.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1553410"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03051"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "447"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "21.8"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.elcampdemirra.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1553440"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03052"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1213"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "19.32"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.canyada.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1646122"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03053"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "11908"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "114.6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.castalla.org/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1753070"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03054"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "443"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "46"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.castelldecastells.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752447"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03055"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9600"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "20"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.catral.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1231003"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03056"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "11498"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "52.94"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.cocentaina.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768778"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03057"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "293"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "40"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.confrides.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1640230"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03058"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "7722"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "16.6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.cox.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1616611"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03059"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "30921"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "104.5"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.crevillent.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768829"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03060"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "130"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "16.7"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.quatretondeta.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752092"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03061"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1885"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "7"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.dayanueva.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768811"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03062"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "698"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "3.1"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.dayavieja.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q646725"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03063"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "47261"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "66.2"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.denia.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q782158"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03064"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8326"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "18.25"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.dolores.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10509"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03065"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "245557"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "326.1"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.elche.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q608985"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03066"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "55222"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "44.86"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.elda.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q426123"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03067"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "100"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "10"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.fageca.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751994"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03068"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "44"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9.72"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.famorca.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1646107"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03069"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9919"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "42.25"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.finestrat.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768790"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03070"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4868"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.formenteradelsegura.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q376236"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03071"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "6773"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "20.33"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.gatadegorgos.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768853"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03072"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "577"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9.6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.gaianes.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1769746"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03073"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "286"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.gorga.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1769353"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03074"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2728"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "7.17"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.granjaderocamora.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q984526"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03075"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "284"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "15.97"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.guadalest.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q927965"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03076"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "18564"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "35.58"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.guardamardelsegura.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768905"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03077"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2738"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "68.85"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.fondoneus.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1985343"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03078"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1334"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12.55"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.hondondelosfrailes.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q530567"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03079"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "24500"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "62.52"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.ibi.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768912"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03080"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2176"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12.2"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.jacarilla.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752098"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03081"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "3104"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "34.59"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.xalo.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q851020"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03082"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "30642"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "68.59"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://va.ajxabia.com/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q747527"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03083"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "7669"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "163.76"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.xixona.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770128"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03084"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "589"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "31.8"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.lorcha.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q533769"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03085"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "882"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "21.93"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.lliber.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770111"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03086"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "265"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9.8"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.millena.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1769358"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03088"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9283"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "79.5"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.monfortedelcid.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1645615"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03089"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "13116"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "152"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.monovar.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1631458"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03090"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "28621"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "47.65"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.mutxamel.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1985301"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03091"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "574"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.murla.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768714"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03092"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9372"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "129.86"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.vilademuro.net"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q983473"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03093"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "26606"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "75.7"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://novelda.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q984403"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03094"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "19121"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "21.36"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.lanucia.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q290824"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03095"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "7717"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "10.41"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.ondara.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q587785"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03096"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8114"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "48.41"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.onil.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q983550"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03097"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2399"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "17.73"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://orba.spotlio.com/home"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768824"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03098"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "906"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "24.06"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.orxeta.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q487786"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03099"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "84560"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "365.44"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.orihuela.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q984818"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03100"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1037"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "11.8"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.parcent.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1750923"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03101"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8849"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "29.57"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.pedreguer.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q102835"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03102"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "10791"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "52.85"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.pego.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1995277"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03103"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "305"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "49.92"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.penaguila.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751353"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03104"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "34022"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "104.26"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://petrer.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751965"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03105"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8523"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "127"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.pinoso.org/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983306"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03106"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "697"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "38.9"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.planes.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768847"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03107"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "5828"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "22.58"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.polop.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751454"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03109"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4849"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.rafal.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983198"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03110"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "734"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4.9"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.elrafoldalmunia.es/va"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768833"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03111"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8283"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9.4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.redovan.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751262"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03112"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1375"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "76.87"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.relleu.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q606240"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03113"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "17652"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "27.56"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://rojales.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752019"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03114"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2729"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "43.3"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.aytolaromana.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1995214"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03115"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "441"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.sagra.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1993759"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03116"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1828"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "61.7"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.salinas.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983216"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03117"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "712"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.sanetynegrals.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2074405"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03118"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9769"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "19.75"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.sanfulgencio.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q740204"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03119"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "26834"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "9.64"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.santjoandalacant.es/va"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q984531"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03120"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "7177"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "54.9"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.sanmigueldesalinas.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q257707"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03121"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "39709"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "58.6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.insidesantapola.com"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q491667"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03122"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "60247"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "40.55"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.raspeig.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1553513"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03123"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "10346"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "63.5"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.sax.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q985137"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03124"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "621"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "38.72"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.sella.es/va/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983238"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03125"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "698"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "5"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.senija.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1766232"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03127"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "662"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "31.67"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.tarbena.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q521633"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03128"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "12912"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "32.24"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.teuladamoraira.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751457"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03129"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "1757"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "70.38"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.tibi.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1750925"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03130"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "32"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "14.6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.tollos.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q578908"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03131"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "323"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "5.36"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.tormos.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1641908"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03132"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "749"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "36.48"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.torremanzanas.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q221749"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03133"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "98533"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "71.76"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://torrevieja.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770167"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03134"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "159"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "24.4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.lavalldalcala.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983371"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03135"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "231"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "32.4"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.lavalldebo.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768862"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03136"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "583"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "53.6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.lavalldegallinera.org/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983231"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03137"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "905"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "23"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.lavalldelaguar.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751998"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03138"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "5508"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "8"
+    },
+    "web": {
+     "type": "uri",
+     "value": "https://www.elverger.es/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q935589"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03139"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "37449"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "20.45"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.villajoyosa.com/"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q502249"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03140"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "34712"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "345.6"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.villena.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q987444"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03901"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2757"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "3.62"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.elspoblets.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q956513"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03902"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "24316"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "78"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.pilardelahoradada.org"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983327"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03903"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "5786"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "15"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.losmontesinos.es"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2265463"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03904"
+    },
+    "poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "2337"
+    },
+    "fecha_poblacion": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2025-01-01T00:00:00Z"
+    },
+    "superficie_km2": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+     "type": "literal",
+     "value": "11.7"
+    },
+    "web": {
+     "type": "uri",
+     "value": "http://www.sanisidro.es"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+# 03 · Control: municipios de Alicante con código INE pero sin P31 = municipio de España
+# Justifica por qué la consulta 01 no filtra por tipo (devuelve Elche y Biar).
+SELECT ?municipio ?ine ?etiqueta WHERE {
+  ?municipio wdt:P772 ?ine .
+  FILTER(REGEX(?ine, "^03[0-9]{3}$"))
+  FILTER NOT EXISTS { ?municipio wdt:P31 wd:Q2074737 }
+  OPTIONAL { ?municipio rdfs:label ?etiqueta FILTER(LANG(?etiqueta) = "ca") }
+}

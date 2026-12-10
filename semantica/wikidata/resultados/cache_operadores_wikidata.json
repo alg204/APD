@@ -1,0 +1,138 @@
+{
+ "fuente": "https://query.wikidata.org/sparql (consulta 02)",
+ "fecha_consulta": "2026-12-10",
+ "entidades": {
+  "Q20165": {
+   "etiqueta": "Nissan",
+   "descripcion": "fabricante de automóviles de Japón"
+  },
+  "Q41171672": {
+   "etiqueta": "Aldi Süd",
+   "descripcion": "multinational discount grocery store chain operating in AU, CH, CN, DE, HU, IE, IT, UK, US, not to be confused with Aldi Nord"
+  },
+  "Q339142": {
+   "etiqueta": "Acciona",
+   "descripcion": "empresa española"
+  },
+  "Q377705": {
+   "etiqueta": "Mercadona",
+   "descripcion": "cadena española de supermercados"
+  },
+  "Q608819": {
+   "etiqueta": "Moeve",
+   "descripcion": "empresa multinacional española de petróleo y gas"
+  },
+  "Q1275336": {
+   "etiqueta": "Endesa",
+   "descripcion": "multinacional española"
+  },
+  "Q1437502": {
+   "etiqueta": "Iberdrola",
+   "descripcion": "multinacional española"
+  },
+  "Q19826726": {
+   "etiqueta": "Aena",
+   "descripcion": "operador público de aeropuertos y helipuertos de España"
+  },
+  "Q94820486": {
+   "etiqueta": "TotalEnergies España",
+   "descripcion": "Operaciones en España del grupo energético francés TotalEnergies"
+  },
+  "Q113464312": {
+   "etiqueta": "Feníe Energía",
+   "descripcion": "Spanish company"
+  },
+  "Q126870872": {
+   "etiqueta": "Zunder",
+   "descripcion": "operador de red de estaciones de carga para vehículos eléctricos español"
+  },
+  "Q126922055": {
+   "etiqueta": "Etecnic",
+   "descripcion": "sustainable energy and electric mobility company"
+  },
+  "Q127497985": {
+   "etiqueta": "Plenergy",
+   "descripcion": "compañía de petróleo y gas"
+  },
+  "Q127503074": {
+   "etiqueta": "Wenea",
+   "descripcion": "EV charging network"
+  },
+  "Q128592938": {
+   "etiqueta": "Electra",
+   "descripcion": "French company specializing in ultra-fast charging stations"
+  },
+  "Q131896188": {
+   "etiqueta": "Ibil",
+   "descripcion": "Spanish electric vehicle charging station operator"
+  },
+  "Q134607197": {
+   "etiqueta": "Eranovum",
+   "descripcion": "Spanish electric vehicle charging station operator"
+  },
+  "Q478214": {
+   "etiqueta": "Tesla",
+   "descripcion": "empresa estadounidense de automoción, almacenamiento de energía y energía solar"
+  },
+  "Q217599": {
+   "etiqueta": "Carrefour",
+   "descripcion": "cadena francesa de hipermercados"
+  },
+  "Q1895863": {
+   "etiqueta": "Interparking",
+   "descripcion": "car park operator in Belgium and parent organization of the Interparking Group"
+  },
+  "Q132155953": {
+   "etiqueta": "PowerGo",
+   "descripcion": "EV infrastructure company"
+  },
+  "Q1341222": {
+   "etiqueta": "Energías de Portugal",
+   "descripcion": "empresa de energía portuguesa"
+  },
+  "Q135275372": {
+   "etiqueta": "Galp Electric",
+   "descripcion": "operator of EVSE in Portugal"
+  },
+  "Q39057719": {
+   "etiqueta": "bp pulse",
+   "descripcion": "electric vehicle charging company"
+  },
+  "Q75560554": {
+   "etiqueta": "Allego",
+   "descripcion": "provider of EV charging stations for cities and companies"
+  },
+  "Q6686": {
+   "etiqueta": "Renault",
+   "descripcion": "empresa francesa fabricante de automóviles"
+  },
+  "Q40993": {
+   "etiqueta": "Porsche",
+   "descripcion": "Fabricante alemán de automóviles deportivos, superdeportivos y de lujo"
+  },
+  "Q151954": {
+   "etiqueta": "Lidl",
+   "descripcion": "cadena alemana de supermercados"
+  },
+  "Q42717773": {
+   "etiqueta": "Ionity",
+   "descripcion": "European joint venture to build a high-power-charging network for electric vehicles"
+  },
+  "Q130302686": {
+   "etiqueta": "Qwello",
+   "descripcion": "European charging station operator"
+  },
+  "Q123574541": {
+   "etiqueta": "Poerdot",
+   "descripcion": "operador de estaciones de carga para vehículos eléctricos"
+  },
+  "Q124151364": {
+   "etiqueta": "Telpark",
+   "descripcion": "car parking area"
+  },
+  "Q131936958": {
+   "etiqueta": "PowerGo",
+   "descripcion": "EV charging solutions"
+  }
+ }
+}

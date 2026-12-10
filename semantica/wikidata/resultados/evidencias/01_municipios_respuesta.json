@@ -1,0 +1,2829 @@
+{
+ "head": {
+  "vars": [
+   "municipio",
+   "ine",
+   "etiqueta_es",
+   "etiqueta_ca"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q618588"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03001"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Adsubia"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "l'Atzúbia"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1228383"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03002"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Agost"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Agost"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1753479"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03003"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Agres"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Agres"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q618657"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03004"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Aguas de Busot"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Aigües"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q618585"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03005"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Albatera"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Albatera"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619496"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03006"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Alcalalí"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Alcalalí"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619130"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03007"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Alcocer de Planes"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Alcosser"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619123"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03008"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Alcolecha"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Alcoleja"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q494777"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03009"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Alcoy"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Alcoi"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619122"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03010"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Alfafara"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Alfafara"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q619126"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03011"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Alfaz del Pi"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "l'Alfàs del Pi"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q954749"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03012"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Algorfa"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Algorfa"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q620867"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03013"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Algueña"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "l'Alguenya"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11959"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03014"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Alicante"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Alacant"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q620600"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03015"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Almoradí"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Almoradí"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770937"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03016"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Almudaina"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Almudaina"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q621092"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03017"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Alquería de Aznar"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "l'Alqueria d'Asnar"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q436491"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03018"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Altea"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Altea"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770153"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03019"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Aspe"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Asp"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770144"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03020"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Balones"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Balones"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q621626"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03021"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Banyeres de Mariola"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Banyeres de Mariola"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770136"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03022"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benasau"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benasau"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q621622"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03023"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benejama"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Beneixama"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752438"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03024"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benejúzar"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benejússer"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751451"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03025"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benferri"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benferri"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1649859"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03026"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Beniarbeig"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Beniarbeig"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770182"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03027"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Beniardá"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Beniardà"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q621839"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03028"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Beniarrés"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Beniarrés"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1763714"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03029"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benichembla"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benigembla"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1753061"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03030"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benidoleig"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benidoleig"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q487981"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03031"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benidorm"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benidorm"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q930303"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03032"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benifallim"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benifallim"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q370955"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03033"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benifato"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benifato"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1650580"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03034"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benijófar"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benijòfer"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770091"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03035"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benilloba"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benilloba"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1771932"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03036"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benillup"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benillup"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752443"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03037"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benimantell"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benimantell"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770942"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03038"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benimarfull"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benimarfull"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770191"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03039"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benimasot"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benimassot"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1637136"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03040"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benimeli"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benimeli"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1649406"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03041"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benisa"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Benissa"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q817349"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03042"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Benitachell"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Poble Nou de Benitatxell"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1763764"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03043"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Biar"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Biar"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1763754"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03044"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Bigastro"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Bigastre"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q891663"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03045"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Bolulla"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Bolulla"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1749271"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03046"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Busot"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Busot"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q671272"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03047"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Calpe"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Calp"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770160"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03048"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Callosa de Ensarriá"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Callosa d'en Sarrià"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1750915"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03049"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Callosa de Segura"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Callosa de Segura"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842224"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03050"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "El Campello"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Campello"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1553410"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03051"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Campo de Mirra"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Camp de Mirra"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1553440"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03052"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Cañada"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Canyada"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1646122"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03053"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Castalla"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Castalla"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1753070"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03054"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Castell de Castells"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Castell de Castells"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752447"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03055"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Catral"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Catral"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1231003"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03056"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Cocentaina"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Cocentaina"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768778"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03057"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Confrides"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Confrides"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1640230"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03058"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Cox"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Coix"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1616611"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03059"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Crevillente"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Crevillent"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768829"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03060"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Cuatretondeta"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Quatretondeta"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752092"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03061"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Daya Nueva"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Daia Nova"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768811"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03062"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Daya Vieja"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Daia Vella"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q646725"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03063"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Denia"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Dénia"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q782158"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03064"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Dolores"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Dolores"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10509"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03065"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Elx"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q608985"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03066"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Elda"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Elda"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q426123"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03067"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Facheca"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Fageca"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751994"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03068"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Famorca"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Famorca"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1646107"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03069"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Finestrat"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Finestrat"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768790"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03070"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Formentera del Segura"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Formentera del Segura"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q376236"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03071"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Gata de Gorgos"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Gata de Gorgos"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768853"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03072"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Gayanes"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Gaianes"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1769746"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03073"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Gorga"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Gorga"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1769353"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03074"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Granja de Rocamora"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Granja de Rocamora"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q984526"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03075"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Guadalest"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Castell de Guadalest"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q927965"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03076"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Guardamar del Segura"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Guardamar del Segura"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768905"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03077"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Hondón de las Nieves"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Fondó de les Neus"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1985343"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03078"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Hondón de los Frailes"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Fondó dels Frares"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q530567"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03079"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Ibi"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Ibi"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768912"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03080"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Jacarilla"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Xacarella"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752098"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03081"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Jalón"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Xaló"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q851020"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03082"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Jávea"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Xàbia"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q747527"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03083"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Jijona"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Xixona"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770128"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03084"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Lorcha"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "l'Orxa"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q533769"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03085"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Llíber"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Llíber"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770111"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03086"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Millena"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Millena"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1769358"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03088"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Monforte del Cid"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Montfort"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1645615"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03089"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Monóvar"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Monòver"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1631458"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03090"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Muchamiel"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Mutxamel"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1985301"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03091"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Murla"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Murla"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768714"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03092"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Muro de Alcoy"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Muro d'Alcoi"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q983473"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03093"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Novelda"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Novelda"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q984403"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03094"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "La Nucía"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Nucia"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q290824"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03095"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Ondara"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Ondara"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q587785"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03096"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Onil"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Onil"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q983550"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03097"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Orba"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Orba"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768824"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03098"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Orcheta"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Orxeta"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q487786"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03099"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Orihuela"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Oriola"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q984818"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03100"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Parcent"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Parcent"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1750923"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03101"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Pedreguer"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Pedreguer"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q102835"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03102"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Pego"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Pego"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1995277"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03103"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Penáguila"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Penàguila"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751353"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03104"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Petrer"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Petrer"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751965"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03105"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Pinoso"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Pinós"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983306"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03106"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Planes"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Planes"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768847"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03107"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Polop"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Polop"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751454"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03109"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Rafal"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Rafal"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983198"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03110"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Ráfol de Almunia"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Ràfol d'Almúnia"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768833"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03111"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Redován"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Redovà"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751262"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03112"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Relleu"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Relleu"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q606240"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03113"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Rojales"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Rojals"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1752019"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03114"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "La Romana"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Romana"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1995214"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03115"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Sagra"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Sagra"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1993759"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03116"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Salinas"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Salines"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983216"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03117"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Sanet y Negrals"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Sanet i els Negrals"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2074405"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03118"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "San Fulgencio"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Sant Fulgenci"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q740204"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03119"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "San Juan de Alicante"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Sant Joan d'Alacant"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q984531"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03120"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "San Miguel de Salinas"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Sant Miquel de les Salines"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q257707"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03121"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Santa Pola"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Santa Pola"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q491667"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03122"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "San Vicente del Raspeig"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Sant Vicent del Raspeig"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1553513"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03123"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Sax"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Saix"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q985137"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03124"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Sella"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Sella"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983238"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03125"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Senija"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Senija"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1766232"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03127"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Tárbena"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Tàrbena"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q521633"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03128"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Teulada"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Teulada"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751457"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03129"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Tibi"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Tibi"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1750925"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03130"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Tollos"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Tollos"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q578908"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03131"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Tormos"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Tormos"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1641908"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03132"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Torremanzanas"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Torre de les Maçanes"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q221749"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03133"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Torrevieja"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Torrevella"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770167"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03134"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Vall de Alcalá"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Vall d'Alcalà"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983371"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03135"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Vall de Ebo"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Vall d'Ebo"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1768862"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03136"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Vall de Gallinera"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Vall de Gallinera"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983231"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03137"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Vall de Laguart"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Vall de Laguar"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1751998"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03138"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Vergel"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Verger"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q935589"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03139"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Villajoyosa"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "la Vila Joiosa"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q502249"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03140"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Villena"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Villena"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q987444"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03901"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Els Poblets"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "els Poblets"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q956513"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03902"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Pilar de la Horadada"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "el Pilar de la Foradada"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1983327"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03903"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "Los Montesinos"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Los Montesinos"
+    }
+   },
+   {
+    "municipio": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2265463"
+    },
+    "ine": {
+     "type": "literal",
+     "value": "03904"
+    },
+    "etiqueta_es": {
+     "xml:lang": "es",
+     "type": "literal",
+     "value": "San Isidro"
+    },
+    "etiqueta_ca": {
+     "xml:lang": "ca",
+     "type": "literal",
+     "value": "Sant Isidre"
+    }
+   }
+  ]
+ }
+}

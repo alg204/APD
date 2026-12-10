@@ -1,0 +1,18 @@
+# 04 · Uso del enriquecimiento y control de las coincidencias
+# Para los municipios enlazados, Wikidata aporta la población oficial (P1082, valor preferente,
+# con su fecha P585), la superficie (P2046) y la web municipal (P856).
+# Se compara la población con la de las fichas DGT: si el enlace fuera erróneo, las cifras no cuadrarían.
+# El script sustituye la marca VALORES (entre llaves) por los QID de municipios_wikidata.csv.
+SELECT ?municipio ?ine
+       (MAX(?pob) AS ?poblacion) (MAX(?fecha) AS ?fecha_poblacion)
+       (SAMPLE(?sup) AS ?superficie_km2) (SAMPLE(?w) AS ?web)
+WHERE {
+  VALUES ?municipio { {VALORES} }
+  ?municipio wdt:P772 ?ine .
+  OPTIONAL { ?municipio p:P1082 ?st .
+             ?st ps:P1082 ?pob ; pq:P585 ?fecha ; wikibase:rank wikibase:PreferredRank . }
+  OPTIONAL { ?municipio wdt:P2046 ?sup }
+  OPTIONAL { ?municipio wdt:P856 ?w }
+}
+GROUP BY ?municipio ?ine
+ORDER BY ?ine

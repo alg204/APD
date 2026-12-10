@@ -1,0 +1,365 @@
+{
+ "1": {
+  "termino": "(Unknown Operator)",
+  "candidatos": []
+ },
+ "23": {
+  "termino": "Tesla (Tesla-only charging)",
+  "candidatos": []
+ },
+ "38": {
+  "termino": "Lidl",
+  "candidatos": [
+   {
+    "qid": "Q151954",
+    "etiqueta": "Lidl",
+    "descripcion": "cadena alemana de supermercados"
+   },
+   {
+    "qid": "Q682460",
+    "etiqueta": "Lidl-Trek",
+    "descripcion": "Equipo ciclista alemán de categoría WorldTour"
+   },
+   {
+    "qid": "Q1248784",
+    "etiqueta": "aeropuerto",
+    "descripcion": "terminales en tierra donde se inician y concluyen los viajes de transporte aéreo en aeronaves"
+   },
+   {
+    "qid": "Q29477065",
+    "etiqueta": "Lidl Česká republika",
+    "descripcion": "company in Czechia"
+   },
+   {
+    "qid": "Q1520191",
+    "etiqueta": "Lidlington",
+    "descripcion": "village and civil parish in Central Bedfordshire, England"
+   }
+  ]
+ },
+ "45": {
+  "termino": "(Business Owner at Location)",
+  "candidatos": []
+ },
+ "91": {
+  "termino": "Repsol - Ibil",
+  "candidatos": []
+ },
+ "103": {
+  "termino": "Allego",
+  "candidatos": [
+   {
+    "qid": "Q2839016",
+    "etiqueta": "alegoría",
+    "descripcion": "género pictórico que, utilizando figuras cotidianas, representa una idea"
+   },
+   {
+    "qid": "Q21141938",
+    "etiqueta": "Allegonda",
+    "descripcion": "given name"
+   },
+   {
+    "qid": "Q21147439",
+    "etiqueta": "Allegonde",
+    "descripcion": "given name"
+   },
+   {
+    "qid": "Q21147440",
+    "etiqueta": "Allegondus",
+    "descripcion": "given name"
+   },
+   {
+    "qid": "Q18535",
+    "etiqueta": "alegoría",
+    "descripcion": "figura retórica"
+   }
+  ]
+ },
+ "207": {
+  "termino": "Endesa",
+  "candidatos": [
+   {
+    "qid": "Q1275336",
+    "etiqueta": "Endesa",
+    "descripcion": "multinacional española"
+   },
+   {
+    "qid": "Q3053992",
+    "etiqueta": "Enel Generación Chile",
+    "descripcion": "energy company"
+   },
+   {
+    "qid": "Q104874542",
+    "etiqueta": "Endesa X",
+    "descripcion": "Spanish energy company"
+   },
+   {
+    "qid": "Q1340417",
+    "etiqueta": "Endesa Termic",
+    "descripcion": "chimney in Spain"
+   },
+   {
+    "qid": "Q24436562",
+    "etiqueta": "Edificio Endesa",
+    "descripcion": "edificio de Madrid"
+   }
+  ]
+ },
+ "2247": {
+  "termino": "Iberdrola | BP Pulse",
+  "candidatos": []
+ },
+ "3275": {
+  "termino": "Renault",
+  "candidatos": [
+   {
+    "qid": "Q6686",
+    "etiqueta": "Renault",
+    "descripcion": "empresa francesa fabricante de automóviles"
+   },
+   {
+    "qid": "Q25333048",
+    "etiqueta": "Renault",
+    "descripcion": "apellido"
+   },
+   {
+    "qid": "Q98584518",
+    "etiqueta": "Renault",
+    "descripcion": "French automobile manufacturer"
+   },
+   {
+    "qid": "Q668092",
+    "etiqueta": "Renault",
+    "descripcion": "equipo ciclista francés"
+   },
+   {
+    "qid": "Q172722",
+    "etiqueta": "Renault F1 Team",
+    "descripcion": "escudería francesa de Fórmula 1"
+   }
+  ]
+ },
+ "3276": {
+  "termino": "EDP",
+  "candidatos": [
+   {
+    "qid": "Q1341222",
+    "etiqueta": "Energías de Portugal",
+    "descripcion": "empresa de energía portuguesa"
+   },
+   {
+    "qid": "Q271977",
+    "etiqueta": "ecuación en derivadas parciales",
+    "descripcion": "differential equation that contains unknown multivariable functions and their partial derivatives"
+   },
+   {
+    "qid": "Q139832187",
+    "etiqueta": "Les Experts du Patrimoine",
+    "descripcion": "Directorio profesional / medios de comunicación / plataforma digital"
+   },
+   {
+    "qid": "Q15817460",
+    "etiqueta": "EDPACS: the EDP audit, control and security newsletter",
+    "descripcion": "revista científica"
+   },
+   {
+    "qid": "Q142082957",
+    "etiqueta": "EDP445",
+    "descripcion": "ex-YouTuber estadounidense"
+   }
+  ]
+ },
+ "3279": {
+  "termino": "Fenie Energía",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Fenie+Energ%C3%ADa"
+ },
+ "3299": {
+  "termino": "Ionity",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Ionity"
+ },
+ "3324": {
+  "termino": "Zunder",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Zunder"
+ },
+ "3371": {
+  "termino": "Wenea",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Wenea"
+ },
+ "3377": {
+  "termino": "eTecnic",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=eTecnic"
+ },
+ "3401": {
+  "termino": "Electromaps",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Electromaps"
+ },
+ "3459": {
+  "termino": "ACCIONA - Cargacoches",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=ACCIONA+-+Cargacoches"
+ },
+ "3464": {
+  "termino": "ALDI SÜD",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=ALDI+S%C3%9CD"
+ },
+ "3489": {
+  "termino": "Electra",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Electra"
+ },
+ "3499": {
+  "termino": "Mercadona",
+  "candidatos": [
+   {
+    "qid": "Q377705",
+    "etiqueta": "Mercadona",
+    "descripcion": "cadena española de supermercados"
+   },
+   {
+    "qid": "Q97449551",
+    "etiqueta": "Mercadona inaugura primeira loja fora da Espanha",
+    "descripcion": "artículo de Wikinoticias"
+   }
+  ]
+ },
+ "3523": {
+  "termino": "Porsche Smart Mobility",
+  "candidatos": []
+ },
+ "3534": {
+  "termino": "Tesla (including non-tesla)",
+  "candidatos": []
+ },
+ "3550": {
+  "termino": "PowerDot",
+  "candidatos": []
+ },
+ "3552": {
+  "termino": "BarterGo",
+  "candidatos": []
+ },
+ "3556": {
+  "termino": "Place To Plug",
+  "candidatos": []
+ },
+ "3557": {
+  "termino": "GALP Electric",
+  "candidatos": [
+   {
+    "qid": "Q135275372",
+    "etiqueta": "Galp Electric",
+    "descripcion": "operator of EVSE in Portugal"
+   }
+  ]
+ },
+ "3558": {
+  "termino": "Nissan  Dealer Network",
+  "candidatos": []
+ },
+ "3571": {
+  "termino": "TotalEnergies",
+  "candidatos": [
+   {
+    "qid": "Q154037",
+    "etiqueta": "TotalEnergies",
+    "descripcion": "Empresa petrolera francesa"
+   },
+   {
+    "qid": "Q195833",
+    "etiqueta": "Total Direct Énergie",
+    "descripcion": "equipo ciclista profesional continental francés"
+   },
+   {
+    "qid": "Q110484471",
+    "etiqueta": "TotalEnergies 2022",
+    "descripcion": "Equipo 2022 del TotalEnergies"
+   },
+   {
+    "qid": "Q104553381",
+    "etiqueta": "TotalEnergies 2021",
+    "descripcion": "Equipo 2021 del Total Direct Énergie"
+   },
+   {
+    "qid": "Q115573809",
+    "etiqueta": "TotalEnergies 2023",
+    "descripcion": "cycling team season"
+   }
+  ]
+ },
+ "3583": {
+  "termino": "Eranovum",
+  "candidatos": [
+   {
+    "qid": "Q134607197",
+    "etiqueta": "Eranovum",
+    "descripcion": "Spanish electric vehicle charging station operator"
+   }
+  ]
+ },
+ "3584": {
+  "termino": "Moeve",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Moeve"
+ },
+ "3586": {
+  "termino": "POWY",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=POWY"
+ },
+ "3588": {
+  "termino": "Atlante",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Atlante"
+ },
+ "3589": {
+  "termino": "Yawatt",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Yawatt"
+ },
+ "3632": {
+  "termino": "PowerGo",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=PowerGo"
+ },
+ "3732": {
+  "termino": "GSS Power",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=GSS+Power"
+ },
+ "3750": {
+  "termino": "Plenergy",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Plenergy"
+ },
+ "3786": {
+  "termino": "Umbrella eMobility",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Umbrella+eMobility"
+ },
+ "3798": {
+  "termino": "REMO Mobility",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=REMO+Mobility"
+ },
+ "3809": {
+  "termino": "Qwello",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Qwello"
+ },
+ "3816": {
+  "termino": "ChargeGuru",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=ChargeGuru"
+ },
+ "3889": {
+  "termino": "emovili Fast",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=emovili+Fast"
+ },
+ "3955": {
+  "termino": "Pavapark",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Pavapark"
+ },
+ "3956": {
+  "termino": "AENA EV",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=AENA+EV"
+ },
+ "3960": {
+  "termino": "Carrefour",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Carrefour"
+ },
+ "3975": {
+  "termino": "Interparking",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Interparking"
+ },
+ "4028": {
+  "termino": "Telpark",
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&type=item&limit=5&language=es&uselang=es&search=Telpark"
+ }
+}

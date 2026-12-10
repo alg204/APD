@@ -1,0 +1,9 @@
+# 05 · Consulta local sobre enlaces_sameas.ttl (se ejecuta con RDFLib, sin red)
+# Cuántos municipios y operadores del proyecto están enlazados con Wikidata.
+PREFIX schema: <https://schema.org/>
+SELECT ?clase (COUNT(DISTINCT ?recurso) AS ?enlazados) WHERE {
+  ?recurso a ?clase ;
+           schema:sameAs ?wd .
+  FILTER(STRSTARTS(STR(?wd), "http://www.wikidata.org/entity/Q"))
+}
+GROUP BY ?clase
