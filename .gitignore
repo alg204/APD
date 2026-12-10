@@ -19,3 +19,6 @@ Desktop.ini
 # Archivos temporales de editores
 *.swp
 ~$*
+
+/semantica/puntos_recarga_dw.csv
+/semantica/puntos_recarga_dw.json
