@@ -1,0 +1,8 @@
+('municipio', 'complementarios'): 18
+('municipio', 'integrados'): 123
+('operador', 'integrados'): 23
+Tripletas base: 108292
+Enlaces integrados: 146
+Tripletas complementarias: 54
+Tripletas grafo enriquecido: 108438
+Turtle y JSON-LD enriquecidos equivalentes: True

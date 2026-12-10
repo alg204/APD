@@ -1,0 +1,74 @@
+@prefix schema: <https://schema.org/> .
+
+<http://apd.ua.es/recarga/municipio/03004> a schema:City ;
+    schema:identifier "03004" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q618657> .
+
+<http://apd.ua.es/recarga/municipio/03017> a schema:City ;
+    schema:identifier "03017" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q621092> .
+
+<http://apd.ua.es/recarga/municipio/03022> a schema:City ;
+    schema:identifier "03022" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1770136> .
+
+<http://apd.ua.es/recarga/municipio/03029> a schema:City ;
+    schema:identifier "03029" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1763714> .
+
+<http://apd.ua.es/recarga/municipio/03032> a schema:City ;
+    schema:identifier "03032" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q930303> .
+
+<http://apd.ua.es/recarga/municipio/03038> a schema:City ;
+    schema:identifier "03038" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1770942> .
+
+<http://apd.ua.es/recarga/municipio/03051> a schema:City ;
+    schema:identifier "03051" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1553410> .
+
+<http://apd.ua.es/recarga/municipio/03068> a schema:City ;
+    schema:identifier "03068" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1751994> .
+
+<http://apd.ua.es/recarga/municipio/03075> a schema:City ;
+    schema:identifier "03075" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q984526> .
+
+<http://apd.ua.es/recarga/municipio/03080> a schema:City ;
+    schema:identifier "03080" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1768912> .
+
+<http://apd.ua.es/recarga/municipio/03109> a schema:City ;
+    schema:identifier "03109" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1751454> .
+
+<http://apd.ua.es/recarga/municipio/03114> a schema:City ;
+    schema:identifier "03114" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1752019> .
+
+<http://apd.ua.es/recarga/municipio/03115> a schema:City ;
+    schema:identifier "03115" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1995214> .
+
+<http://apd.ua.es/recarga/municipio/03124> a schema:City ;
+    schema:identifier "03124" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q985137> .
+
+<http://apd.ua.es/recarga/municipio/03130> a schema:City ;
+    schema:identifier "03130" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1750925> .
+
+<http://apd.ua.es/recarga/municipio/03131> a schema:City ;
+    schema:identifier "03131" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q578908> .
+
+<http://apd.ua.es/recarga/municipio/03135> a schema:City ;
+    schema:identifier "03135" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1983371> .
+
+<http://apd.ua.es/recarga/municipio/03136> a schema:City ;
+    schema:identifier "03136" ;
+    schema:sameAs <http://www.wikidata.org/entity/Q1768862> .
+

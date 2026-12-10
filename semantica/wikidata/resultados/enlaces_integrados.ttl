@@ -1,0 +1,294 @@
+@prefix schema: <https://schema.org/> .
+
+<https://apd-recarga.es/recurso/municipio/03001> schema:sameAs <http://www.wikidata.org/entity/Q618588> .
+
+<https://apd-recarga.es/recurso/municipio/03002> schema:sameAs <http://www.wikidata.org/entity/Q1228383> .
+
+<https://apd-recarga.es/recurso/municipio/03003> schema:sameAs <http://www.wikidata.org/entity/Q1753479> .
+
+<https://apd-recarga.es/recurso/municipio/03005> schema:sameAs <http://www.wikidata.org/entity/Q618585> .
+
+<https://apd-recarga.es/recurso/municipio/03006> schema:sameAs <http://www.wikidata.org/entity/Q619496> .
+
+<https://apd-recarga.es/recurso/municipio/03007> schema:sameAs <http://www.wikidata.org/entity/Q619130> .
+
+<https://apd-recarga.es/recurso/municipio/03008> schema:sameAs <http://www.wikidata.org/entity/Q619123> .
+
+<https://apd-recarga.es/recurso/municipio/03009> schema:sameAs <http://www.wikidata.org/entity/Q494777> .
+
+<https://apd-recarga.es/recurso/municipio/03010> schema:sameAs <http://www.wikidata.org/entity/Q619122> .
+
+<https://apd-recarga.es/recurso/municipio/03011> schema:sameAs <http://www.wikidata.org/entity/Q619126> .
+
+<https://apd-recarga.es/recurso/municipio/03012> schema:sameAs <http://www.wikidata.org/entity/Q954749> .
+
+<https://apd-recarga.es/recurso/municipio/03013> schema:sameAs <http://www.wikidata.org/entity/Q620867> .
+
+<https://apd-recarga.es/recurso/municipio/03014> schema:sameAs <http://www.wikidata.org/entity/Q11959> .
+
+<https://apd-recarga.es/recurso/municipio/03015> schema:sameAs <http://www.wikidata.org/entity/Q620600> .
+
+<https://apd-recarga.es/recurso/municipio/03016> schema:sameAs <http://www.wikidata.org/entity/Q1770937> .
+
+<https://apd-recarga.es/recurso/municipio/03018> schema:sameAs <http://www.wikidata.org/entity/Q436491> .
+
+<https://apd-recarga.es/recurso/municipio/03019> schema:sameAs <http://www.wikidata.org/entity/Q1770153> .
+
+<https://apd-recarga.es/recurso/municipio/03020> schema:sameAs <http://www.wikidata.org/entity/Q1770144> .
+
+<https://apd-recarga.es/recurso/municipio/03021> schema:sameAs <http://www.wikidata.org/entity/Q621626> .
+
+<https://apd-recarga.es/recurso/municipio/03023> schema:sameAs <http://www.wikidata.org/entity/Q621622> .
+
+<https://apd-recarga.es/recurso/municipio/03024> schema:sameAs <http://www.wikidata.org/entity/Q1752438> .
+
+<https://apd-recarga.es/recurso/municipio/03025> schema:sameAs <http://www.wikidata.org/entity/Q1751451> .
+
+<https://apd-recarga.es/recurso/municipio/03026> schema:sameAs <http://www.wikidata.org/entity/Q1649859> .
+
+<https://apd-recarga.es/recurso/municipio/03027> schema:sameAs <http://www.wikidata.org/entity/Q1770182> .
+
+<https://apd-recarga.es/recurso/municipio/03028> schema:sameAs <http://www.wikidata.org/entity/Q621839> .
+
+<https://apd-recarga.es/recurso/municipio/03030> schema:sameAs <http://www.wikidata.org/entity/Q1753061> .
+
+<https://apd-recarga.es/recurso/municipio/03031> schema:sameAs <http://www.wikidata.org/entity/Q487981> .
+
+<https://apd-recarga.es/recurso/municipio/03033> schema:sameAs <http://www.wikidata.org/entity/Q370955> .
+
+<https://apd-recarga.es/recurso/municipio/03034> schema:sameAs <http://www.wikidata.org/entity/Q1650580> .
+
+<https://apd-recarga.es/recurso/municipio/03035> schema:sameAs <http://www.wikidata.org/entity/Q1770091> .
+
+<https://apd-recarga.es/recurso/municipio/03036> schema:sameAs <http://www.wikidata.org/entity/Q1771932> .
+
+<https://apd-recarga.es/recurso/municipio/03037> schema:sameAs <http://www.wikidata.org/entity/Q1752443> .
+
+<https://apd-recarga.es/recurso/municipio/03039> schema:sameAs <http://www.wikidata.org/entity/Q1770191> .
+
+<https://apd-recarga.es/recurso/municipio/03040> schema:sameAs <http://www.wikidata.org/entity/Q1637136> .
+
+<https://apd-recarga.es/recurso/municipio/03041> schema:sameAs <http://www.wikidata.org/entity/Q1649406> .
+
+<https://apd-recarga.es/recurso/municipio/03042> schema:sameAs <http://www.wikidata.org/entity/Q817349> .
+
+<https://apd-recarga.es/recurso/municipio/03043> schema:sameAs <http://www.wikidata.org/entity/Q1763764> .
+
+<https://apd-recarga.es/recurso/municipio/03044> schema:sameAs <http://www.wikidata.org/entity/Q1763754> .
+
+<https://apd-recarga.es/recurso/municipio/03045> schema:sameAs <http://www.wikidata.org/entity/Q891663> .
+
+<https://apd-recarga.es/recurso/municipio/03046> schema:sameAs <http://www.wikidata.org/entity/Q1749271> .
+
+<https://apd-recarga.es/recurso/municipio/03047> schema:sameAs <http://www.wikidata.org/entity/Q671272> .
+
+<https://apd-recarga.es/recurso/municipio/03048> schema:sameAs <http://www.wikidata.org/entity/Q1770160> .
+
+<https://apd-recarga.es/recurso/municipio/03049> schema:sameAs <http://www.wikidata.org/entity/Q1750915> .
+
+<https://apd-recarga.es/recurso/municipio/03050> schema:sameAs <http://www.wikidata.org/entity/Q842224> .
+
+<https://apd-recarga.es/recurso/municipio/03052> schema:sameAs <http://www.wikidata.org/entity/Q1553440> .
+
+<https://apd-recarga.es/recurso/municipio/03053> schema:sameAs <http://www.wikidata.org/entity/Q1646122> .
+
+<https://apd-recarga.es/recurso/municipio/03054> schema:sameAs <http://www.wikidata.org/entity/Q1753070> .
+
+<https://apd-recarga.es/recurso/municipio/03055> schema:sameAs <http://www.wikidata.org/entity/Q1752447> .
+
+<https://apd-recarga.es/recurso/municipio/03056> schema:sameAs <http://www.wikidata.org/entity/Q1231003> .
+
+<https://apd-recarga.es/recurso/municipio/03057> schema:sameAs <http://www.wikidata.org/entity/Q1768778> .
+
+<https://apd-recarga.es/recurso/municipio/03058> schema:sameAs <http://www.wikidata.org/entity/Q1640230> .
+
+<https://apd-recarga.es/recurso/municipio/03059> schema:sameAs <http://www.wikidata.org/entity/Q1616611> .
+
+<https://apd-recarga.es/recurso/municipio/03060> schema:sameAs <http://www.wikidata.org/entity/Q1768829> .
+
+<https://apd-recarga.es/recurso/municipio/03061> schema:sameAs <http://www.wikidata.org/entity/Q1752092> .
+
+<https://apd-recarga.es/recurso/municipio/03062> schema:sameAs <http://www.wikidata.org/entity/Q1768811> .
+
+<https://apd-recarga.es/recurso/municipio/03063> schema:sameAs <http://www.wikidata.org/entity/Q646725> .
+
+<https://apd-recarga.es/recurso/municipio/03064> schema:sameAs <http://www.wikidata.org/entity/Q782158> .
+
+<https://apd-recarga.es/recurso/municipio/03065> schema:sameAs <http://www.wikidata.org/entity/Q10509> .
+
+<https://apd-recarga.es/recurso/municipio/03066> schema:sameAs <http://www.wikidata.org/entity/Q608985> .
+
+<https://apd-recarga.es/recurso/municipio/03067> schema:sameAs <http://www.wikidata.org/entity/Q426123> .
+
+<https://apd-recarga.es/recurso/municipio/03069> schema:sameAs <http://www.wikidata.org/entity/Q1646107> .
+
+<https://apd-recarga.es/recurso/municipio/03070> schema:sameAs <http://www.wikidata.org/entity/Q1768790> .
+
+<https://apd-recarga.es/recurso/municipio/03071> schema:sameAs <http://www.wikidata.org/entity/Q376236> .
+
+<https://apd-recarga.es/recurso/municipio/03072> schema:sameAs <http://www.wikidata.org/entity/Q1768853> .
+
+<https://apd-recarga.es/recurso/municipio/03073> schema:sameAs <http://www.wikidata.org/entity/Q1769746> .
+
+<https://apd-recarga.es/recurso/municipio/03074> schema:sameAs <http://www.wikidata.org/entity/Q1769353> .
+
+<https://apd-recarga.es/recurso/municipio/03076> schema:sameAs <http://www.wikidata.org/entity/Q927965> .
+
+<https://apd-recarga.es/recurso/municipio/03077> schema:sameAs <http://www.wikidata.org/entity/Q1768905> .
+
+<https://apd-recarga.es/recurso/municipio/03078> schema:sameAs <http://www.wikidata.org/entity/Q1985343> .
+
+<https://apd-recarga.es/recurso/municipio/03079> schema:sameAs <http://www.wikidata.org/entity/Q530567> .
+
+<https://apd-recarga.es/recurso/municipio/03081> schema:sameAs <http://www.wikidata.org/entity/Q1752098> .
+
+<https://apd-recarga.es/recurso/municipio/03082> schema:sameAs <http://www.wikidata.org/entity/Q851020> .
+
+<https://apd-recarga.es/recurso/municipio/03083> schema:sameAs <http://www.wikidata.org/entity/Q747527> .
+
+<https://apd-recarga.es/recurso/municipio/03084> schema:sameAs <http://www.wikidata.org/entity/Q1770128> .
+
+<https://apd-recarga.es/recurso/municipio/03085> schema:sameAs <http://www.wikidata.org/entity/Q533769> .
+
+<https://apd-recarga.es/recurso/municipio/03086> schema:sameAs <http://www.wikidata.org/entity/Q1770111> .
+
+<https://apd-recarga.es/recurso/municipio/03088> schema:sameAs <http://www.wikidata.org/entity/Q1769358> .
+
+<https://apd-recarga.es/recurso/municipio/03089> schema:sameAs <http://www.wikidata.org/entity/Q1645615> .
+
+<https://apd-recarga.es/recurso/municipio/03090> schema:sameAs <http://www.wikidata.org/entity/Q1631458> .
+
+<https://apd-recarga.es/recurso/municipio/03091> schema:sameAs <http://www.wikidata.org/entity/Q1985301> .
+
+<https://apd-recarga.es/recurso/municipio/03092> schema:sameAs <http://www.wikidata.org/entity/Q1768714> .
+
+<https://apd-recarga.es/recurso/municipio/03093> schema:sameAs <http://www.wikidata.org/entity/Q983473> .
+
+<https://apd-recarga.es/recurso/municipio/03094> schema:sameAs <http://www.wikidata.org/entity/Q984403> .
+
+<https://apd-recarga.es/recurso/municipio/03095> schema:sameAs <http://www.wikidata.org/entity/Q290824> .
+
+<https://apd-recarga.es/recurso/municipio/03096> schema:sameAs <http://www.wikidata.org/entity/Q587785> .
+
+<https://apd-recarga.es/recurso/municipio/03097> schema:sameAs <http://www.wikidata.org/entity/Q983550> .
+
+<https://apd-recarga.es/recurso/municipio/03098> schema:sameAs <http://www.wikidata.org/entity/Q1768824> .
+
+<https://apd-recarga.es/recurso/municipio/03099> schema:sameAs <http://www.wikidata.org/entity/Q487786> .
+
+<https://apd-recarga.es/recurso/municipio/03100> schema:sameAs <http://www.wikidata.org/entity/Q984818> .
+
+<https://apd-recarga.es/recurso/municipio/03101> schema:sameAs <http://www.wikidata.org/entity/Q1750923> .
+
+<https://apd-recarga.es/recurso/municipio/03102> schema:sameAs <http://www.wikidata.org/entity/Q102835> .
+
+<https://apd-recarga.es/recurso/municipio/03103> schema:sameAs <http://www.wikidata.org/entity/Q1995277> .
+
+<https://apd-recarga.es/recurso/municipio/03104> schema:sameAs <http://www.wikidata.org/entity/Q1751353> .
+
+<https://apd-recarga.es/recurso/municipio/03105> schema:sameAs <http://www.wikidata.org/entity/Q1751965> .
+
+<https://apd-recarga.es/recurso/municipio/03106> schema:sameAs <http://www.wikidata.org/entity/Q1983306> .
+
+<https://apd-recarga.es/recurso/municipio/03107> schema:sameAs <http://www.wikidata.org/entity/Q1768847> .
+
+<https://apd-recarga.es/recurso/municipio/03110> schema:sameAs <http://www.wikidata.org/entity/Q1983198> .
+
+<https://apd-recarga.es/recurso/municipio/03111> schema:sameAs <http://www.wikidata.org/entity/Q1768833> .
+
+<https://apd-recarga.es/recurso/municipio/03112> schema:sameAs <http://www.wikidata.org/entity/Q1751262> .
+
+<https://apd-recarga.es/recurso/municipio/03113> schema:sameAs <http://www.wikidata.org/entity/Q606240> .
+
+<https://apd-recarga.es/recurso/municipio/03116> schema:sameAs <http://www.wikidata.org/entity/Q1993759> .
+
+<https://apd-recarga.es/recurso/municipio/03117> schema:sameAs <http://www.wikidata.org/entity/Q1983216> .
+
+<https://apd-recarga.es/recurso/municipio/03118> schema:sameAs <http://www.wikidata.org/entity/Q2074405> .
+
+<https://apd-recarga.es/recurso/municipio/03119> schema:sameAs <http://www.wikidata.org/entity/Q740204> .
+
+<https://apd-recarga.es/recurso/municipio/03120> schema:sameAs <http://www.wikidata.org/entity/Q984531> .
+
+<https://apd-recarga.es/recurso/municipio/03121> schema:sameAs <http://www.wikidata.org/entity/Q257707> .
+
+<https://apd-recarga.es/recurso/municipio/03122> schema:sameAs <http://www.wikidata.org/entity/Q491667> .
+
+<https://apd-recarga.es/recurso/municipio/03123> schema:sameAs <http://www.wikidata.org/entity/Q1553513> .
+
+<https://apd-recarga.es/recurso/municipio/03125> schema:sameAs <http://www.wikidata.org/entity/Q1983238> .
+
+<https://apd-recarga.es/recurso/municipio/03127> schema:sameAs <http://www.wikidata.org/entity/Q1766232> .
+
+<https://apd-recarga.es/recurso/municipio/03128> schema:sameAs <http://www.wikidata.org/entity/Q521633> .
+
+<https://apd-recarga.es/recurso/municipio/03129> schema:sameAs <http://www.wikidata.org/entity/Q1751457> .
+
+<https://apd-recarga.es/recurso/municipio/03132> schema:sameAs <http://www.wikidata.org/entity/Q1641908> .
+
+<https://apd-recarga.es/recurso/municipio/03133> schema:sameAs <http://www.wikidata.org/entity/Q221749> .
+
+<https://apd-recarga.es/recurso/municipio/03134> schema:sameAs <http://www.wikidata.org/entity/Q1770167> .
+
+<https://apd-recarga.es/recurso/municipio/03137> schema:sameAs <http://www.wikidata.org/entity/Q1983231> .
+
+<https://apd-recarga.es/recurso/municipio/03138> schema:sameAs <http://www.wikidata.org/entity/Q1751998> .
+
+<https://apd-recarga.es/recurso/municipio/03139> schema:sameAs <http://www.wikidata.org/entity/Q935589> .
+
+<https://apd-recarga.es/recurso/municipio/03140> schema:sameAs <http://www.wikidata.org/entity/Q502249> .
+
+<https://apd-recarga.es/recurso/municipio/03901> schema:sameAs <http://www.wikidata.org/entity/Q987444> .
+
+<https://apd-recarga.es/recurso/municipio/03902> schema:sameAs <http://www.wikidata.org/entity/Q956513> .
+
+<https://apd-recarga.es/recurso/municipio/03903> schema:sameAs <http://www.wikidata.org/entity/Q1983327> .
+
+<https://apd-recarga.es/recurso/municipio/03904> schema:sameAs <http://www.wikidata.org/entity/Q2265463> .
+
+<https://apd-recarga.es/recurso/operador/103> schema:sameAs <http://www.wikidata.org/entity/Q75560554> .
+
+<https://apd-recarga.es/recurso/operador/207> schema:sameAs <http://www.wikidata.org/entity/Q1275336> .
+
+<https://apd-recarga.es/recurso/operador/23> schema:sameAs <http://www.wikidata.org/entity/Q478214> .
+
+<https://apd-recarga.es/recurso/operador/3275> schema:sameAs <http://www.wikidata.org/entity/Q6686> .
+
+<https://apd-recarga.es/recurso/operador/3276> schema:sameAs <http://www.wikidata.org/entity/Q1341222> .
+
+<https://apd-recarga.es/recurso/operador/3279> schema:sameAs <http://www.wikidata.org/entity/Q113464312> .
+
+<https://apd-recarga.es/recurso/operador/3299> schema:sameAs <http://www.wikidata.org/entity/Q42717773> .
+
+<https://apd-recarga.es/recurso/operador/3324> schema:sameAs <http://www.wikidata.org/entity/Q126870872> .
+
+<https://apd-recarga.es/recurso/operador/3371> schema:sameAs <http://www.wikidata.org/entity/Q127503074> .
+
+<https://apd-recarga.es/recurso/operador/3377> schema:sameAs <http://www.wikidata.org/entity/Q126922055> .
+
+<https://apd-recarga.es/recurso/operador/3464> schema:sameAs <http://www.wikidata.org/entity/Q41171672> .
+
+<https://apd-recarga.es/recurso/operador/3489> schema:sameAs <http://www.wikidata.org/entity/Q128592938> .
+
+<https://apd-recarga.es/recurso/operador/3499> schema:sameAs <http://www.wikidata.org/entity/Q377705> .
+
+<https://apd-recarga.es/recurso/operador/3534> schema:sameAs <http://www.wikidata.org/entity/Q478214> .
+
+<https://apd-recarga.es/recurso/operador/3550> schema:sameAs <http://www.wikidata.org/entity/Q123574541> .
+
+<https://apd-recarga.es/recurso/operador/3557> schema:sameAs <http://www.wikidata.org/entity/Q135275372> .
+
+<https://apd-recarga.es/recurso/operador/3571> schema:sameAs <http://www.wikidata.org/entity/Q94820486> .
+
+<https://apd-recarga.es/recurso/operador/3583> schema:sameAs <http://www.wikidata.org/entity/Q134607197> .
+
+<https://apd-recarga.es/recurso/operador/3584> schema:sameAs <http://www.wikidata.org/entity/Q608819> .
+
+<https://apd-recarga.es/recurso/operador/3750> schema:sameAs <http://www.wikidata.org/entity/Q127497985> .
+
+<https://apd-recarga.es/recurso/operador/38> schema:sameAs <http://www.wikidata.org/entity/Q151954> .
+
+<https://apd-recarga.es/recurso/operador/3809> schema:sameAs <http://www.wikidata.org/entity/Q130302686> .
+
+<https://apd-recarga.es/recurso/operador/91> schema:sameAs <http://www.wikidata.org/entity/Q131896188> .
+
