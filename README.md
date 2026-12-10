@@ -66,16 +66,22 @@ Las condiciones de uso y redistribución dependen de la licencia de cada fuente.
 ```text
 APD/
 ├── almacen/
+│   ├── diseno/
 │   └── sql/
 ├── datos/
 │   ├── origen/
 │   ├── intermedios/
-│   └── procesados/
+│   ├── procesados/
+│   └── calidad/
 ├── ETL/
+│   ├── scripts_auxiliares/
 │   ├── trabajos/
 │   └── transformaciones/
 ├── documentacion/
 ├── semantica/
+│   ├── extraer_dw.py
+│   ├── generar_rdf.py
+│   ├── integrar_wikidata.py
 │   └── wikidata/
 ├── visualizaciones/
 │   ├── scripts/
@@ -84,6 +90,8 @@ APD/
 ├── .gitattributes
 ├── .gitignore
 ├── requirements.txt
+├── LICENSE
+├── LICENSE-DATA.md
 └── README.md
 ```
 
@@ -95,6 +103,13 @@ APD/
 | documentacion | Documentación técnica y evidencias |
 | semantica | Generación, enriquecimiento y validación RDF |
 | visualizaciones | Scripts y resultados gráficos |
+
+### Diseños del almacén
+
+- [Modelo conceptual](almacen/diseno/01_modelo_conceptual.svg).
+- [Modelo lógico](almacen/diseno/02_modelo_logico.svg).
+- [Modelo físico](almacen/diseno/03_modelo_fisico.svg).
+- [Justificación y granularidades](almacen/diseno/03_diseno_almacen.md).
 
 ## 7. Instalación y configuración
 
@@ -185,6 +200,8 @@ El enriquecimiento de Wikidata genera 164 enlaces `schema:sameAs` (141 municipio
 
 | Archivo | Función |
 |---|---|
+| `semantica/extraer_dw.py` | Extracción desde PostgreSQL a CSV y JSON |
+| `semantica/generar_rdf.py` | Generación del grafo original mediante RDFLib |
 | `semantica/puntos_recarga.ttl` y `.jsonld` | Grafo original |
 | `semantica/wikidata/enriquecer_wikidata.py` | Enriquecimiento externo |
 | `semantica/integrar_wikidata.py` | Integración reproducible |
@@ -212,7 +229,32 @@ python validar_rdf.py prueba_rdf_incorrecta.ttl --salida resultados_validacion_n
 python ejecutar_sparql.py prueba_rdf_incorrecta.ttl --salida resultados_sparql_negativa.txt
 ```
 
-Los grafos ficticios no forman parte del grafo definitivo. Véanse [validación original](documentacion/05c_validacion_rdf_definitiva.md) y [enriquecimiento Wikidata](documentacion/05_enriquecimiento_wikidata.md). La validación SHACL verifica restricciones estructurales, no certifica por sí sola la identidad de todos los enlaces externos. El código de generación del RDF original no se ha localizado en la copia revisada.
+Los grafos ficticios no forman parte del grafo definitivo. Véanse [validación original](documentacion/05c_validacion_rdf_definitiva.md) y [enriquecimiento Wikidata](documentacion/05_enriquecimiento_wikidata.md). La validación SHACL verifica restricciones estructurales, no certifica por sí sola la identidad de todos los enlaces externos. El código de extracción y generación original está incorporado al repositorio.
+
+### 9.1. Reproducción de la extracción y generación
+
+Desde la raíz, configurar la conexión y ejecutar la extracción:
+
+```powershell
+$env:PGHOST = "localhost"
+$env:PGPORT = "5432"
+$env:PGDATABASE = "apd_recarga"
+$env:PGUSER = "postgres"
+python semantica/extraer_dw.py
+```
+
+El script solicita la contraseña si no se ha establecido `PGPASSWORD`. La prueba en Windows del 10/12/2026 extrajo 1.324 registros y 43 columnas. Los archivos `semantica/puntos_recarga_dw.csv` y `.json` se regeneran localmente y están excluidos por `.gitignore`.
+
+Para generar un RDF a partir de esa extracción sin sobrescribir los resultados entregados, copiar el generador y el JSON a una carpeta temporal:
+
+```powershell
+$prueba = Join-Path $env:TEMP ("APD_RDF_" + [guid]::NewGuid().ToString())
+New-Item -ItemType Directory -Path $prueba | Out-Null
+Copy-Item semantica/generar_rdf.py, semantica/puntos_recarga_dw.json -Destination $prueba
+python (Join-Path $prueba "generar_rdf.py")
+```
+
+**Advertencia de reproducibilidad:** la extracción actual tiene 1.324 registros, mientras que el RDF original conservado contiene 2.000 recursos de recarga. No se ha comprobado que la extracción actual reproduzca exactamente el grafo entregado. Se conservan las versiones originales y enriquecidas ya validadas; la prueba de generación completa no se ha ejecutado de nuevo.
 
 ## 10. Control de calidad
 
@@ -227,6 +269,19 @@ El ETL incorpora normalización, gestión de incidencias, comprobaciones de camp
 | Errores de ejecución de t11 | 0 |
 | SHACL del grafo enriquecido (10/12/2026) | Conforms: True |
 | Equivalencia Turtle/JSON-LD enriquecidos | True |
+
+Las siete métricas de t08 alcanzaron el 100 %; se documentaron 14 avisos de anomalías, conservados sin eliminación automática.
+
+Las seis incidencias del almacén se mantienen sin corregir como limitaciones explícitas:
+
+| Control | Esperado | Obtenido |
+|---|---:|---:|
+| Municipios (incluido 03000) | 142 | 139 |
+| Registros del parque municipal | 852 | 834 |
+| Registros de la vista materializada | 846 | 828 |
+| Estaciones con código INE inexistente | 0 | 1 |
+| Registros OCM asignados a 03000 | 0 | 1 |
+| Años sin puntos públicos registrados | 0 | 2 |
 
 Las incidencias del almacén no implican fallo de ejecución del ETL. Se mantienen documentadas en [integración y validación del almacén](documentacion/04_integracion_validacion_almacen.md). Las pruebas RDF ficticias ejecutaron ocho consultas SPARQL y detectaron los seis tipos de inconsistencias introducidas. El informe del grafo original registra cero errores y cinco advertencias; no debe confundirse con una nueva ejecución de todas las consultas sobre el grafo enriquecido.
 
@@ -264,7 +319,7 @@ Los resultados indican una mejora de la cobertura registrada, con desequilibrios
 - La deduplicación exacta no elimina necesariamente todas las coincidencias aproximadas entre fuentes.
 - Estaciones, registros de conectores y tomas tienen granularidades diferentes.
 - El grafo original incluye OCM y DGT, no OSM; doce recursos carecen de corriente y las potencias se expresan como texto convertible a número.
-- La cobertura del grafo respecto al almacén y la disponibilidad del código generador original deben confirmarse. La coincidencia de URI y la validación SHACL no constituyen una auditoría independiente de identidad de Wikidata.
+- El código generador original está disponible; queda pendiente verificar la equivalencia del grafo entregado con una nueva extracción del almacén actual (1.324 registros frente a 2.000 recursos del grafo original). La coincidencia de URI y la validación SHACL no constituyen una auditoría independiente de identidad de Wikidata.
 - Algunos procesos utilizan rutas absolutas y requieren configuración local.
 - No se dispone de ocupación efectiva, demanda turística ni desplazamientos intermunicipales; los indicadores son descriptivos y no acreditan cumplimiento normativo.
 
@@ -276,7 +331,7 @@ La configuración se encuentra en `.gitattributes`.
 
 ## 14. Licencias y atribuciones
 
-Proyecto desarrollado con fines académicos en la Universidad de Alicante. Los datos originales pertenecen a sus respectivos organismos y proveedores. Las condiciones de uso y redistribución dependen de cada fuente; una eventual licencia del código propio no sustituye esas condiciones.
+Proyecto desarrollado con fines académicos en la Universidad de Alicante. Los datos originales pertenecen a sus respectivos organismos y proveedores. Las condiciones de uso y redistribución dependen de cada fuente; la [licencia MIT](LICENSE) del código y documentación técnica originales no sustituye esas condiciones. Véase [LICENSE-DATA.md](LICENSE-DATA.md).
 
 Referencias de los recursos empleados:
 
@@ -287,10 +342,12 @@ Referencias de los recursos empleados:
 - [Wikidata](https://www.wikidata.org/)
 - [Schema.org](https://schema.org/)
 
-Pendiente de confirmar la licencia del código propio con los integrantes y documentar las condiciones específicas de los datasets y sus referencias de descarga.
+Las referencias de descarga y recuperación de fuentes se recogen también en [la documentación de fuentes](documentacion/fuentes/LEEME_ficheros_que_faltan.md). Queda pendiente verificar individualmente las condiciones de redistribución de los datasets externos y sus derivados.
 
 ## 15. Estado del proyecto
 
 Estado a 10/12/2026: almacén dimensional implementado, ETL ejecutado y controles de calidad documentados, grafo RDF enriquecido con Wikidata y validado mediante SHACL, y visualizaciones generadas. Se conservan los resultados y las evidencias en el repositorio.
 
-Pendientes de cierre: memoria final, licencia del código, comprobación de disponibilidad del generador RDF original, revisión final de reproducibilidad y preparación de la entrega.
+Se han incorporado los tres diseños del almacén, los scripts originales de generación RDF, la adaptación de la extracción a Windows y los archivos de licencia.
+
+Pendientes de cierre: memoria final, comprobación de condiciones de redistribución de fuentes externas, revisión final de reproducibilidad y preparación de la entrega.
