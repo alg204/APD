@@ -1,6 +1,13 @@
 import psycopg2
 import json
 import csv
+import os
+from pathlib import Path
+from getpass import getpass
+
+CARPETA = Path(__file__).resolve().parent
+ARCHIVO_JSON = CARPETA / "puntos_recarga_dw.json"
+ARCHIVO_CSV = CARPETA / "puntos_recarga_dw.csv"
 
 CONSULTA = """
 SELECT
@@ -64,11 +71,18 @@ LEFT JOIN dw.dim_rango_potencia r ON f.rango_id = r.rango_id
 ORDER BY f.hecho_id;
 """
 
-conexion = psycopg2.connect(
-    dbname="apd_recarga",
-    user="postgres",
-    host="/var/run/postgresql"
-)
+config = {
+    "dbname": os.getenv("PGDATABASE", "apd_recarga"),
+    "user": os.getenv("PGUSER", "postgres"),
+    "host": os.getenv("PGHOST", "localhost"),
+    "port": os.getenv("PGPORT", "5432"),
+}
+password = os.getenv("PGPASSWORD")
+if password is None:
+    password = getpass("Contrasena PostgreSQL (Enter si no se requiere): ")
+if password:
+    config["password"] = password
+conexion = psycopg2.connect(**config)
 
 try:
     with conexion.cursor() as cursor:
@@ -78,10 +92,10 @@ try:
 
     datos = [dict(zip(columnas, fila)) for fila in filas]
 
-    with open("/tmp/puntos_recarga_dw.json", "w", encoding="utf-8") as archivo:
+    with open(ARCHIVO_JSON, "w", encoding="utf-8") as archivo:
         json.dump(datos, archivo, ensure_ascii=False, indent=2, default=str)
 
-    with open("/tmp/puntos_recarga_dw.csv", "w", encoding="utf-8", newline="") as archivo:
+    with open(ARCHIVO_CSV, "w", encoding="utf-8", newline="") as archivo:
         escritor = csv.DictWriter(archivo, fieldnames=columnas)
         escritor.writeheader()
         escritor.writerows(datos)
@@ -90,8 +104,8 @@ try:
     print(f"Registros extraídos: {len(datos)}")
     print(f"Columnas extraídas: {len(columnas)}")
     print("Archivos generados:")
-    print("/tmp/puntos_recarga_dw.json")
-    print("/tmp/puntos_recarga_dw.csv")
+    print(ARCHIVO_JSON)
+    print(ARCHIVO_CSV)
 
 finally:
     conexion.close()
