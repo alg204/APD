@@ -941,8 +941,8 @@
       <parallel>N</parallel>
       <draw>Y</draw>
       <nr>0</nr>
-      <xloc>608</xloc>
-      <yloc>560</yloc>
+      <xloc>624</xloc>
+      <yloc>544</yloc>
       <attributes_kjc/>
     </entry>
   </entries>
@@ -1254,8 +1254,8 @@ especialmente dw.dim_operador.
 Las conexiones rojas dirigen los errores al paso de aborto.
 No ejecutar sin verificar previamente las dependencias.
 </note>
-      <xloc>1040</xloc>
-      <yloc>512</yloc>
+      <xloc>688</xloc>
+      <yloc>816</yloc>
       <width>326</width>
       <heigth>405</heigth>
       <fontname>Segoe UI</fontname>
