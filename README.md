@@ -92,6 +92,7 @@ APD/
 ├── requirements.txt
 ├── LICENSE
 ├── LICENSE-DATA.md
+├── Memoria_APD.pdf
 └── README.md
 ```
 
@@ -346,8 +347,10 @@ Las referencias de descarga y recuperación de fuentes se recogen también en [l
 
 ## 15. Estado del proyecto
 
-Estado a 10/12/2026: almacén dimensional implementado, ETL ejecutado y controles de calidad documentados, grafo RDF enriquecido con Wikidata y validado mediante SHACL, y visualizaciones generadas. Se conservan los resultados y las evidencias en el repositorio.
+Estado a 11/12/2026: almacén dimensional implementado, ETL ejecutado y controles de calidad documentados, grafo RDF enriquecido con Wikidata y validado mediante SHACL, y visualizaciones generadas. Se conservan los resultados y las evidencias en el repositorio.
 
 Se han incorporado los tres diseños del almacén, los scripts originales de generación RDF, la adaptación de la extracción a Windows y los archivos de licencia.
 
-Pendientes de cierre: memoria final, comprobación de condiciones de redistribución de fuentes externas, revisión final de reproducibilidad y preparación de la entrega.
+La [memoria final del proyecto](Memoria_APD.pdf) está incorporada en la raíz del repositorio. La última ejecución completa del ETL, documentada en la memoria, se realizó el 11/12/2026 en 50,4 segundos. Las siete métricas de t08 se mantienen al 100 %. Se conservan las seis incidencias del almacén como limitaciones conocidas.
+
+La documentación y los resultados están preparados para la entrega académica. Queda pendiente verificar individualmente las condiciones de redistribución de fuentes externas y comprobar la reproducción integral del grafo RDF original desde el almacén actual.
